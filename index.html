@@ -360,10 +360,15 @@
       input.focus();
     }
 
+    // إنشاء تعبير نمطي يبحث عن الكلمة المستقلة فقط لتجنب التطابق الجزئي (مثل Ag داخل packaging)
+    function createSearchRegex(query, global = false) {
+      const escaped = query.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      return new RegExp(`\\b(${escaped})\\b`, global ? 'gi' : 'i');
+    }
+
     function highlightText(text, query) {
       if (!query) return text;
-      const escaped = query.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-      const regex = new RegExp(`(${escaped})`, 'gi');
+      const regex = createSearchRegex(query, true);
       return text.replace(regex, '<mark>$1</mark>');
     }
 
@@ -437,16 +442,16 @@
       const list = document.getElementById('papers-list');
       list.innerHTML = '';
 
-      const qLower = searchQuery.toLowerCase();
+      const searchRegex = searchQuery ? createSearchRegex(searchQuery, false) : null;
       let matchedCount = 0;
 
       papersData.papers.forEach((p, idx) => {
         if (activeFilter !== 'ALL' && !p.methods.includes(activeFilter)) return;
 
-        if (qLower) {
-          const inTitle = p.title.toLowerCase().includes(qLower);
-          const inSummary = p.summary.toLowerCase().includes(qLower);
-          const inMethods = p.methods.some(m => m.toLowerCase().includes(qLower));
+        if (searchRegex) {
+          const inTitle = searchRegex.test(p.title);
+          const inSummary = searchRegex.test(p.summary);
+          const inMethods = p.methods.some(m => searchRegex.test(m));
           if (!inTitle && !inSummary && !inMethods) return;
         }
 
