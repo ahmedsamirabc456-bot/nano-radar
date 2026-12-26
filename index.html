@@ -117,10 +117,11 @@
       direction: rtl;
       text-align: right;
       background: rgba(15, 23, 42, 0.5);
-      padding: 10px 14px;
+      padding: 12px 16px;
       border-radius: 8px;
       border-right: 3px solid var(--accent);
       margin-top: 8px;
+      line-height: 1.7;
     }
     footer {
       text-align: center;
@@ -186,6 +187,32 @@
       if (papersData) renderPapers();
     }
 
+    // تقسيم النص الطويل لأجزاء أقل من 450 حرف لترجمته بالكامل
+    async function translateLongText(text) {
+      const maxLen = 450;
+      const sentences = text.match(/[^.!?]+[.!?]*/g) || [text];
+      const chunks = [];
+      let current = '';
+
+      for (const s of sentences) {
+        if ((current + s).length <= maxLen) {
+          current += s;
+        } else {
+          if (current.trim()) chunks.push(current.trim());
+          current = s;
+        }
+      }
+      if (current.trim()) chunks.push(current.trim());
+
+      const translatedParts = [];
+      for (const chunk of chunks) {
+        const res = await fetch(`https://api.mymemory.translated.net/get?q=${encodeURIComponent(chunk)}&langpair=en|ar`);
+        const data = await res.json();
+        translatedParts.push(data.responseData.translatedText);
+      }
+      return translatedParts.join(' ');
+    }
+
     async function translateCard(index, btn) {
       const box = document.getElementById(`ar-box-${index}`);
       if (box.style.display === 'block') {
@@ -204,16 +231,13 @@
       const p = papersData.papers[index];
 
       try {
-        const resTitle = await fetch(`https://api.mymemory.translated.net/get?q=${encodeURIComponent(p.title)}&langpair=en|ar`);
-        const dataTitle = await resTitle.json();
-
-        const resSum = await fetch(`https://api.mymemory.translated.net/get?q=${encodeURIComponent(p.summary)}&langpair=en|ar`);
-        const dataSum = await resSum.json();
+        const arTitle = await translateLongText(p.title);
+        const arSummary = await translateLongText(p.summary);
 
         box.innerHTML = `
           <div class="ar-text">
-            <strong>${dataTitle.responseData.translatedText}</strong>
-            <p style="margin:6px 0 0; font-size:0.9rem;">${dataSum.responseData.translatedText}</p>
+            <strong>${arTitle}</strong>
+            <p style="margin:8px 0 0; font-size:0.92rem;">${arSummary}</p>
           </div>
         `;
         box.dataset.loaded = 'true';
