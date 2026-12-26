@@ -1,0 +1,214 @@
+{
+  "last_updated": "2026-12-26 03:06 UTC",
+  "total_papers": 15,
+  "papers": [
+    {
+      "title": "Spectra-Expert: A Literature-Derived Structured FTIR Knowledge Base for Materials Science Built with Large Language Models",
+      "summary": "Fourier-transform infrared (FTIR) spectroscopy is widely used for materials characterization, yet interpreting absorption bands often requires consulting dispersed scientific literature. The variability and ambiguity of reported spectral assignments further challenge this task. Here, we introduce Spectra-Expert, a large-language-model-based framewo...",
+      "authors": [
+        "Luiz Eduardo F. C. Lopes",
+        "Giovanni Micaroni",
+        "Pedro Henrique Machado Zanineli"
+      ],
+      "published": "2026-12-24",
+      "link": "http://arxiv.org/abs/2612.41290v1",
+      "methods": [
+        "General / Theoretical"
+      ]
+    },
+    {
+      "title": "Magnetic texture enables cooperative switching in multicore nanoparticles for magnetic particle imaging",
+      "summary": "Multicore nanoparticles, assemblies of small magnetic grains, combine large total moments with fast Néel relaxation. Here, we show that the arrangement of the grains is itself a design parameter: magnetic texture, a shared easy-axis orientation of the grains, turns a multicore into a cooperative switch. We combine a statistical-mechanical theory, i...",
+      "authors": [
+        "Jonathan G. Coldstream",
+        "Andrey A. Kuznetsov",
+        "Deniz Mostarac"
+      ],
+      "published": "2026-12-23",
+      "link": "http://arxiv.org/abs/2612.39468v1",
+      "methods": [
+        "General / Theoretical"
+      ]
+    },
+    {
+      "title": "Optimal nonequilibrium state preparation for bipartite Gaussian entanglement",
+      "summary": "Parametric driving and feedback control provide powerful means of preparing nonclassical states in continuously monitored quantum systems. However, even when the quantum state conditioned on the measurement record exhibits strong entanglement, averaging over measurement outcomes can render the resulting unconditional state separable. Preserving ent...",
+      "authors": [
+        "Kaspar Schmerling",
+        "Klemens Winkler",
+        "Uros Delic"
+      ],
+      "published": "2026-12-23",
+      "link": "http://arxiv.org/abs/2612.39324v1",
+      "methods": [
+        "General / Theoretical"
+      ]
+    },
+    {
+      "title": "Casimir-Lagrange Trapping",
+      "summary": "Casimir forces between ordinary dielectrics cannot sustain stable static levitation in vacuum. We show that rotating sources can trap a nanoparticle near a saddle of the Casimir free energy by the same Coriolis mechanism that stabilizes motion near the Lagrange point $L_4$. Tilting the rotation axis couples all three modes and raises the limiting r...",
+      "authors": [
+        "Yifei Liu",
+        "Heping Xie"
+      ],
+      "published": "2026-12-23",
+      "link": "http://arxiv.org/abs/2612.39214v1",
+      "methods": [
+        "General / Theoretical"
+      ]
+    },
+    {
+      "title": "Atomic-scale alignment with optical Fisher information routers",
+      "summary": "Modern lithography prints planar structures down to single-digit nanometres, yet assembling them into multilayer architectures demands an interlayer alignment error substantially less than the feature size itself, a bottleneck restricting emerging nanodevices and related technologies over the past decade [1-5]. Here, we demonstrate atomic-scale opt...",
+      "authors": [
+        "Lipeng Wan",
+        "Zhuang Ye",
+        "Benquan Wang"
+      ],
+      "published": "2026-12-23",
+      "link": "http://arxiv.org/abs/2612.39203v1",
+      "methods": [
+        "General / Theoretical"
+      ]
+    },
+    {
+      "title": "Plasmon-Enhanced Photon Drag in a Gated Strip",
+      "summary": "We develop a theory of the plasmon-enhanced photon drag effect (PDE) in a gated two-dimensional electron system (2DES) in the form of an infinitely long strip. The 2D system is separated from a perfectly conducting back gate by a thin dielectric layer, ensuring that the system is in the fully screened limit. By solving the coupled hydrodynamic and ...",
+      "authors": [
+        "Danil A. Rodionov",
+        "Igor V. Zagorodnev"
+      ],
+      "published": "2026-12-23",
+      "link": "http://arxiv.org/abs/2612.38963v1",
+      "methods": [
+        "General / Theoretical"
+      ]
+    },
+    {
+      "title": "Preparation and sintering behavior of ultra-low temperature sinterable Ag nanoparticles",
+      "summary": "Low temperature sintering technology is becoming a key enabler for materials processing and advanced packaging, and its multiple low temperature densification mechanisms are delivering significant performance improvements and process innovations in the metallurgy, ceramics, and semiconductor industries. In this study, we employed the hydrothermal r...",
+      "authors": [
+        "Weixuan Chen",
+        "Cuiwu Mo",
+        "Kaihan Zhong"
+      ],
+      "published": "2026-12-23",
+      "link": "http://arxiv.org/abs/2612.38411v1",
+      "methods": [
+        "Hydrothermal"
+      ]
+    },
+    {
+      "title": "CarboSAMY: An automated deep-learning workflow for characterizing carbonaceous particles in transmission electron microscopy images",
+      "summary": "Transmission electron microscopy (TEM) images provide direct information on nanoparticle morphology, but quantitative analysis remains labor-intensive, with image segmentation being particularly challenging for heterogeneous particles and complex grid backgrounds. Carbonaceous particles, displaying complex morphologies, often with low contrast on c...",
+      "authors": [
+        "Ethan T. Xiong",
+        "Nishan Sapkota",
+        "James Tordiff"
+      ],
+      "published": "2026-12-22",
+      "link": "http://arxiv.org/abs/2612.37530v1",
+      "methods": [
+        "General / Theoretical"
+      ]
+    },
+    {
+      "title": "Loop-linear graft blend improves the mechanical properties of polymer nanocomposites",
+      "summary": "Grafted nanoparticles (gNPs) mechanically reinforce the polymer matrix through graft-matrix entanglements along with inter-particle graft-graft entanglements, which depend on graft length, grafting density, and nanoparticle (NP) loading. Here we show, by chemistry-specific coarse-grained molecular dynamics of poly(methyl methacrylate)-grafted silic...",
+      "authors": [
+        "Sri Maddukuri",
+        "Pinar Akcora",
+        "Sinan Keten"
+      ],
+      "published": "2026-12-21",
+      "link": "http://arxiv.org/abs/2612.35321v1",
+      "methods": [
+        "General / Theoretical"
+      ]
+    },
+    {
+      "title": "Rapid state expansion of a levitated nanoparticle in an optical bottle beam",
+      "summary": "Levitated optomechanics investigates the quantum motion of solid-state objects in levitation. We levitate a dielectric nanoparticle in a single-beam optical trap (motional frequency 47 kHz) that can be switched to an inverted-potential configuration (inverted frequency 70 kHz) on a nanosecond timescale. The inverted potential is generated by the da...",
+      "authors": [
+        "Thomas Dinter",
+        "Lorenzo Dania",
+        "Lukas Novotny"
+      ],
+      "published": "2026-12-21",
+      "link": "http://arxiv.org/abs/2612.35223v1",
+      "methods": [
+        "General / Theoretical"
+      ]
+    },
+    {
+      "title": "Geometric construction of atomic clusters: a unified shell formalism implemented in AtomClusterForge",
+      "summary": "We extend a geometric formalism developed for icosahedral aggregates to provide a unified description of shell construction and assembly across several structural families. Individual shells are obtained by cutting and folding nets from two-dimensional lattices, and shell sequences within each family are represented by paths on the corresponding la...",
+      "authors": [
+        "Silvia Fasce",
+        "Mattia Piero Rossi",
+        "Diana Nelli"
+      ],
+      "published": "2026-12-21",
+      "link": "http://arxiv.org/abs/2612.35206v1",
+      "methods": [
+        "General / Theoretical"
+      ]
+    },
+    {
+      "title": "Resonance, losses, and fragmentation of dipolar chain networks in magnetic fluids",
+      "summary": "In this work, we simulate magnetic nanoparticles to study the effect of particle interactions on the dynamic response, agglomeration, and energy dissipation of magnetic fluids at finite temperatures. We find that, in zero field, the dynamic susceptibility resolves both the resonance of the magnetic moment and the slower Néel and Brownian relaxation...",
+      "authors": [
+        "Santiago Helbig",
+        "Andrey A. Kuznetsov",
+        "Deniz Mostarac"
+      ],
+      "published": "2026-12-21",
+      "link": "http://arxiv.org/abs/2612.34980v1",
+      "methods": [
+        "General / Theoretical"
+      ]
+    },
+    {
+      "title": "Multiphoton imaging at the single-pulse and single-nanomarker limit using harmonic nanoparticles in living cells",
+      "summary": "Nonlinear optical microscopy enables nowadays deep-tissue imaging of dynamic cellular processes with high spatial resolution. However, conventional multiphoton approaches typically rely on high photon budgets ($\\sim$ 100 to 1000 laser pulses per pixel) to generate sufficient signal. This can induce severe photodamage and impair cell viability. Here...",
+      "authors": [
+        "Moritz Domack",
+        "Praghadhesh Thiagarajan",
+        "Valentin Rosner"
+      ],
+      "published": "2026-12-21",
+      "link": "http://arxiv.org/abs/2612.34648v1",
+      "methods": [
+        "General / Theoretical"
+      ]
+    },
+    {
+      "title": "Ultrafast Magnetization switching in spherical magnetic nanoparticles under a chirped microwave pulse",
+      "summary": "Fast and energy-efficient magnetization reversal has attracted significant attention in terms of both fundamental insights and applications in information technology. Here, we present a numerical study of ultrafast switching in a single-domain spherical nanoparticle driven by a circularly polarized cosine-chirped microwave pulse (CCMP), modeled usi...",
+      "authors": [
+        "M. Mizanur Rahman",
+        "M. A. Jafar Pikul",
+        "Mohammad A. Jasem"
+      ],
+      "published": "2026-12-20",
+      "link": "http://arxiv.org/abs/2612.32989v1",
+      "methods": [
+        "General / Theoretical"
+      ]
+    },
+    {
+      "title": "ShapeNets: Physically Informed Image Analysis from Atomic Lattices to Ferroelectric Domains and Nanoparticles",
+      "summary": "In many microscopy experiments, the geometry of the structure of interest is known before the first image is acquired. We introduce ShapeNets, neural networks that incorporate this knowledge into their first layer through analytical image filters. Training on simulated images teaches the network to combine the filter responses and, where appropriat...",
+      "authors": [
+        "Newsha Javanmardi",
+        "Kamyar Barakati",
+        "Munireach Nannory"
+      ],
+      "published": "2026-12-19",
+      "link": "http://arxiv.org/abs/2612.32238v1",
+      "methods": [
+        "General / Theoretical"
+      ]
+    }
+  ]
+}
