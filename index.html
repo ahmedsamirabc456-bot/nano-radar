@@ -435,7 +435,7 @@
 
     async function loadData() {
       try {
-        const res = await fetch('data.json?t=' + Date.now());
+        const res = await fetch('papers.json?t=' + Date.now());
         const data = await res.json();
         allPapers = data.papers || data || [];
         const updated = data.last_updated || new Date().toISOString().slice(0, 16).replace('T', ' ') + ' UTC';
@@ -444,7 +444,7 @@
         renderFilters();
         renderPapers();
       } catch (e) {
-        document.getElementById('metaInfo').textContent = 'تعذر تحميل ملف data.json';
+        document.getElementById('metaInfo').textContent = 'تعذر تحميل ملف papers.json';
       }
     }
 
