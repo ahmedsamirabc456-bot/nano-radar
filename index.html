@@ -14,7 +14,6 @@
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
-
     gtag('config', 'G-4J51KTHNDT');
   </script>
 
@@ -33,17 +32,42 @@
   </script>
   <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 
+  <!-- Chart.js for Analytics Dashboard -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
   <style>
     :root {
       --bg: #0f172a;
       --card: #1e293b;
+      --card-hover: #243248;
       --border: #334155;
       --text: #f1f5f9;
+      --text-strong: #ffffff;
       --muted: #94a3b8;
       --primary: #38bdf8;
       --prep: #10b981;
       --char: #3b82f6;
+      --mat: #8b5cf6;
+      --app: #ec4899;
       --fav: #f59e0b;
+      --pdf: #ef4444;
+      --btn-bg: #0f172a;
+      --summary-text: #cbd5e1;
+      --translated-bg: rgba(56, 189, 248, 0.08);
+    }
+
+    [data-theme="light"] {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --card-hover: #f1f5f9;
+      --border: #cbd5e1;
+      --text: #1e293b;
+      --text-strong: #0f172a;
+      --muted: #64748b;
+      --primary: #0284c7;
+      --btn-bg: #f1f5f9;
+      --summary-text: #334155;
+      --translated-bg: rgba(2, 132, 199, 0.08);
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -53,51 +77,62 @@
       color: var(--text);
       line-height: 1.6;
       padding: 20px;
+      padding-bottom: 90px;
+      transition: background-color 0.25s, color 0.25s;
     }
 
-    .container { max-width: 1100px; margin: 0 auto; }
+    .container { max-width: 1120px; margin: 0 auto; }
 
     header {
       text-align: center;
       margin-bottom: 24px;
       position: relative;
-      padding-top: 10px;
+      padding-top: 44px;
     }
-    .lang-btn {
+    .top-controls {
       position: absolute;
       top: 0;
       right: 0;
+      display: flex;
+      gap: 8px;
+    }
+    [dir="rtl"] .top-controls { right: auto; left: 0; }
+
+    .ctrl-btn {
       background: var(--card);
       color: var(--primary);
       border: 1px solid var(--border);
       padding: 6px 14px;
       border-radius: 20px;
       cursor: pointer;
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       font-weight: bold;
+      transition: 0.2s;
     }
-    [dir="rtl"] .lang-btn { right: auto; left: 0; }
-    .lang-btn:hover { background: var(--primary); color: var(--bg); }
+    .ctrl-btn:hover { background: var(--primary); color: #ffffff; border-color: var(--primary); }
 
     h1 {
-      font-size: 2rem;
+      font-size: 2.1rem;
       color: var(--primary);
       margin-bottom: 6px;
     }
-    .subtitle { color: var(--muted); font-size: 0.95rem; margin-bottom: 6px; }
-    .meta-info { color: #cbd5e1; font-size: 0.85rem; }
+    .subtitle { color: var(--muted); font-size: 0.96rem; margin-bottom: 6px; }
+    .meta-info { color: var(--summary-text); font-size: 0.85rem; }
 
     .legend {
       display: flex;
+      flex-wrap: wrap;
       justify-content: center;
-      gap: 20px;
+      gap: 16px;
       margin-top: 12px;
-      font-size: 0.85rem;
+      font-size: 0.84rem;
     }
     .legend-item { display: flex; align-items: center; gap: 6px; }
     .dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
     .dot.prep { background: var(--prep); }
     .dot.char { background: var(--char); }
+    .dot.mat { background: var(--mat); }
+    .dot.app { background: var(--app); }
 
     /* Stats Dashboard */
     .stats-grid {
@@ -117,6 +152,39 @@
     .stat-value.fav { color: var(--fav); }
     .stat-value.prep { color: var(--prep); }
     .stat-label { font-size: 0.82rem; color: var(--muted); margin-top: 4px; }
+
+    /* Action Bar (Charts Toggle + Export) */
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+    .toolbar-group { display: flex; flex-wrap: wrap; gap: 8px; }
+
+    /* Charts Section */
+    .charts-panel {
+      display: none;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+      margin-bottom: 22px;
+    }
+    .charts-panel.show { display: grid; }
+    .chart-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
+    }
+    .chart-card h3 {
+      font-size: 0.95rem;
+      color: var(--primary);
+      margin-bottom: 10px;
+      text-align: center;
+    }
+    .chart-wrapper { position: relative; height: 230px; width: 100%; }
 
     /* Search Bar */
     .search-box {
@@ -151,7 +219,7 @@
       text-align: center;
       font-size: 0.85rem;
       color: var(--muted);
-      margin-bottom: 16px;
+      margin-bottom: 14px;
     }
 
     /* Filter Chips */
@@ -166,16 +234,20 @@
       background: var(--card);
       color: var(--text);
       border: 1px solid var(--border);
-      padding: 6px 14px;
+      padding: 6px 13px;
       border-radius: 20px;
-      font-size: 0.82rem;
+      font-size: 0.81rem;
       cursor: pointer;
       transition: 0.2s;
     }
     .chip:hover { border-color: var(--primary); }
-    .chip.active { background: var(--primary); color: var(--bg); font-weight: bold; border-color: var(--primary); }
+    .chip.active { background: var(--primary); color: #ffffff; font-weight: bold; border-color: var(--primary); }
     .chip.fav-chip { border-color: var(--fav); color: var(--fav); }
-    .chip.fav-chip.active { background: var(--fav); color: var(--bg); }
+    .chip.fav-chip.active { background: var(--fav); color: #0f172a; }
+    .chip.mat-chip { border-color: var(--mat); color: var(--mat); }
+    .chip.mat-chip.active { background: var(--mat); color: #ffffff; }
+    .chip.app-chip { border-color: var(--app); color: var(--app); }
+    .chip.app-chip.active { background: var(--app); color: #ffffff; }
 
     /* Paper Cards */
     .papers-list { display: flex; flex-direction: column; gap: 18px; }
@@ -187,7 +259,7 @@
       position: relative;
       transition: 0.2s;
     }
-    .paper-card:hover { border-color: var(--primary); }
+    .paper-card:hover { border-color: var(--primary); background: var(--card-hover); }
 
     .card-header {
       display: flex;
@@ -197,49 +269,70 @@
       margin-bottom: 10px;
     }
     .paper-title {
-      font-size: 1.15rem;
+      font-size: 1.13rem;
       font-weight: bold;
-      color: #ffffff;
+      color: var(--text-strong);
       direction: ltr;
       text-align: left;
       flex: 1;
     }
-    .fav-btn {
-      background: #334155;
-      color: #cbd5e1;
+    .new-badge {
+      display: inline-block;
+      background: #ef4444;
+      color: #fff;
+      font-size: 0.7rem;
+      padding: 2px 7px;
+      border-radius: 10px;
+      margin-left: 8px;
+      vertical-align: middle;
+      font-weight: bold;
+      letter-spacing: 0.5px;
+    }
+    .card-header-actions {
+      display: flex;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+    .icon-btn {
+      background: var(--border);
+      color: var(--text);
       border: none;
       border-radius: 50%;
       width: 34px;
       height: 34px;
-      font-size: 1.1rem;
+      font-size: 1rem;
       cursor: pointer;
-      flex-shrink: 0;
       display: flex;
       align-items: center;
       justify-content: center;
+      transition: 0.2s;
     }
-    .fav-btn.saved { background: var(--fav); color: #0f172a; }
+    .icon-btn:hover { opacity: 0.85; }
+    .icon-btn.saved { background: var(--fav); color: #0f172a; }
+    .icon-btn.comparing { background: var(--primary); color: #fff; }
 
     .tags {
       display: flex;
       flex-wrap: wrap;
-      gap: 8px;
+      gap: 7px;
       margin-bottom: 12px;
       justify-content: flex-start;
     }
     [dir="rtl"] .tags { justify-content: flex-end; }
     .tag {
-      font-size: 0.78rem;
-      padding: 4px 10px;
+      font-size: 0.76rem;
+      padding: 3px 10px;
       border-radius: 14px;
       font-weight: bold;
       color: #fff;
     }
     .tag.prep { background: var(--prep); }
     .tag.char { background: var(--char); }
+    .tag.mat { background: var(--mat); }
+    .tag.app { background: var(--app); }
 
     .summary {
-      color: #cbd5e1;
+      color: var(--summary-text);
       font-size: 0.94rem;
       margin-bottom: 14px;
       direction: ltr;
@@ -248,11 +341,11 @@
     .summary.translated {
       direction: rtl;
       text-align: right;
-      background: rgba(56, 189, 248, 0.08);
+      background: var(--translated-bg);
       border-right: 3px solid var(--primary);
       padding: 10px 14px;
       border-radius: 6px;
-      color: #e2e8f0;
+      color: var(--text);
     }
 
     mark {
@@ -272,26 +365,105 @@
       padding-top: 12px;
       border-top: 1px solid var(--border);
     }
-    .actions { display: flex; flex-wrap: wrap; gap: 8px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 7px; }
     .btn {
-      padding: 7px 14px;
+      padding: 6px 12px;
       border-radius: 8px;
-      font-size: 0.85rem;
+      font-size: 0.83rem;
       cursor: pointer;
       text-decoration: none;
       border: 1px solid var(--border);
-      background: #0f172a;
+      background: var(--btn-bg);
       color: var(--text);
       font-weight: 500;
+      transition: 0.2s;
     }
-    .btn.primary { background: var(--primary); color: #0f172a; border-color: var(--primary); font-weight: bold; }
-    .btn:hover { opacity: 0.9; }
+    .btn.primary { background: var(--primary); color: #ffffff; border-color: var(--primary); font-weight: bold; }
+    .btn.pdf { background: var(--pdf); color: #ffffff; border-color: var(--pdf); font-weight: bold; }
+    .btn:hover { opacity: 0.88; }
     .date {
       color: var(--muted);
-      font-size: 0.85rem;
+      font-size: 0.84rem;
       direction: ltr;
       font-variant-numeric: tabular-nums;
     }
+
+    /* Load More */
+    .load-more-wrap {
+      text-align: center;
+      margin-top: 24px;
+    }
+    .load-more-btn {
+      background: var(--card);
+      color: var(--primary);
+      border: 1px solid var(--primary);
+      padding: 10px 28px;
+      border-radius: 25px;
+      font-size: 0.95rem;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    .load-more-btn:hover { background: var(--primary); color: #fff; }
+
+    /* Compare Floating Bar */
+    .compare-bar {
+      position: fixed;
+      bottom: 18px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--card);
+      border: 2px solid var(--primary);
+      border-radius: 30px;
+      padding: 10px 20px;
+      display: none;
+      align-items: center;
+      gap: 14px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+      z-index: 999;
+    }
+    .compare-bar.show { display: flex; }
+
+    /* Compare Modal */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.75);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 1000;
+      padding: 16px;
+    }
+    .modal-overlay.show { display: flex; }
+    .modal-content {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      max-width: 1000px;
+      width: 100%;
+      max-height: 85vh;
+      overflow: auto;
+      padding: 20px;
+    }
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 16px;
+    }
+    .compare-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.88rem;
+    }
+    .compare-table th, .compare-table td {
+      border: 1px solid var(--border);
+      padding: 10px;
+      text-align: left;
+      vertical-align: top;
+    }
+    [dir="rtl"] .compare-table th, [dir="rtl"] .compare-table td { text-align: right; }
+    .compare-table th { background: var(--btn-bg); color: var(--primary); width: 150px; }
 
     footer {
       text-align: center;
@@ -303,23 +475,30 @@
     }
     footer strong { color: var(--primary); }
 
-    @media (max-width: 700px) {
+    @media (max-width: 768px) {
       .stats-grid { grid-template-columns: repeat(2, 1fr); }
-      h1 { font-size: 1.5rem; margin-top: 32px; }
-      .lang-btn { top: 0; }
+      .charts-panel { grid-template-columns: 1fr; }
+      h1 { font-size: 1.55rem; }
+      .toolbar { flex-direction: column; align-items: stretch; }
+      .toolbar-group { justify-content: center; }
     }
   </style>
 </head>
 <body>
   <div class="container">
     <header>
-      <button class="lang-btn" id="langToggle" onclick="toggleLanguage()">العربية</button>
+      <div class="top-controls">
+        <button class="ctrl-btn" id="themeToggle" onclick="toggleTheme()">☀️</button>
+        <button class="ctrl-btn" id="langToggle" onclick="toggleLanguage()">العربية</button>
+      </div>
       <h1>AhmedSamir Nano Radar</h1>
       <p class="subtitle" id="subtitle">Autonomous Nanotechnology Research Tracking & Analysis Platform</p>
       <p class="meta-info" id="metaInfo">Loading data...</p>
       <div class="legend">
         <span class="legend-item"><span class="dot prep"></span> <span id="legendPrep">Synthesis Method</span></span>
         <span class="legend-item"><span class="dot char"></span> <span id="legendChar">Characterization</span></span>
+        <span class="legend-item"><span class="dot mat"></span> <span id="legendMat">Nanomaterial</span></span>
+        <span class="legend-item"><span class="dot app"></span> <span id="legendApp">Application</span></span>
       </div>
     </header>
 
@@ -343,9 +522,32 @@
       </div>
     </div>
 
+    <!-- Action Toolbar -->
+    <div class="toolbar">
+      <div class="toolbar-group">
+        <button class="btn" id="toggleChartsBtn" onclick="toggleCharts()">📊 Show Analytics Charts</button>
+      </div>
+      <div class="toolbar-group">
+        <button class="btn" id="exportCsvBtn" onclick="exportBookmarksCSV()">⬇ Export Saved (CSV)</button>
+        <button class="btn" id="exportBibBtn" onclick="exportBookmarksBibTeX()">⬇ Export Saved (BibTeX)</button>
+      </div>
+    </div>
+
+    <!-- Interactive Charts Panel -->
+    <div class="charts-panel" id="chartsPanel">
+      <div class="chart-card">
+        <h3 id="chartTitleMethods">Top Synthesis & Characterization Methods</h3>
+        <div class="chart-wrapper"><canvas id="methodsChart"></canvas></div>
+      </div>
+      <div class="chart-card">
+        <h3 id="chartTitleMaterials">Detected Nanomaterials Distribution</h3>
+        <div class="chart-wrapper"><canvas id="materialsChart"></canvas></div>
+      </div>
+    </div>
+
     <!-- Search -->
     <div class="search-box">
-      <input type="text" id="searchInput" placeholder="Search by material, symbol (Ag, TiO2), or method..." oninput="handleSearch()" />
+      <input type="text" id="searchInput" placeholder="Search by material, symbol (Ag, TiO2), method, or application..." oninput="handleSearch()" />
       <button class="clear-btn" id="clearSearch" onclick="clearSearchInput()">✕</button>
     </div>
     <div class="search-count" id="searchCount"></div>
@@ -356,6 +558,11 @@
     <!-- Papers List -->
     <div class="papers-list" id="papersList"></div>
 
+    <!-- Load More Button -->
+    <div class="load-more-wrap" id="loadMoreWrap" style="display:none;">
+      <button class="load-more-btn" id="loadMoreBtn" onclick="loadMorePapers()">Load More Papers</button>
+    </div>
+
     <!-- Footer with Full Name & Supervision -->
     <footer>
       <p id="footerText">
@@ -364,39 +571,110 @@
     </footer>
   </div>
 
+  <!-- Compare Floating Bar -->
+  <div class="compare-bar" id="compareBar">
+    <span id="compareCountText">0 selected</span>
+    <button class="btn primary" onclick="openCompareModal()" id="compareOpenBtn">Compare Now</button>
+    <button class="btn" onclick="clearCompare()" id="compareClearBtn">Clear</button>
+  </div>
+
+  <!-- Compare Modal -->
+  <div class="modal-overlay" id="compareModal" onclick="if(event.target===this) closeCompareModal()">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2 id="compareModalTitle" style="color:var(--primary);">Quick Paper Comparison</h2>
+        <button class="btn" onclick="closeCompareModal()">✕</button>
+      </div>
+      <div id="compareTableWrap"></div>
+    </div>
+  </div>
+
   <script>
     const PREP_METHODS = [
-      'Hydrothermal', 'Solvothermal', 'Sol-Gel', 'CVD', 'ALD',
-      'Green Synthesis', 'Electrospinning', 'Laser Ablation',
-      'Sputtering', 'Detonation Synthesis'
+      'Hydrothermal', 'Solvothermal', 'Sol-Gel', 'CVD', 'PVD', 'ALD',
+      'Green Synthesis', 'Co-precipitation', 'Electrospinning', 'Ball Milling',
+      'Laser Ablation', 'Sputtering', 'Electrodeposition', 'Microwave-assisted',
+      'Sonochemical', 'Microemulsion', 'Thermal Decomposition', 'Pyrolysis',
+      'Detonation Synthesis', 'Wet Chemical', 'Template-assisted', 'Photochemical'
     ];
-    const CHAR_METHODS = ['SEM / TEM', 'XRD', 'FTIR', 'UV-Vis', 'Raman', 'BET'];
+    const CHAR_METHODS = [
+      'SEM / TEM', 'XRD', 'FTIR', 'UV-Vis', 'XPS', 'Raman', 'DLS', 'TGA', 'AFM', 'BET'
+    ];
 
     const TAG_RULES = {
       'Hydrothermal': ['hydrothermal'],
       'Solvothermal': ['solvothermal'],
       'Sol-Gel': ['sol-gel', 'sol gel'],
       'CVD': ['cvd', 'chemical vapor deposition'],
+      'PVD': ['pvd', 'physical vapor deposition'],
       'ALD': ['ald', 'atomic layer deposition'],
-      'Green Synthesis': ['green synthesis', 'biosynthesis', 'plant extract'],
+      'Green Synthesis': ['green synthesis', 'biosynthesis', 'plant extract', 'eco-friendly synthesis', 'biogenic'],
+      'Co-precipitation': ['co-precipitation', 'coprecipitation'],
       'Electrospinning': ['electrospinning', 'electrospun'],
-      'Laser Ablation': ['laser ablation'],
-      'Sputtering': ['sputtering', 'sputtered'],
-      'Detonation Synthesis': ['detonation synthesis'],
-      'SEM / TEM': ['sem', 'tem', 'scanning electron microscopy', 'transmission electron microscopy'],
+      'Ball Milling': ['ball milling', 'mechanical milling', 'mechanochemical'],
+      'Laser Ablation': ['laser ablation', 'pulsed laser'],
+      'Sputtering': ['sputtering', 'sputtered', 'magnetron'],
+      'Electrodeposition': ['electrodeposition', 'electrochemical deposition'],
+      'Microwave-assisted': ['microwave-assisted', 'microwave synthesis'],
+      'Sonochemical': ['sonochemical', 'ultrasonic'],
+      'Microemulsion': ['microemulsion'],
+      'Thermal Decomposition': ['thermal decomposition'],
+      'Pyrolysis': ['pyrolysis', 'spray pyrolysis'],
+      'Detonation Synthesis': ['detonation', 'detonation-driven'],
+      'Wet Chemical': ['wet chemical', 'chemical reduction', 'polyol'],
+      'Template-assisted': ['template-assisted', 'template method'],
+      'Photochemical': ['photochemical', 'photoreduction'],
+      'SEM / TEM': ['sem', 'tem', 'hrtem', 'fesem', 'scanning electron', 'transmission electron'],
       'XRD': ['xrd', 'x-ray diffraction'],
-      'FTIR': ['ftir', 'fourier transform infrared'],
-      'UV-Vis': ['uv-vis', 'uv/vis'],
+      'FTIR': ['ftir', 'fourier transform infrared', 'fourier-transform infrared'],
+      'UV-Vis': ['uv-vis', 'uv/vis', 'uv-visible', 'absorbance', 'photoluminescence'],
+      'XPS': ['xps', 'x-ray photoelectron'],
       'Raman': ['raman'],
-      'BET': ['bet', 'brunauer']
+      'DLS': ['dls', 'dynamic light scattering'],
+      'TGA': ['tga', 'thermogravimetric'],
+      'AFM': ['afm', 'atomic force microscopy'],
+      'BET': ['bet', 'brunauer', 'surface area']
+    };
+
+    const MATERIAL_RULES = {
+      'ZnO': ['zno', 'zinc oxide'],
+      'TiO2': ['tio2', 'titanium dioxide'],
+      'Graphene': ['graphene', 'rgo', 'graphene oxide'],
+      'Carbon Dots': ['carbon dots', 'c-dots', 'cds', 'carbon quantum dots'],
+      'Silver NPs (Ag)': ['silver nanoparticles', 'ag nps', 'agnps', 'nano-silver'],
+      'Gold NPs (Au)': ['gold nanoparticles', 'au nps', 'aunps', 'nano-gold'],
+      'Fe3O4': ['fe3o4', 'magnetite', 'iron oxide'],
+      'CuO': ['cuo', 'copper oxide'],
+      'SiO2': ['sio2', 'silica nanoparticles'],
+      'Quantum Dots': ['quantum dots', 'qds'],
+      'MXene': ['mxene', 'ti3c2'],
+      'MOF': ['mof', 'metal-organic framework'],
+      'CNTs': ['carbon nanotube', 'cnt', 'mwcnt', 'swcnt'],
+      'Perovskite': ['perovskite']
+    };
+
+    const APP_RULES = {
+      'Photocatalysis': ['photocatalys', 'photocatalytic', 'dye degradation'],
+      'Drug Delivery': ['drug delivery', 'cancer', 'therapeutic', 'biomedical'],
+      'Solar Cells': ['solar cell', 'photovoltaic'],
+      'Water Treatment': ['water treatment', 'wastewater', 'adsorption', 'heavy metal'],
+      'Gas Sensors': ['gas sensor', 'sensing', 'biosensor'],
+      'Antibacterial': ['antibacterial', 'antimicrobial', 'bactericidal'],
+      'Batteries / Energy': ['battery', 'batteries', 'supercapacitor', 'energy storage', 'lithium-ion'],
+      'Catalysis': ['catalyst', 'catalytic', 'hydrogen evolution', 'her', 'oer']
     };
 
     let allPapers = [];
     let currentFilter = 'ALL';
     let currentLang = 'en';
+    let currentTheme = localStorage.getItem('nano_theme') || 'dark';
     let lastUpdatedStr = '';
     let bookmarks = JSON.parse(localStorage.getItem('nano_bookmarks') || '[]');
+    let compareList = [];
     let translationsCache = {};
+    let visibleCount = 15;
+    let methodsChartInstance = null;
+    let materialsChartInstance = null;
 
     const i18n = {
       en: {
@@ -404,22 +682,38 @@
         subtitle: 'Autonomous Nanotechnology Research Tracking & Analysis Platform',
         legendPrep: 'Synthesis Method',
         legendChar: 'Characterization',
+        legendMat: 'Nanomaterial',
+        legendApp: 'Application',
         lblTotal: 'Total Papers',
         lblPrep: 'Synthesis Papers',
         lblTop: 'Top Method',
         lblFav: 'Saved Papers',
-        searchPlaceholder: 'Search by material, symbol (Ag, TiO2), or method...',
+        toggleChartsShow: '📊 Show Analytics Charts',
+        toggleChartsHide: '📊 Hide Analytics Charts',
+        exportCsv: '⬇ Export Saved (CSV)',
+        exportBib: '⬇ Export Saved (BibTeX)',
+        chartMethods: 'Top Synthesis & Characterization Methods',
+        chartMaterials: 'Detected Nanomaterials Distribution',
+        searchPlaceholder: 'Search by material, symbol (Ag, TiO2), method, or application...',
         allBtn: 'All Papers',
         favBtn: 'Saved',
         readBtn: 'Read Paper',
+        pdfBtn: 'PDF',
         translateBtn: 'Translate to Arabic',
         translating: 'Translating...',
         translateFailed: 'Translation failed',
         originalBtn: 'Show Original',
-        citeBtn: 'Copy Citation',
-        copied: 'Copied',
+        citeBtn: 'Cite',
+        bibBtn: 'BibTeX',
+        copied: 'Copied ✓',
         noResults: 'No matching papers found.',
         found: (n) => `Found ${n} matching papers`,
+        loadMore: (rem) => `Load More Papers (${rem} remaining)`,
+        compareSelected: (n) => `${n}/3 selected for comparison`,
+        compareOpen: 'Compare Now',
+        compareClear: 'Clear',
+        compareTitle: 'Quick Paper Comparison',
+        noSavedExport: 'No saved papers to export yet!',
         lastUpdate: (d, n) => `Last Auto-Update: ${d} | Total Papers: ${n}`,
         footer: `© 2026 <strong>AhmedSamir Nano Radar</strong> — Under the supervision of <strong>AHMED SAMIR GHAZY ELMOWAFY ABDELRHIM</strong>`
       },
@@ -428,26 +722,55 @@
         subtitle: 'منصة رصد وتحليل أبحاث النانو تكنولوجي تلقائياً',
         legendPrep: 'طريقة تحضير',
         legendChar: 'توصيف وتحليل',
+        legendMat: 'المادة النانوية',
+        legendApp: 'التطبيق',
         lblTotal: 'إجمالي الأبحاث',
         lblPrep: 'أبحاث تحضير',
         lblTop: 'أكثر طريقة مكررة',
         lblFav: 'الأبحاث المحفوظة',
-        searchPlaceholder: 'ابحث عن مادة، رمز كيميائي (Ag, TiO2)، أو طريقة تحضير...',
+        toggleChartsShow: '📊 عرض الرسوم البيانية',
+        toggleChartsHide: '📊 إخفاء الرسوم البيانية',
+        exportCsv: '⬇ تصدير المحفوظة (CSV)',
+        exportBib: '⬇ تصدير المحفوظة (BibTeX)',
+        chartMethods: 'أكثر طرق التحضير والتوصيف تكراراً',
+        chartMaterials: 'توزيع المواد النانوية المكتشفة',
+        searchPlaceholder: 'ابحث عن مادة، رمز كيميائي (Ag, TiO2)، طريقة تحضير، أو تطبيق...',
         allBtn: 'كل الأبحاث',
         favBtn: 'المحفوظة',
         readBtn: 'اقرأ البحث',
+        pdfBtn: 'PDF',
         translateBtn: 'ترجمة للعربي',
         translating: 'جاري الترجمة...',
         translateFailed: 'فشلت الترجمة',
         originalBtn: 'عرض النص الأصلي',
         citeBtn: 'نسخ المرجع',
-        copied: 'تم النسخ',
+        bibBtn: 'BibTeX',
+        copied: 'تم النسخ ✓',
         noResults: 'لا توجد أبحاث مطابقة لبحثك.',
         found: (n) => `تم العثور على ${n} بحث مطابق`,
+        loadMore: (rem) => `عرض المزيد من الأبحاث (متبقي ${rem})`,
+        compareSelected: (n) => `تم اختيار ${n}/3 للمقارنة`,
+        compareOpen: 'قارن الآن',
+        compareClear: 'مسح',
+        compareTitle: 'مقارنة سريعة بين الأبحاث',
+        noSavedExport: 'لا توجد أبحاث محفوظة لتصديرها بعد!',
         lastUpdate: (d, n) => `آخر تحديث تلقائي: ${d} | عدد الأبحاث: ${n}`,
         footer: `© 2026 <strong>AhmedSamir Nano Radar</strong> — تحت إشراف <strong>AHMED SAMIR GHAZY ELMOWAFY ABDELRHIM</strong>`
       }
     };
+
+    function applyTheme() {
+      document.documentElement.setAttribute('data-theme', currentTheme);
+      document.getElementById('themeToggle').textContent = currentTheme === 'dark' ? '☀️' : '🌙';
+    }
+    function toggleTheme() {
+      currentTheme = currentTheme === 'dark' ? 'light' : 'dark';
+      localStorage.setItem('nano_theme', currentTheme);
+      applyTheme();
+      if (document.getElementById('chartsPanel').classList.contains('show')) {
+        renderCharts();
+      }
+    }
 
     function cleanTextForTranslation(text) {
       if (!text) return '';
@@ -468,22 +791,42 @@
       const isoMatch = String(raw).match(/(\d{4}-\d{2}-\d{2})/);
       if (isoMatch) return isoMatch[1];
       const parsed = new Date(raw);
-      if (!isNaN(parsed.getTime())) {
-        return parsed.toISOString().slice(0, 10);
-      }
+      if (!isNaN(parsed.getTime())) return parsed.toISOString().slice(0, 10);
       return String(raw).trim();
     }
 
-    function detectTags(paper) {
-      if (paper.tags && paper.tags.length > 0) return paper.tags;
-      const text = `${paper.title || ''} ${paper.summary || ''}`.toLowerCase();
+    function isRecentPaper(dateStr) {
+      if (!dateStr) return false;
+      const d = new Date(dateStr);
+      if (isNaN(d.getTime())) return false;
+      const diffHours = (Date.now() - d.getTime()) / (1000 * 60 * 60);
+      return diffHours >= 0 && diffHours <= 48;
+    }
+
+    function getPdfLink(link) {
+      if (!link) return '#';
+      if (link.includes('arxiv.org/abs/')) {
+        return link.replace('arxiv.org/abs/', 'arxiv.org/pdf/') + '.pdf';
+      }
+      return link;
+    }
+
+    function detectFromRules(text, rules) {
+      const lower = text.toLowerCase();
       const found = [];
-      for (const [tag, keywords] of Object.entries(TAG_RULES)) {
-        if (keywords.some(k => new RegExp(`\\b${k}\\b`, 'i').test(text))) {
-          found.push(tag);
+      for (const [label, keywords] of Object.entries(rules)) {
+        if (keywords.some(k => new RegExp(`\\b${escapeRegExp(k)}`, 'i').test(lower))) {
+          found.push(label);
         }
       }
       return found;
+    }
+
+    function detectTags(paper) {
+      const existing = paper.methods || paper.tags || [];
+      const text = `${paper.title || ''} ${paper.summary || ''}`;
+      const fromRules = detectFromRules(text, TAG_RULES);
+      return [...new Set([...existing.filter(t => t !== 'Nanomaterials Synthesis'), ...fromRules])];
     }
 
     function escapeRegExp(str) {
@@ -494,11 +837,9 @@
       if (!query) return true;
       const escaped = escapeRegExp(query);
       if (query.length <= 2) {
-        const regex = new RegExp(`\\b${escaped}\\b`, 'i');
-        return regex.test(text);
-      } else {
-        return text.toLowerCase().includes(query.toLowerCase());
+        return new RegExp(`\\b${escaped}\\b`, 'i').test(text);
       }
+      return text.toLowerCase().includes(query.toLowerCase());
     }
 
     function highlightText(text, query) {
@@ -515,11 +856,17 @@
         const res = await fetch('papers.json?t=' + Date.now());
         const data = await res.json();
         const rawPapers = data.papers || data || [];
-        allPapers = rawPapers.map(p => ({
-          ...p,
-          tags: detectTags(p),
-          displayDate: formatPaperDate(p)
-        }));
+        allPapers = rawPapers.map(p => {
+          const text = `${p.title || ''} ${p.summary || ''}`;
+          return {
+            ...p,
+            tags: detectTags(p),
+            materials: p.materials && p.materials.length ? p.materials : detectFromRules(text, MATERIAL_RULES),
+            applications: p.applications && p.applications.length ? p.applications : detectFromRules(text, APP_RULES),
+            displayDate: formatPaperDate(p),
+            pdfLink: p.pdf_link || getPdfLink(p.link)
+          };
+        });
         lastUpdatedStr = data.last_updated || new Date().toISOString().slice(0, 16).replace('T', ' ') + ' UTC';
         document.getElementById('metaInfo').textContent = i18n[currentLang].lastUpdate(lastUpdatedStr, allPapers.length);
         updateStats();
@@ -545,23 +892,105 @@
       document.getElementById('statTop').textContent = topTag;
     }
 
+    function toggleCharts() {
+      const panel = document.getElementById('chartsPanel');
+      const btn = document.getElementById('toggleChartsBtn');
+      const t = i18n[currentLang];
+      const showing = panel.classList.toggle('show');
+      btn.textContent = showing ? t.toggleChartsHide : t.toggleChartsShow;
+      if (showing) renderCharts();
+    }
+
+    function renderCharts() {
+      const textColor = currentTheme === 'dark' ? '#cbd5e1' : '#334155';
+      const gridColor = currentTheme === 'dark' ? '#334155' : '#e2e8f0';
+
+      const methodFreq = {};
+      allPapers.forEach(p => p.tags.forEach(tag => {
+        methodFreq[tag] = (methodFreq[tag] || 0) + 1;
+      }));
+      const topMethods = Object.entries(methodFreq).sort((a, b) => b[1] - a[1]).slice(0, 8);
+
+      const matFreq = {};
+      allPapers.forEach(p => p.materials.forEach(m => {
+        matFreq[m] = (matFreq[m] || 0) + 1;
+      }));
+      const topMats = Object.entries(matFreq).sort((a, b) => b[1] - a[1]).slice(0, 8);
+
+      if (methodsChartInstance) methodsChartInstance.destroy();
+      methodsChartInstance = new Chart(document.getElementById('methodsChart'), {
+        type: 'bar',
+        data: {
+          labels: topMethods.map(x => x[0]),
+          datasets: [{
+            label: 'Papers',
+            data: topMethods.map(x => x[1]),
+            backgroundColor: '#10b981',
+            borderRadius: 6
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: { legend: { display: false } },
+          scales: {
+            x: { ticks: { color: textColor }, grid: { display: false } },
+            y: { ticks: { color: textColor, precision: 0 }, grid: { color: gridColor } }
+          }
+        }
+      });
+
+      if (materialsChartInstance) materialsChartInstance.destroy();
+      materialsChartInstance = new Chart(document.getElementById('materialsChart'), {
+        type: 'doughnut',
+        data: {
+          labels: topMats.length ? topMats.map(x => x[0]) : ['No Data'],
+          datasets: [{
+            data: topMats.length ? topMats.map(x => x[1]) : [1],
+            backgroundColor: ['#8b5cf6', '#38bdf8', '#10b981', '#ec4899', '#f59e0b', '#3b82f6', '#ef4444', '#14b8a6']
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: { position: 'right', labels: { color: textColor, boxWidth: 12, font: { size: 11 } } }
+          }
+        }
+      });
+    }
+
     function renderFilters() {
       const container = document.getElementById('filtersContainer');
       const t = i18n[currentLang];
-      const allTags = new Set([...PREP_METHODS, ...CHAR_METHODS]);
-      allPapers.forEach(p => (p.tags || []).forEach(tag => allTags.add(tag)));
+      const usedTags = new Set();
+      const usedMats = new Set();
+      const usedApps = new Set();
+
+      allPapers.forEach(p => {
+        (p.tags || []).forEach(tag => usedTags.add(tag));
+        (p.materials || []).forEach(m => usedMats.add(m));
+        (p.applications || []).forEach(a => usedApps.add(a));
+      });
 
       let html = `<button class="chip ${currentFilter === 'ALL' ? 'active' : ''}" onclick="setFilter('ALL')">${t.allBtn}</button>`;
       html += `<button class="chip fav-chip ${currentFilter === 'FAV' ? 'active' : ''}" onclick="setFilter('FAV')">★ ${t.favBtn} (${bookmarks.length})</button>`;
 
-      [...allTags].sort().forEach(tag => {
+      [...usedTags].sort().forEach(tag => {
         html += `<button class="chip ${currentFilter === tag ? 'active' : ''}" onclick="setFilter('${tag}')">${tag}</button>`;
+      });
+      [...usedMats].sort().forEach(mat => {
+        html += `<button class="chip mat-chip ${currentFilter === 'MAT:' + mat ? 'active' : ''}" onclick="setFilter('MAT:${mat}')">${mat}</button>`;
+      });
+      [...usedApps].sort().forEach(app => {
+        html += `<button class="chip app-chip ${currentFilter === 'APP:' + app ? 'active' : ''}" onclick="setFilter('APP:${app}')">${app}</button>`;
       });
       container.innerHTML = html;
     }
 
     function setFilter(f) {
       currentFilter = f;
+      visibleCount = 15;
       renderFilters();
       renderPapers();
     }
@@ -569,12 +998,19 @@
     function handleSearch() {
       const val = document.getElementById('searchInput').value.trim();
       document.getElementById('clearSearch').style.display = val ? 'block' : 'none';
+      visibleCount = 15;
       renderPapers();
     }
 
     function clearSearchInput() {
       document.getElementById('searchInput').value = '';
       document.getElementById('clearSearch').style.display = 'none';
+      visibleCount = 15;
+      renderPapers();
+    }
+
+    function loadMorePapers() {
+      visibleCount += 15;
       renderPapers();
     }
 
@@ -590,6 +1026,58 @@
       renderPapers();
     }
 
+    function toggleCompare(idx) {
+      if (compareList.includes(idx)) {
+        compareList = compareList.filter(i => i !== idx);
+      } else {
+        if (compareList.length >= 3) {
+          alert(currentLang === 'ar' ? 'يمكنك مقارنة 3 أبحاث كحد أقصى' : 'You can compare up to 3 papers at a time.');
+          return;
+        }
+        compareList.push(idx);
+      }
+      updateCompareBar();
+      renderPapers();
+    }
+
+    function updateCompareBar() {
+      const bar = document.getElementById('compareBar');
+      const t = i18n[currentLang];
+      if (compareList.length > 0) {
+        bar.classList.add('show');
+        document.getElementById('compareCountText').textContent = t.compareSelected(compareList.length);
+      } else {
+        bar.classList.remove('show');
+      }
+    }
+
+    function clearCompare() {
+      compareList = [];
+      updateCompareBar();
+      renderPapers();
+    }
+
+    function openCompareModal() {
+      const wrap = document.getElementById('compareTableWrap');
+      const papers = compareList.map(i => allPapers[i]);
+      const rows = [
+        { label: currentLang === 'ar' ? 'العنوان' : 'Title', fn: p => `<strong>${p.title}</strong>` },
+        { label: currentLang === 'ar' ? 'التاريخ' : 'Date', fn: p => p.displayDate },
+        { label: currentLang === 'ar' ? 'المواد النانوية' : 'Materials', fn: p => p.materials.join(', ') || '-' },
+        { label: currentLang === 'ar' ? 'الطرق والتوصيف' : 'Methods & Char', fn: p => p.tags.join(', ') || '-' },
+        { label: currentLang === 'ar' ? 'التطبيقات' : 'Applications', fn: p => p.applications.join(', ') || '-' },
+        { label: currentLang === 'ar' ? 'الرابط' : 'Link', fn: p => `<a href="${p.link}" target="_blank" style="color:var(--primary);">arXiv</a> | <a href="${p.pdfLink}" target="_blank" style="color:var(--pdf);">PDF</a>` }
+      ];
+      wrap.innerHTML = `<table class="compare-table">${rows.map(r =>
+        `<tr><th>${r.label}</th>${papers.map(p => `<td>${r.fn(p)}</td>`).join('')}</tr>`
+      ).join('')}</table>`;
+      document.getElementById('compareModal').classList.add('show');
+    }
+
+    function closeCompareModal() {
+      document.getElementById('compareModal').classList.remove('show');
+    }
+
     function copyCitation(idx, btn) {
       const p = allPapers[idx];
       const year = (p.displayDate || '').slice(0, 4) || '2026';
@@ -599,6 +1087,52 @@
         btn.textContent = i18n[currentLang].copied;
         setTimeout(() => btn.textContent = old, 1800);
       });
+    }
+
+    function copyBibTeX(idx, btn) {
+      const p = allPapers[idx];
+      const year = (p.displayDate || '').slice(0, 4) || '2026';
+      const key = 'nano' + year + '_' + idx;
+      const bib = `@article{${key},\n  title={${p.title}},\n  year={${year}},\n  journal={arXiv preprint},\n  url={${p.link}}\n}`;
+      navigator.clipboard.writeText(bib).then(() => {
+        const old = btn.textContent;
+        btn.textContent = i18n[currentLang].copied;
+        setTimeout(() => btn.textContent = old, 1800);
+      });
+    }
+
+    function exportBookmarksCSV() {
+      const saved = allPapers.filter(p => bookmarks.includes(p.link));
+      if (!saved.length) return alert(i18n[currentLang].noSavedExport);
+      const header = ['Title', 'Date', 'Materials', 'Methods', 'Applications', 'Link', 'PDF'];
+      const rows = saved.map(p => [
+        `"${p.title.replace(/"/g, '""')}"`,
+        p.displayDate,
+        `"${p.materials.join('; ')}"`,
+        `"${p.tags.join('; ')}"`,
+        `"${p.applications.join('; ')}"`,
+        p.link,
+        p.pdfLink
+      ].join(','));
+      const blob = new Blob([[header.join(','), ...rows].join('\n')], { type: 'text/csv;charset=utf-8;' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'nano_radar_saved_papers.csv';
+      a.click();
+    }
+
+    function exportBookmarksBibTeX() {
+      const saved = allPapers.filter(p => bookmarks.includes(p.link));
+      if (!saved.length) return alert(i18n[currentLang].noSavedExport);
+      const bibs = saved.map((p, i) => {
+        const year = (p.displayDate || '').slice(0, 4) || '2026';
+        return `@article{nano${year}_${i},\n  title={${p.title}},\n  year={${year}},\n  journal={arXiv preprint},\n  url={${p.link}}\n}`;
+      }).join('\n\n');
+      const blob = new Blob([bibs], { type: 'text/plain;charset=utf-8;' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'nano_radar_saved_papers.bib';
+      a.click();
     }
 
     async function translatePaper(id, btn) {
@@ -659,9 +1193,11 @@
 
       const filtered = allPapers.filter(p => {
         if (currentFilter === 'FAV' && !bookmarks.includes(p.link)) return false;
-        if (currentFilter !== 'ALL' && currentFilter !== 'FAV' && !(p.tags || []).includes(currentFilter)) return false;
+        if (currentFilter.startsWith('MAT:') && !p.materials.includes(currentFilter.slice(4))) return false;
+        if (currentFilter.startsWith('APP:') && !p.applications.includes(currentFilter.slice(4))) return false;
+        if (currentFilter !== 'ALL' && currentFilter !== 'FAV' && !currentFilter.startsWith('MAT:') && !currentFilter.startsWith('APP:') && !(p.tags || []).includes(currentFilter)) return false;
         if (query) {
-          const combined = `${p.title} ${p.summary} ${(p.tags || []).join(' ')}`;
+          const combined = `${p.title} ${p.summary} ${(p.tags || []).join(' ')} ${(p.materials || []).join(' ')} ${(p.applications || []).join(' ')}`;
           return matchesQuery(combined, query);
         }
         return true;
@@ -673,36 +1209,61 @@
 
       if (filtered.length === 0) {
         list.innerHTML = `<p style="text-align:center;color:var(--muted);padding:30px;">${t.noResults}</p>`;
+        document.getElementById('loadMoreWrap').style.display = 'none';
         return;
       }
 
-      list.innerHTML = filtered.map(p => {
+      const toShow = filtered.slice(0, visibleCount);
+      list.innerHTML = toShow.map(p => {
         const idx = allPapers.indexOf(p);
         const isFav = bookmarks.includes(p.link);
-        const tagsHtml = (p.tags || []).map(tag => {
-          const cls = PREP_METHODS.includes(tag) ? 'prep' : 'char';
-          return `<span class="tag ${cls}">${tag}</span>`;
-        }).join('');
+        const isComp = compareList.includes(idx);
+        const newBadge = isRecentPaper(p.displayDate) ? `<span class="new-badge">NEW</span>` : '';
+
+        const tagsHtml = [
+          ...(p.tags || []).map(tag => `<span class="tag ${PREP_METHODS.includes(tag) ? 'prep' : 'char'}">${tag}</span>`),
+          ...(p.materials || []).map(m => `<span class="tag mat">${m}</span>`),
+          ...(p.applications || []).map(a => `<span class="tag app">${a}</span>`)
+        ].join('');
+
+        const waShare = `https://wa.me/?text=${encodeURIComponent(p.title + ' - ' + p.link)}`;
+        const liShare = `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(p.link)}`;
 
         return `
           <div class="paper-card">
             <div class="card-header">
-              <div class="paper-title">${highlightText(p.title, query)}</div>
-              <button class="fav-btn ${isFav ? 'saved' : ''}" onclick="toggleBookmark('${p.link}')">★</button>
+              <div class="paper-title">${highlightText(p.title, query)}${newBadge}</div>
+              <div class="card-header-actions">
+                <button class="icon-btn ${isComp ? 'comparing' : ''}" title="Compare" onclick="toggleCompare(${idx})">⚖</button>
+                <button class="icon-btn ${isFav ? 'saved' : ''}" title="Save" onclick="toggleBookmark('${p.link}')">★</button>
+              </div>
             </div>
             <div class="tags">${tagsHtml}</div>
             <div class="summary" id="summary-${idx}">${highlightText(p.summary, query)}</div>
             <div class="card-footer">
               <div class="actions">
                 <a class="btn primary" href="${p.link}" target="_blank">${t.readBtn}</a>
+                <a class="btn pdf" href="${p.pdfLink}" target="_blank">${t.pdfBtn}</a>
                 <button class="btn" onclick="translatePaper(${idx}, this)">${t.translateBtn}</button>
                 <button class="btn" onclick="copyCitation(${idx}, this)">${t.citeBtn}</button>
+                <button class="btn" onclick="copyBibTeX(${idx}, this)">${t.bibBtn}</button>
+                <a class="btn" href="${waShare}" target="_blank" title="Share on WhatsApp">WA</a>
+                <a class="btn" href="${liShare}" target="_blank" title="Share on LinkedIn">in</a>
               </div>
               <div class="date">${p.displayDate}</div>
             </div>
           </div>
         `;
       }).join('');
+
+      const remaining = filtered.length - toShow.length;
+      const loadMoreWrap = document.getElementById('loadMoreWrap');
+      if (remaining > 0) {
+        loadMoreWrap.style.display = 'block';
+        document.getElementById('loadMoreBtn').textContent = t.loadMore(remaining);
+      } else {
+        loadMoreWrap.style.display = 'none';
+      }
 
       if (window.MathJax && MathJax.typesetPromise) {
         MathJax.typesetPromise();
@@ -721,16 +1282,29 @@
       }
       document.getElementById('legendPrep').textContent = t.legendPrep;
       document.getElementById('legendChar').textContent = t.legendChar;
+      document.getElementById('legendMat').textContent = t.legendMat;
+      document.getElementById('legendApp').textContent = t.legendApp;
       document.getElementById('lblTotal').textContent = t.lblTotal;
       document.getElementById('lblPrep').textContent = t.lblPrep;
       document.getElementById('lblTop').textContent = t.lblTop;
       document.getElementById('lblFav').textContent = t.lblFav;
+      const chartsOpen = document.getElementById('chartsPanel').classList.contains('show');
+      document.getElementById('toggleChartsBtn').textContent = chartsOpen ? t.toggleChartsHide : t.toggleChartsShow;
+      document.getElementById('exportCsvBtn').textContent = t.exportCsv;
+      document.getElementById('exportBibBtn').textContent = t.exportBib;
+      document.getElementById('chartTitleMethods').textContent = t.chartMethods;
+      document.getElementById('chartTitleMaterials').textContent = t.chartMaterials;
       document.getElementById('searchInput').placeholder = t.searchPlaceholder;
+      document.getElementById('compareOpenBtn').textContent = t.compareOpen;
+      document.getElementById('compareClearBtn').textContent = t.compareClear;
+      document.getElementById('compareModalTitle').textContent = t.compareTitle;
       document.getElementById('footerText').innerHTML = t.footer;
+      updateCompareBar();
       renderFilters();
       renderPapers();
     }
 
+    applyTheme();
     loadData();
   </script>
 </body>
