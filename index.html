@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AhmedSamir Nano Radar | منصة رصد وتحليل أبحاث النانو تكنولوجي</title>
+  <title>AhmedSamir Nano Radar | Autonomous Nanotechnology Research Platform</title>
 
   <!-- Google Search Console Verification -->
   <meta name="google-site-verification" content="Uv0WWJwTXDt83rmBgjF7612gusjiYEwPLbwDwF0M9Lg" />
@@ -56,7 +56,7 @@
     .lang-btn {
       position: absolute;
       top: 0;
-      left: 0;
+      right: 0;
       background: var(--card);
       color: var(--primary);
       border: 1px solid var(--border);
@@ -66,7 +66,7 @@
       font-size: 0.9rem;
       font-weight: bold;
     }
-    [dir="ltr"] .lang-btn { left: auto; right: 0; }
+    [dir="rtl"] .lang-btn { right: auto; left: 0; }
     .lang-btn:hover { background: var(--primary); color: var(--bg); }
 
     h1 {
@@ -126,7 +126,7 @@
     .search-box input:focus { border-color: var(--primary); }
     .clear-btn {
       position: absolute;
-      left: 14px;
+      right: 14px;
       top: 50%;
       transform: translateY(-50%);
       background: none;
@@ -136,7 +136,7 @@
       cursor: pointer;
       display: none;
     }
-    [dir="ltr"] .clear-btn { left: auto; right: 14px; }
+    [dir="rtl"] .clear-btn { right: auto; left: 14px; }
     .search-count {
       text-align: center;
       font-size: 0.85rem;
@@ -215,9 +215,9 @@
       flex-wrap: wrap;
       gap: 8px;
       margin-bottom: 12px;
-      justify-content: flex-end;
+      justify-content: flex-start;
     }
-    [dir="ltr"] .tags { justify-content: flex-start; }
+    [dir="rtl"] .tags { justify-content: flex-end; }
     .tag {
       font-size: 0.78rem;
       padding: 4px 10px;
@@ -303,13 +303,13 @@
 <body>
   <div class="container">
     <header>
-      <button class="lang-btn" id="langToggle" onclick="toggleLanguage()">English</button>
+      <button class="lang-btn" id="langToggle" onclick="toggleLanguage()">العربية</button>
       <h1>AhmedSamir Nano Radar</h1>
-      <p class="subtitle" id="subtitle">منصة رصد وتحليل أبحاث النانو تكنولوجي تلقائياً</p>
-      <p class="meta-info" id="metaInfo">جاري تحميل البيانات...</p>
+      <p class="subtitle" id="subtitle">Autonomous Nanotechnology Research Tracking & Analysis Platform</p>
+      <p class="meta-info" id="metaInfo">Loading data...</p>
       <div class="legend">
-        <span class="legend-item"><span class="dot prep"></span> <span id="legendPrep">طريقة تحضير</span></span>
-        <span class="legend-item"><span class="dot char"></span> <span id="legendChar">توصيف وتحليل</span></span>
+        <span class="legend-item"><span class="dot prep"></span> <span id="legendPrep">Synthesis Method</span></span>
+        <span class="legend-item"><span class="dot char"></span> <span id="legendChar">Characterization</span></span>
       </div>
     </header>
 
@@ -317,25 +317,25 @@
     <div class="stats-grid">
       <div class="stat-card">
         <div class="stat-value" id="statTotal">0</div>
-        <div class="stat-label" id="lblTotal">إجمالي الأبحاث</div>
+        <div class="stat-label" id="lblTotal">Total Papers</div>
       </div>
       <div class="stat-card">
         <div class="stat-value prep" id="statPrep">0</div>
-        <div class="stat-label" id="lblPrep">أبحاث تحضير</div>
+        <div class="stat-label" id="lblPrep">Synthesis Papers</div>
       </div>
       <div class="stat-card">
         <div class="stat-value" id="statTop">-</div>
-        <div class="stat-label" id="lblTop">أكثر طريقة مكررة</div>
+        <div class="stat-label" id="lblTop">Top Method</div>
       </div>
       <div class="stat-card">
         <div class="stat-value fav" id="statFav">0</div>
-        <div class="stat-label" id="lblFav">الأبحاث المحفوظة</div>
+        <div class="stat-label" id="lblFav">Saved Papers</div>
       </div>
     </div>
 
     <!-- Search -->
     <div class="search-box">
-      <input type="text" id="searchInput" placeholder="ابحث عن مادة، رمز كيميائي (Ag, TiO2)، أو طريقة تحضير..." oninput="handleSearch()" />
+      <input type="text" id="searchInput" placeholder="Search by material, symbol (Ag, TiO2), or method..." oninput="handleSearch()" />
       <button class="clear-btn" id="clearSearch" onclick="clearSearchInput()">✕</button>
     </div>
     <div class="search-count" id="searchCount"></div>
@@ -349,7 +349,7 @@
     <!-- Footer with Full Name & Supervision -->
     <footer>
       <p id="footerText">
-        © 2026 <strong>AhmedSamir Nano Radar</strong> — تحت إشراف <strong>AHMED SAMIR GHAZY ELMOWAFY ABDELRHIM</strong>
+        © 2026 <strong>AhmedSamir Nano Radar</strong> — Under the supervision of <strong>AHMED SAMIR GHAZY ELMOWAFY ABDELRHIM</strong>
       </p>
     </footer>
   </div>
@@ -383,36 +383,12 @@
 
     let allPapers = [];
     let currentFilter = 'ALL';
-    let currentLang = 'ar';
+    let currentLang = 'en';
     let lastUpdatedStr = '';
     let bookmarks = JSON.parse(localStorage.getItem('nano_bookmarks') || '[]');
     let translationsCache = {};
 
     const i18n = {
-      ar: {
-        langBtn: 'English',
-        subtitle: 'منصة رصد وتحليل أبحاث النانو تكنولوجي تلقائياً',
-        legendPrep: 'طريقة تحضير',
-        legendChar: 'توصيف وتحليل',
-        lblTotal: 'إجمالي الأبحاث',
-        lblPrep: 'أبحاث تحضير',
-        lblTop: 'أكثر طريقة مكررة',
-        lblFav: 'الأبحاث المحفوظة',
-        searchPlaceholder: 'ابحث عن مادة، رمز كيميائي (Ag, TiO2)، أو طريقة تحضير...',
-        allBtn: 'كل الأبحاث',
-        favBtn: 'المحفوظة',
-        readBtn: 'اقرأ البحث',
-        translateBtn: 'ترجمة للعربي',
-        translating: 'جاري الترجمة...',
-        translateFailed: 'فشلت الترجمة',
-        originalBtn: 'عرض النص الأصلي',
-        citeBtn: 'نسخ المرجع',
-        copied: 'تم النسخ',
-        noResults: 'لا توجد أبحاث مطابقة لبحثك.',
-        found: (n) => `تم العثور على ${n} بحث مطابق`,
-        lastUpdate: (d, n) => `آخر تحديث تلقائي: ${d} | عدد الأبحاث: ${n}`,
-        footer: `© 2026 <strong>AhmedSamir Nano Radar</strong> — تحت إشراف <strong>AHMED SAMIR GHAZY ELMOWAFY ABDELRHIM</strong>`
-      },
       en: {
         langBtn: 'العربية',
         subtitle: 'Autonomous Nanotechnology Research Tracking & Analysis Platform',
@@ -436,8 +412,45 @@
         found: (n) => `Found ${n} matching papers`,
         lastUpdate: (d, n) => `Last Auto-Update: ${d} | Total Papers: ${n}`,
         footer: `© 2026 <strong>AhmedSamir Nano Radar</strong> — Under the supervision of <strong>AHMED SAMIR GHAZY ELMOWAFY ABDELRHIM</strong>`
+      },
+      ar: {
+        langBtn: 'English',
+        subtitle: 'منصة رصد وتحليل أبحاث النانو تكنولوجي تلقائياً',
+        legendPrep: 'طريقة تحضير',
+        legendChar: 'توصيف وتحليل',
+        lblTotal: 'إجمالي الأبحاث',
+        lblPrep: 'أبحاث تحضير',
+        lblTop: 'أكثر طريقة مكررة',
+        lblFav: 'الأبحاث المحفوظة',
+        searchPlaceholder: 'ابحث عن مادة، رمز كيميائي (Ag, TiO2)، أو طريقة تحضير...',
+        allBtn: 'كل الأبحاث',
+        favBtn: 'المحفوظة',
+        readBtn: 'اقرأ البحث',
+        translateBtn: 'ترجمة للعربي',
+        translating: 'جاري الترجمة...',
+        translateFailed: 'فشلت الترجمة',
+        originalBtn: 'عرض النص الأصلي',
+        citeBtn: 'نسخ المرجع',
+        copied: 'تم النسخ',
+        noResults: 'لا توجد أبحاث مطابقة لبحثك.',
+        found: (n) => `تم العثور على ${n} بحث مطابق`,
+        lastUpdate: (d, n) => `آخر تحديث تلقائي: ${d} | عدد الأبحاث: ${n}`,
+        footer: `© 2026 <strong>AhmedSamir Nano Radar</strong> — تحت إشراف <strong>AHMED SAMIR GHAZY ELMOWAFY ABDELRHIM</strong>`
       }
     };
+
+    function cleanTextForTranslation(text) {
+      if (!text) return '';
+      return text
+        .replace(/\$+/g, '')
+        .replace(/&amp;/g, 'and')
+        .replace(/&lt;/g, '<')
+        .replace(/&gt;/g, '>')
+        .replace(/&quot;/g, '"')
+        .replace(/&#\d+;/g, '')
+        .replace(/\s+/g, ' ')
+        .trim();
+    }
 
     function formatPaperDate(paper) {
       const raw = paper.date || paper.published || paper.updated || paper.pubDate || '';
@@ -503,7 +516,7 @@
         renderFilters();
         renderPapers();
       } catch (e) {
-        document.getElementById('metaInfo').textContent = 'تعذر تحميل ملف papers.json';
+        document.getElementById('metaInfo').textContent = 'Failed to load papers.json';
       }
     }
 
@@ -579,14 +592,15 @@
     }
 
     async function translatePaper(id, btn) {
-      const text = allPapers[id].summary;
+      const rawText = allPapers[id].summary;
+      const cleanInput = cleanTextForTranslation(rawText);
       const summaryEl = document.getElementById(`summary-${id}`);
       const t = i18n[currentLang];
 
       if (summaryEl.classList.contains('translated')) {
         summaryEl.classList.remove('translated');
         const q = document.getElementById('searchInput').value.trim();
-        summaryEl.innerHTML = highlightText(text, q);
+        summaryEl.innerHTML = highlightText(rawText, q);
         btn.textContent = t.translateBtn;
         return;
       }
@@ -600,11 +614,11 @@
 
       btn.textContent = t.translating;
       try {
-        const url = `https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=ar&dt=t&q=${encodeURIComponent(text)}`;
+        const url = `https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=ar&dt=t&q=${encodeURIComponent(cleanInput)}`;
         const res = await fetch(url);
         if (!res.ok) throw new Error('Google failed');
         const data = await res.json();
-        const translated = data[0].map(item => item[0]).join('');
+        const translated = cleanTextForTranslation(data[0].map(item => item[0]).join(''));
         if (!translated) throw new Error('Empty translation');
         translationsCache[id] = translated;
         summaryEl.textContent = translated;
@@ -612,10 +626,10 @@
         btn.textContent = t.originalBtn;
       } catch (e1) {
         try {
-          const shortText = text.length > 480 ? text.slice(0, 480) + '...' : text;
+          const shortText = cleanInput.length > 480 ? cleanInput.slice(0, 480) + '...' : cleanInput;
           const res2 = await fetch(`https://api.mymemory.translated.net/get?q=${encodeURIComponent(shortText)}&langpair=en|ar`);
           const data2 = await res2.json();
-          const translated2 = data2?.responseData?.translatedText;
+          const translated2 = cleanTextForTranslation(data2?.responseData?.translatedText || '');
           if (!translated2) throw new Error('MyMemory failed');
           translationsCache[id] = translated2;
           summaryEl.textContent = translated2;
@@ -686,7 +700,7 @@
     }
 
     function toggleLanguage() {
-      currentLang = currentLang === 'ar' ? 'en' : 'ar';
+      currentLang = currentLang === 'en' ? 'ar' : 'en';
       document.documentElement.lang = currentLang;
       document.documentElement.dir = currentLang === 'ar' ? 'rtl' : 'ltr';
       const t = i18n[currentLang];
