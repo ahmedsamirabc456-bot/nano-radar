@@ -4,6 +4,17 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>AhmedSamir Nano Radar | Autonomous Nanotechnology Research Feed</title>
+
+  <!-- مكتبة MathJax لعرض الرموز الكيميائية والمعادلات بشكل نظيف -->
+  <script>
+    window.MathJax = {
+      tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] },
+      svg: { fontCache: 'global' },
+      startup: { typeset: false }
+    };
+  </script>
+  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+
   <style>
     :root {
       --bg: #0f172a;
@@ -16,6 +27,7 @@
       --summary: #cbd5e1;
       --syn-bg: #059669;   /* أخضر لطرق التحضير */
       --char-bg: #0284c7;  /* أزرق لطرق التوصيف */
+      --gold: #facc15;
     }
     body {
       font-family: system-ui, -apple-system, sans-serif;
@@ -65,6 +77,32 @@
       font-size: 0.88rem;
       margin-top: 10px;
     }
+
+    /* شريط الإحصائيات الذكي */
+    .stats-bar {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 12px;
+      margin: 20px 0 10px;
+    }
+    .stat-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px;
+      text-align: center;
+    }
+    .stat-num {
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--accent);
+    }
+    .stat-label {
+      font-size: 0.78rem;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
     .legend {
       display: flex;
       justify-content: center;
@@ -92,7 +130,7 @@
     .search-container {
       position: relative;
       max-width: 600px;
-      margin: 22px auto 12px;
+      margin: 20px auto 12px;
       display: flex;
       align-items: center;
     }
@@ -133,9 +171,8 @@
       margin-bottom: 10px;
     }
 
-    /* تظليل الكلمة المبحوث عنها */
     mark {
-      background: #facc15;
+      background: var(--gold);
       color: #0f172a;
       padding: 0 3px;
       border-radius: 3px;
@@ -166,6 +203,12 @@
       border-color: var(--accent);
       font-weight: bold;
     }
+    .filter-btn.fav-active {
+      background: var(--gold);
+      color: #0f172a;
+      border-color: var(--gold);
+      font-weight: bold;
+    }
 
     .card {
       background: var(--card);
@@ -173,8 +216,37 @@
       border-radius: 12px;
       margin-top: 20px;
       border: 1px solid var(--border);
+      position: relative;
     }
-    .card h2 { font-size: 1.15rem; color: #f1f5f9; margin-top: 0; line-height: 1.4; }
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+    }
+    .card h2 { font-size: 1.15rem; color: #f1f5f9; margin-top: 0; line-height: 1.4; flex: 1; }
+    .fav-btn {
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--muted);
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      cursor: pointer;
+      font-size: 1.1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: 0.2s;
+    }
+    .fav-btn:hover { border-color: var(--gold); color: var(--gold); }
+    .fav-btn.saved {
+      background: rgba(250, 204, 21, 0.15);
+      border-color: var(--gold);
+      color: var(--gold);
+    }
+
     .summary { color: var(--summary); font-size: 0.95rem; line-height: 1.6; }
     .badge {
       display: inline-block;
@@ -198,16 +270,16 @@
       padding-top: 12px;
       border-top: 1px solid var(--border);
     }
-    .btn-group { display: flex; gap: 10px; flex-wrap: wrap; }
+    .btn-group { display: flex; gap: 8px; flex-wrap: wrap; }
     .btn {
       display: inline-block;
       background: var(--accent);
       color: var(--bg);
-      padding: 8px 16px;
+      padding: 7px 14px;
       border-radius: 8px;
       text-decoration: none;
       font-weight: bold;
-      font-size: 0.85rem;
+      font-size: 0.82rem;
       border: none;
       cursor: pointer;
       transition: 0.2s;
@@ -219,6 +291,13 @@
       border: 1px solid var(--accent);
     }
     .btn-outline:hover { background: rgba(56, 189, 248, 0.15); color: var(--text); }
+    .btn-cite {
+      background: transparent;
+      color: var(--muted);
+      border: 1px solid var(--border);
+    }
+    .btn-cite:hover { border-color: var(--text); color: var(--text); }
+
     .ar-text {
       direction: rtl;
       text-align: right;
@@ -261,13 +340,33 @@
       </div>
     </header>
 
+    <!-- شريط الإحصائيات -->
+    <div class="stats-bar" id="stats-bar" style="display:none;">
+      <div class="stat-card">
+        <div class="stat-num" id="stat-total">0</div>
+        <div class="stat-label" id="label-stat-total">Total Papers</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num" id="stat-syn" style="color: #10b981;">0</div>
+        <div class="stat-label" id="label-stat-syn">With Synthesis</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num" id="stat-top" style="font-size: 1.05rem;">-</div>
+        <div class="stat-label" id="label-stat-top">Top Method</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num" id="stat-fav" style="color: var(--gold);">0</div>
+        <div class="stat-label" id="label-stat-fav">Saved Bookmarks</div>
+      </div>
+    </div>
+
     <!-- مربع البحث -->
     <div class="search-container">
       <input
         type="text"
         id="search-input"
         class="search-input"
-        placeholder="🔍 Search papers (e.g., Ag, Hydrothermal, FTIR, graphene)..."
+        placeholder="🔍 Search papers (e.g., Ag, Nano, Hydrothermal, FTIR)..."
         oninput="handleSearch()"
       />
       <button class="search-clear" id="search-clear" onclick="clearSearch()" title="Clear">&times;</button>
@@ -287,6 +386,7 @@
     let papersData = null;
     let activeFilter = 'ALL';
     let searchQuery = '';
+    let bookmarks = new Set(JSON.parse(localStorage.getItem('nanoRadarBookmarks') || '[]'));
 
     const CHAR_METHODS = new Set([
       'FTIR', 'XRD', 'SEM / TEM', 'UV-Vis', 'XPS', 'Raman', 'DLS', 'TGA', 'AFM', 'BET'
@@ -297,15 +397,22 @@
         title: '🔬 AhmedSamir Nano Radar',
         subtitle: 'Autonomous Nanotechnology Research & Synthesis Feed',
         btnSwitch: 'عربي',
-        readMore: 'Read Original Paper ↗',
-        translateBtn: '🌐 Translate to Arabic',
+        readMore: 'Read Paper ↗',
+        translateBtn: '🌐 Translate',
         translating: 'Translating...',
-        hideAr: 'Hide Translation',
+        hideAr: 'Hide Arabic',
+        citeBtn: '📚 Cite',
+        copied: '✅ Copied!',
         allFilter: 'All Papers',
+        favFilter: '⭐ Saved',
         legendSyn: 'Synthesis Method',
         legendChar: 'Characterization',
-        searchPlaceholder: '🔍 Search papers (e.g., Ag, Hydrothermal, FTIR, graphene)...',
-        noResults: 'No papers match your search. Try another keyword.',
+        statTotal: 'Total Papers',
+        statSyn: 'With Synthesis',
+        statTop: 'Top Method',
+        statFav: 'Saved Bookmarks',
+        searchPlaceholder: '🔍 Search papers (e.g., Ag, Nano, Hydrothermal, FTIR)...',
+        noResults: 'No papers match your search or filter.',
         foundCount: (n) => `Showing ${n} matching paper(s)`,
         lastUpdated: (date, total) => `Last Auto-Update: ${date} | Total Papers: ${total}`
       },
@@ -313,31 +420,90 @@
         title: '🔬 AhmedSamir Nano Radar',
         subtitle: 'منصة رصد وتحليل أبحاث النانو تكنولوجي تلقائياً',
         btnSwitch: 'English',
-        readMore: 'اقرأ البحث الأصلي ↗',
-        translateBtn: '🌐 ترجمة الملخص للعربي',
+        readMore: 'اقرأ البحث ↗',
+        translateBtn: '🌐 ترجمة للعربي',
         translating: 'جاري الترجمة...',
         hideAr: 'إخفاء الترجمة',
+        citeBtn: '📚 نسخ المرجع',
+        copied: '✅ تم النسخ!',
         allFilter: 'كل الأبحاث',
+        favFilter: '⭐ المحفوظة',
         legendSyn: 'طريقة تحضير',
         legendChar: 'توصيف وتحليل',
-        searchPlaceholder: '🔍 ابحث داخل الأبحاث (مثل: Ag, Hydrothermal, FTIR, graphene)...',
-        noResults: 'لا توجد أبحاث مطابقة لبحثك. جرّب كلمة أخرى.',
+        statTotal: 'إجمالي الأبحاث',
+        statSyn: 'أبحاث تحضير',
+        statTop: 'أكثر طريقة مكررة',
+        statFav: 'الأبحاث المحفوظة',
+        searchPlaceholder: '🔍 ابحث داخل الأبحاث (مثل: Ag, Nano, Hydrothermal, FTIR)...',
+        noResults: 'لا توجد أبحاث مطابقة لبحثك أو الفلتر الحالي.',
         foundCount: (n) => `تم العثور على ${n} بحث مطابق`,
         lastUpdated: (date, total) => `آخر تحديث تلقائي: ${date} | عدد الأبحاث: ${total}`
       }
     };
 
+    function saveBookmarks() {
+      localStorage.setItem('nanoRadarBookmarks', JSON.stringify(Array.from(bookmarks)));
+      updateStats();
+    }
+
+    function toggleBookmark(link) {
+      if (bookmarks.has(link)) {
+        bookmarks.delete(link);
+      } else {
+        bookmarks.add(link);
+      }
+      saveBookmarks();
+      renderFilters();
+      renderPapers();
+    }
+
+    function copyCitation(idx, btn) {
+      const p = papersData.papers[idx];
+      const year = p.published.slice(0, 4);
+      const citeText = `${p.title} (${year}). arXiv preprint. Available at: ${p.link}`;
+      navigator.clipboard.writeText(citeText).then(() => {
+        const old = btn.innerText;
+        btn.innerText = i18n[currentLang].copied;
+        setTimeout(() => { btn.innerText = old; }, 2000);
+      });
+    }
+
+    function updateStats() {
+      if (!papersData) return;
+      document.getElementById('stats-bar').style.display = 'grid';
+      document.getElementById('stat-total').innerText = papersData.total_papers;
+
+      let synCount = 0;
+      const methodFreq = {};
+      papersData.papers.forEach(p => {
+        if (p.methods.some(m => !CHAR_METHODS.has(m))) synCount++;
+        p.methods.forEach(m => {
+          methodFreq[m] = (methodFreq[m] || 0) + 1;
+        });
+      });
+
+      const topEntry = Object.entries(methodFreq).sort((a, b) => b[1] - a[1])[0];
+      document.getElementById('stat-syn').innerText = synCount;
+      document.getElementById('stat-top').innerText = topEntry ? `${topEntry[0]} (${topEntry[1]})` : '-';
+      document.getElementById('stat-fav').innerText = bookmarks.size;
+    }
+
     function toggleUILang() {
       currentLang = currentLang === 'en' ? 'ar' : 'en';
+      const t = i18n[currentLang];
       const root = document.getElementById('html-root');
       root.lang = currentLang;
       root.dir = currentLang === 'ar' ? 'rtl' : 'ltr';
-      document.getElementById('ui-lang-btn').innerText = i18n[currentLang].btnSwitch;
-      document.getElementById('site-title').innerText = i18n[currentLang].title;
-      document.getElementById('site-subtitle').innerText = i18n[currentLang].subtitle;
-      document.getElementById('legend-syn').innerText = i18n[currentLang].legendSyn;
-      document.getElementById('legend-char').innerText = i18n[currentLang].legendChar;
-      document.getElementById('search-input').placeholder = i18n[currentLang].searchPlaceholder;
+      document.getElementById('ui-lang-btn').innerText = t.btnSwitch;
+      document.getElementById('site-title').innerText = t.title;
+      document.getElementById('site-subtitle').innerText = t.subtitle;
+      document.getElementById('legend-syn').innerText = t.legendSyn;
+      document.getElementById('legend-char').innerText = t.legendChar;
+      document.getElementById('label-stat-total').innerText = t.statTotal;
+      document.getElementById('label-stat-syn').innerText = t.statSyn;
+      document.getElementById('label-stat-top').innerText = t.statTop;
+      document.getElementById('label-stat-fav').innerText = t.statFav;
+      document.getElementById('search-input').placeholder = t.searchPlaceholder;
       if (papersData) {
         renderFilters();
         renderPapers();
@@ -360,10 +526,11 @@
       input.focus();
     }
 
-    // إنشاء تعبير نمطي يبحث عن الكلمة المستقلة فقط لتجنب التطابق الجزئي (مثل Ag داخل packaging)
+    // بحث ذكي: كلمة مستقلة لو البحث حرفين أو أقل (مثل Ag)، وبحث مرن لو 3 حروف أو أكثر (مثل Nano)
     function createSearchRegex(query, global = false) {
       const escaped = query.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-      return new RegExp(`\\b(${escaped})\\b`, global ? 'gi' : 'i');
+      const pattern = query.length <= 2 ? `\\b(${escaped})\\b` : `(${escaped})`;
+      return new RegExp(pattern, global ? 'gi' : 'i');
     }
 
     function highlightText(text, query) {
@@ -429,6 +596,8 @@
       papersData.papers.forEach(p => p.methods.forEach(m => allMethods.add(m)));
 
       let html = `<button class="filter-btn ${activeFilter === 'ALL' ? 'active' : ''}" onclick="setFilter('ALL')">${t.allFilter}</button>`;
+      html += `<button class="filter-btn ${activeFilter === 'FAV' ? 'fav-active' : ''}" onclick="setFilter('FAV')">${t.favFilter} (${bookmarks.size})</button>`;
+
       Array.from(allMethods).sort().forEach(m => {
         const icon = CHAR_METHODS.has(m) ? '🔍' : '🧪';
         html += `<button class="filter-btn ${activeFilter === m ? 'active' : ''}" onclick="setFilter('${m}')">${icon} ${m}</button>`;
@@ -446,7 +615,8 @@
       let matchedCount = 0;
 
       papersData.papers.forEach((p, idx) => {
-        if (activeFilter !== 'ALL' && !p.methods.includes(activeFilter)) return;
+        if (activeFilter === 'FAV' && !bookmarks.has(p.link)) return;
+        if (activeFilter !== 'ALL' && activeFilter !== 'FAV' && !p.methods.includes(activeFilter)) return;
 
         if (searchRegex) {
           const inTitle = searchRegex.test(p.title);
@@ -456,6 +626,7 @@
         }
 
         matchedCount++;
+        const isSaved = bookmarks.has(p.link);
 
         const badges = p.methods.map(m => {
           const isChar = CHAR_METHODS.has(m);
@@ -466,13 +637,19 @@
 
         list.innerHTML += `
           <div class="card">
-            <h2>${highlightText(p.title, searchQuery)}</h2>
+            <div class="card-header">
+              <h2>${highlightText(p.title, searchQuery)}</h2>
+              <button class="fav-btn ${isSaved ? 'saved' : ''}" onclick="toggleBookmark('${p.link}')" title="Save paper">
+                ${isSaved ? '★' : '☆'}
+              </button>
+            </div>
             <div>${badges}</div>
             <p class="summary">${highlightText(p.summary, searchQuery)}</p>
             <div id="ar-box-${idx}" style="display:none;"></div>
             <div class="actions">
               <span style="color:var(--muted); font-size:0.85rem;">📅 ${p.published}</span>
               <div class="btn-group">
+                <button class="btn btn-cite" onclick="copyCitation(${idx}, this)">${t.citeBtn}</button>
                 <button class="btn btn-outline" onclick="translateCard(${idx}, this)">${t.translateBtn}</button>
                 <a class="btn" href="${p.link}" target="_blank">${t.readMore}</a>
               </div>
@@ -490,15 +667,18 @@
       if (matchedCount === 0) {
         list.innerHTML = `<div class="no-results">${t.noResults}</div>`;
       }
+
+      // تشغيل MathJax لتنسيق الرموز الكيميائية والمعادلات بعد عرض الكروت
+      if (window.MathJax && MathJax.typesetPromise) {
+        MathJax.typesetPromise();
+      }
     }
 
     fetch('papers.json')
       .then(res => res.json())
       .then(data => {
         papersData = data;
-        document.getElementById('legend-syn').innerText = i18n[currentLang].legendSyn;
-        document.getElementById('legend-char').innerText = i18n[currentLang].legendChar;
-        document.getElementById('search-input').placeholder = i18n[currentLang].searchPlaceholder;
+        updateStats();
         renderFilters();
         renderPapers();
       })
