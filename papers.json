@@ -1,213 +1,188 @@
 {
-  "last_updated": "2026-12-26 03:06 UTC",
-  "total_papers": 15,
+  "last_updated": "2026-12-26 03:16 UTC",
+  "total_papers": 20,
   "papers": [
     {
       "title": "Spectra-Expert: A Literature-Derived Structured FTIR Knowledge Base for Materials Science Built with Large Language Models",
-      "summary": "Fourier-transform infrared (FTIR) spectroscopy is widely used for materials characterization, yet interpreting absorption bands often requires consulting dispersed scientific literature. The variability and ambiguity of reported spectral assignments further challenge this task. Here, we introduce Spectra-Expert, a large-language-model-based framewo...",
-      "authors": [
-        "Luiz Eduardo F. C. Lopes",
-        "Giovanni Micaroni",
-        "Pedro Henrique Machado Zanineli"
-      ],
+      "summary": "Fourier-transform infrared (FTIR) spectroscopy is widely used for materials characterization, yet interpreting absorption bands often requires consulting dispersed scientific literature. The variability and ambiguity of reported spectral assignments further challenge this task. Here, we introduce Spectra-Expert, a large-language-model-based framework that transforms literature-reported FTIR knowledge into structured, traceable information. The document inventory comprised 7,907 open-access PDFs focused primarily on carbon-based nanomaterials, yielding 1,044,201 unique paragraphs. After candidate preparation and range filtering, four LLM judges unanimously classified 64,280 of 81,472 properties (78.90%) as supported by the source text, yielding 65,595 numerical FTIR observations. For graphene oxide, 61.8% of sources near 1620 cm$^{-1}$ report C=C assignments, compared with 6.6% reporting adsorbed or absorbed water, while 35.3% of sources near 1220 cm$^{-1}$ report explicit epoxide assignments and none contain retained assignments explicitly referring to sulfates or organosulfates. An accompanying public web interface, together with the open-source code and dataset, allows researchers to compare experimental spectra with literature-derived assignments and retrieve supporting references. Rather than providing definitive peak identifications, Spectra-Expert provides a scalable foundation for evidence-based spectral interpretation and the critical assessment of spectroscopic knowledge in materials science.",
       "published": "2026-12-24",
       "link": "http://arxiv.org/abs/2612.41290v1",
       "methods": [
-        "General / Theoretical"
-      ]
-    },
-    {
-      "title": "Magnetic texture enables cooperative switching in multicore nanoparticles for magnetic particle imaging",
-      "summary": "Multicore nanoparticles, assemblies of small magnetic grains, combine large total moments with fast Néel relaxation. Here, we show that the arrangement of the grains is itself a design parameter: magnetic texture, a shared easy-axis orientation of the grains, turns a multicore into a cooperative switch. We combine a statistical-mechanical theory, i...",
-      "authors": [
-        "Jonathan G. Coldstream",
-        "Andrey A. Kuznetsov",
-        "Deniz Mostarac"
-      ],
-      "published": "2026-12-23",
-      "link": "http://arxiv.org/abs/2612.39468v1",
-      "methods": [
-        "General / Theoretical"
+        "FTIR"
       ]
     },
     {
       "title": "Optimal nonequilibrium state preparation for bipartite Gaussian entanglement",
-      "summary": "Parametric driving and feedback control provide powerful means of preparing nonclassical states in continuously monitored quantum systems. However, even when the quantum state conditioned on the measurement record exhibits strong entanglement, averaging over measurement outcomes can render the resulting unconditional state separable. Preserving ent...",
-      "authors": [
-        "Kaspar Schmerling",
-        "Klemens Winkler",
-        "Uros Delic"
-      ],
+      "summary": "Parametric driving and feedback control provide powerful means of preparing nonclassical states in continuously monitored quantum systems. However, even when the quantum state conditioned on the measurement record exhibits strong entanglement, averaging over measurement outcomes can render the resulting unconditional state separable. Preserving entanglement through feedback remains particularly challenging when experimental constraints limit the available actuation. Here, we develop a general framework for jointly optimizing parametric driving and measurement-based feedback in continuously monitored Gaussian quantum systems. By exploiting a variational char- acterization of symplectic eigenvalues, we formulate entanglement maximization as a deterministic optimal control problem. We demonstrate the approach on two examples. For two Coulomb-coupled levitated nanoparticles, we show that maximizing conditional entanglement can be detrimental to unconditional state preparation. Jointly optimized protocols overcome this limitation by sacrificing conditional entanglement to accommodate constraints on feedback actuation. This enables uncon- ditional entanglement under experimentally accessible conditions at a detection efficiency of 35%, using a single feedback field acting on both particles. We further demonstrate the applicability of our framework to larger systems by optimizing bipartite entanglement in multimode star networks.",
       "published": "2026-12-23",
       "link": "http://arxiv.org/abs/2612.39324v1",
       "methods": [
-        "General / Theoretical"
-      ]
-    },
-    {
-      "title": "Casimir-Lagrange Trapping",
-      "summary": "Casimir forces between ordinary dielectrics cannot sustain stable static levitation in vacuum. We show that rotating sources can trap a nanoparticle near a saddle of the Casimir free energy by the same Coriolis mechanism that stabilizes motion near the Lagrange point $L_4$. Tilting the rotation axis couples all three modes and raises the limiting r...",
-      "authors": [
-        "Yifei Liu",
-        "Heping Xie"
-      ],
-      "published": "2026-12-23",
-      "link": "http://arxiv.org/abs/2612.39214v1",
-      "methods": [
-        "General / Theoretical"
-      ]
-    },
-    {
-      "title": "Atomic-scale alignment with optical Fisher information routers",
-      "summary": "Modern lithography prints planar structures down to single-digit nanometres, yet assembling them into multilayer architectures demands an interlayer alignment error substantially less than the feature size itself, a bottleneck restricting emerging nanodevices and related technologies over the past decade [1-5]. Here, we demonstrate atomic-scale opt...",
-      "authors": [
-        "Lipeng Wan",
-        "Zhuang Ye",
-        "Benquan Wang"
-      ],
-      "published": "2026-12-23",
-      "link": "http://arxiv.org/abs/2612.39203v1",
-      "methods": [
-        "General / Theoretical"
-      ]
-    },
-    {
-      "title": "Plasmon-Enhanced Photon Drag in a Gated Strip",
-      "summary": "We develop a theory of the plasmon-enhanced photon drag effect (PDE) in a gated two-dimensional electron system (2DES) in the form of an infinitely long strip. The 2D system is separated from a perfectly conducting back gate by a thin dielectric layer, ensuring that the system is in the fully screened limit. By solving the coupled hydrodynamic and ...",
-      "authors": [
-        "Danil A. Rodionov",
-        "Igor V. Zagorodnev"
-      ],
-      "published": "2026-12-23",
-      "link": "http://arxiv.org/abs/2612.38963v1",
-      "methods": [
-        "General / Theoretical"
+        "SEM / TEM"
       ]
     },
     {
       "title": "Preparation and sintering behavior of ultra-low temperature sinterable Ag nanoparticles",
-      "summary": "Low temperature sintering technology is becoming a key enabler for materials processing and advanced packaging, and its multiple low temperature densification mechanisms are delivering significant performance improvements and process innovations in the metallurgy, ceramics, and semiconductor industries. In this study, we employed the hydrothermal r...",
-      "authors": [
-        "Weixuan Chen",
-        "Cuiwu Mo",
-        "Kaihan Zhong"
-      ],
+      "summary": "Low temperature sintering technology is becoming a key enabler for materials processing and advanced packaging, and its multiple low temperature densification mechanisms are delivering significant performance improvements and process innovations in the metallurgy, ceramics, and semiconductor industries. In this study, we employed the hydrothermal reduction method to reduce the silver carboxylate precursors with alkanolamine. Ag nanoparticles were synthesized with in-situ encapsulation of carboxylic acids, and a series of Ag nanoparticles with an average particle size ranging from 34.25 to 56.70 nm were obtained. The results showed that as the chain length of the carboxyl groups increased, the growth of Ag nanoparticles was inhibited, resulting in a gradual decrease in particle size. Subsequently, an ultra-low-temperature sintering printing paste was prepared, and conductive thin films with a volume resistivity as low as 7.14 micro-ohm-cm were achieved at 140 degrees Celsius. Moreover, the sintering behaviors and evolution process of Ag nanoparticles were studied. On the basis of scanning electron microscopy (SEM), simultaneous thermal analysis (STA), thickness and resistance measurement methods, we further revealed that the evolution of the microstructure was strongly correlated with variations in macroscopic physical properties, including mass, heat flow, thickness and volume resistivity.",
       "published": "2026-12-23",
       "link": "http://arxiv.org/abs/2612.38411v1",
+      "methods": [
+        "Hydrothermal",
+        "SEM / TEM"
+      ]
+    },
+    {
+      "title": "Unraveling hidden structures in embedded nanoparticle Moiré patterns using multislice electron ptychography",
+      "summary": "Embedding nanoparticles in crystalline films offers the opportunity to engineer new material properties into well-established platforms. However, understanding the defects within and around these particles is required to predict behavior and guide fabrication. A particularly compelling material platform is silicon-on-insulator (SOI) with embedded silicon carbide (SiC) nanoparticles, where the latter hosts single-photon emitters and optically addressable spin qubits relevant for quantum technologies. Such a material platform can serve as a model system in which the atomic structure of particles, interfaces, and defects shape the quantum landscape. Here, we investigate the SiC-SOI composite via aberration-corrected scanning transmission electron microscopy (STEM) and multislice electron ptychography (MEP). In conventional transmission electron microscopy, Moiré patterns arise from overlapping, mismatched SiC and silicon structures, obscuring the underlying crystal structure, defects, and distortions. To overcome this, we use MEP to quantify the depth-resolved structure of the particles and surrounding matrix. We identify several defect types within the particles, ranging from point defects to stacking faults that are otherwise hidden in the Moiré pattern of conventional imaging. We also measure the strain and interfacial distortions accompanying the nanoparticles. Observations across multiple nanoparticles highlight the rich diversity of structural features present in this system, which can guide further simulation and engineering efforts.",
+      "published": "2026-12-15",
+      "link": "http://arxiv.org/abs/2612.25580v1",
+      "methods": [
+        "SEM / TEM"
+      ]
+    },
+    {
+      "title": "PermeaSense: Toward a Studio-Ready Fabrication Pipeline and Toolkit for Liquid-Metal Deformable On-Body Interfaces",
+      "summary": "Prototyping wearables for deforming body sites, such as the neck, fingers, or knee, requires conductors that stretch and conform to skin. While liquid metal handles these movements, its fabrication depends on specialist lab routines that are difficult to repeat in a design studio. PermeaSense adapts these methods toward a studio-oriented fabrication pipeline and toolkit. Developing wrist and knee probes across two making cycles, we examined conductive textiles, elastomers, and four patterning routes alongside materials scientists, producing readable waveforms for touch gestures and joint flexion. We addressed two recurring studio obstacles: pure Galinstan beading on smooth polymers and dense stencil sheets lifting in a laser cutter's airflow. Our four-step sequence (design, cut, apply, laminate) pairs silver nanoparticle-modified Galinstan with multi-layer laser-cut paper stencils and sealed polymer encapsulation. A web generator splits dense meanders into three registerable stencil layers, accompanied by fabrication notes and a narrow, inductively powered controller verified for wireless bring-up. Cross-studio repeatability, electromechanical and whole-stack permeability characterization, and wireless sensor readout remain ongoing work to examine at TEI.",
+      "published": "2026-12-11",
+      "link": "http://arxiv.org/abs/2612.18020v1",
+      "methods": [
+        "Nanomaterials Synthesis"
+      ]
+    },
+    {
+      "title": "Disentangling geometric contributions to critical current oscillations in ring-shaped Josephson junction arrays",
+      "summary": "Ring-shaped Josephson junction arrays can be used as interferometric devices to detect fractional charges which are coupled to vortices at the interface with a topological insulator due to axion electrodynamics. In our previous work [Nanotechnology, 32, 435001 (2021)] we demonstrated how vortices occupying the central hole of the array lead to an additional low-field modulation of the critical current as a function of the applied magnetic field. The device fabrication with topological flakes hampered the detection of many oscillation periods which are required to disentangle topological and trivial oscillations. In this work, we fabricate Josephson junction arrays of different sizes on deposited thin films of the topological insulator and thin films of gold as a reference material. We carefully investigate oscillations in different magnetic field regimes and attribute them to the different geometric areas of our samples. While the devices do not show signs of any topological signals, the results provide a framework for the analysis of complex-shaped Josephson junction array devices.",
+      "published": "2026-12-07",
+      "link": "http://arxiv.org/abs/2612.10985v1",
+      "methods": [
+        "Nanomaterials Synthesis"
+      ]
+    },
+    {
+      "title": "Enhancement of Photoluminescence and Low Phytotoxicity of Carbon Dots Synthesized from Industrial Orange By-product and Functionalized with Citric Acid and Ascorbic Acid",
+      "summary": "Biomass-derived carbon dots (CDs) are promising nanomaterials for optical, biotechnological, and agricultural applications because of their tunable photoluminescence and potential biological compatibility. In this study, CDs were synthesized from industrial orange by product through a microwave assisted route under three conditions: without an additional acid, with ascorbic acid (CDs AA), and with citric acid (CDs CA). UV Vis spectra exhibited characteristic absorption bands near 270 nm and 340 nm, graphitic transitions associated with surface functional groups, respectively. CDs AA displayed the highest photoluminescence intensity, indicating more effective surface passivation and enhanced radiative recombination. TEM analysis revealed quasi-spherical nanoparticles with average diameters ranging from 3.08 to 4.14 nm. Raman analysis showed that CDs AA had the lowest structural disorder with ratio D and G band (1.29), whereas CDs-CA exhibited the highest ratio D and G band (1.52). FTIR analysis confirmed distinct oxygen-containing surface functionalities among the samples. Phytotoxicity was evaluated using Solanum lycopersicum seeds exposed to concentrations ranging from 50 to 1000 mg L-1. Germination indices ranged from 80.0 to 114.1%, indicating that none of the treatments were phytotoxic. Unmodified CDs and CDs CA produced stimulatory germination-index responses at selected concentrations, whereas CDs AA maintained seed germination despite moderate reductions in relative radicle growth. Overall, ascorbic acid-assisted synthesis improved the optical performance of biomass-derived CDs while preserving short term biological compatibility, supporting their potential use in sensing and sustainable agricultural technologies.",
+      "published": "2026-12-01",
+      "link": "http://arxiv.org/abs/2612.01549v1",
+      "methods": [
+        "FTIR",
+        "SEM / TEM"
+      ]
+    },
+    {
+      "title": "Influence of the pH on the synthesis of carbon quantum dots and graphene quantum dots with applications potential nanosensors",
+      "summary": "In this work, we confirmed the presence of carbon quantum dots (CQDs) by optical techniques such as UV-visible and photoluminescence (PL), after filtering the result of carbonization and sulfonation of microcrystalline cellulose (MCC), which are synthesis processes for obtaining these nanomaterials. The high-resolution transmission electron microscopy (HR-TEM) confirmed, not only the size of the particles, but the crystalline pattern of the carbon-based nanoparticles. The HR-TEM also indicates the presence of graphene quantum dots (GQDs), since the presence of anisotropic shaped particles was observed. Fluorescence and absorbance indicate the pH dependence on optical and structural properties, as well as on the production of CQDs and GQDs. The pH may be influencing the syntheses of CQDs and GQDs and the origin of fluorescence in these systems, due to presence of the functional groups such as hydroxyl, carboxyl, carbonyl, and sulfoxide at low pH, and in the sp2 regions of the edges. Finally, CQDs and GQDs may have potential applications as nanosensors due to the easy functionalization of their functional groups with biological systems, which can be detected by shifts in photoluminescence spectra, demonstrating potential for applications as nanosensors.",
+      "published": "2026-11-29",
+      "link": "http://arxiv.org/abs/2611.39888v1",
+      "methods": [
+        "SEM / TEM"
+      ]
+    },
+    {
+      "title": "Nanoparticles with a BANG: Detonation-Driven Synthesis of Metals and Metal Oxides",
+      "summary": "Bristol Accelerated Nanoparticle Generation (BANG) method is a solvent- and capping-agent-free nanoparticle synthesis. Previous work was limited mostly to gold, silver and copper particles. Here, the method is extended to ten further elements, including Pb, Bi, Tl, Mn, Fe, Zn, Pt, Ni, Cd and Pd. Detonation in air favoured metal formation for less oxophilic metals, whereas detonation of silver azide under nitrogen suppressed detectable silver oxide formation while retaining locally identified hexagonal close-packed (HCP) Ag alongside face-centred cubic (FCC) Ag. The outcome of the synthesis can be modified by changing the detonation environment, while the highly non-equilibrium conditions provide access to phases that are difficult to obtain using conventional synthetic routes. BANG is a broadly applicable, highly non-equilibrium nanoparticle synthesis method whose products are governed by precursor chemistry and atmosphere, with potential access to kinetically trapped phases and direct supported-particle deposition.",
+      "published": "2026-11-24",
+      "link": "http://arxiv.org/abs/2611.32985v1",
+      "methods": [
+        "Nanomaterials Synthesis"
+      ]
+    },
+    {
+      "title": "Quantum control of an electrically levitated nanoparticle with a trapped ion",
+      "summary": "Quantum control of levitated nanoparticles offers a route towards macroscopic quantum states. Here we propose a novel way to achieve it for a nanoparticle levitated electrically in a linear Paul trap together with a single ion, a system recently realized experimentally. By suitably engineering the trap's AC potential, one can parametrically modulate the ion-nanoparticle distance and thus the Coulomb coupling to enable a resonant interaction. For realistic parameters, we calculate that this enables sympathetic cooling of the nanoparticle to its motional ground state by a single, continuously laser-cooled ion. Additional AC drives enable the preparation of squeezed nanoparticle states and of ion-nanoparticle entanglement. Moreover, non-Gaussian states such as Fock and cat states, prepared in the ion with standard trapped-ion techniques, can be transferred to the nanoparticle with high fidelities. We provide complete protocols for each of these states, including all known decoherence sources. Our results establish electrically trapped ion-nanoparticle systems as a platform for quantum control of levitated matter.",
+      "published": "2026-11-20",
+      "link": "http://arxiv.org/abs/2611.27634v1",
+      "methods": [
+        "SEM / TEM"
+      ]
+    },
+    {
+      "title": "Thulium- and Holmium-Doped Silica Fibres for 2 μm High-Power and Highly-Efficient Lasers",
+      "summary": "Silica optical fibres, originally developed as a low-loss transmission medium for telecommunications, have evolved into a versatile platform for compact and efficient high-power lasers. This review discusses recent progress in thulium- and holmium-doped active fibres emitting within the 2 μm spectral band, with an emphasis on material and waveguide approaches that address power scaling through thermal-load mitigation and enhanced laser efficiency. In particular, the temperature dependence of absorption and emission cross-sections are reviewed, and their implications for spectral gain, amplified spontaneous emission and high-power laser operation are discussed. Structured-core thulium fibres are then considered as a route to combining the high local Tm3+ concentration required for efficient two for- one cross-relaxation with a reduced average dopant concentration, lower longitudinal heat load, and a pedestal-free waveguide design. Finally, recent results on holmium-doped silica fibres prepared by nanoparticle-assisted modified chemical vapour deposition are summarised. Crucially, the Al/Ho ratio is identified as a key compositional parameter governing laser efficiency, while a high absolute alumina content supports a long fluorescence lifetime and enables high Ho3+ concentrations without excessive clustering. These advances have enabled core-pumped holmium fibre lasers with slope efficiencies reaching 84% and output powers approaching 100W. Collectively, these development illustrate how control of spectroscopy, composition, and transverse dopant distribution can extend the performance of silica fibre lasers across the 1.7-2.2 μm spectral region.",
+      "published": "2026-11-12",
+      "link": "http://arxiv.org/abs/2611.16948v1",
+      "methods": [
+        "SEM / TEM"
+      ]
+    },
+    {
+      "title": "Controlled Oxidation of Tellurium Nanoparticles for Telecom Detection",
+      "summary": "Surface oxidation plays an important role in governing charge transport in semiconductor nanoparticle assemblies. Here, we investigate the optoelectronic properties of solution-processed tellurium (Te) nanoparticle ensembles prepared through gradual ambient-air exposure. Structural and spectroscopic analyses reveal interconnected elemental Te nanoparticles with coexisting alpha-TeO2 and hydroxyl-containing surface species, exhibiting a lower relative contribution of oxidized Te than previously investigated forced-air-oxidized ensembles. The resulting photodetectors demonstrate photoresponse at 405, 532, and 1550 nm, with maximum responsivities of 10.1, 14.4, and 8.5 mA/W, respectively. At 1550 nm, the device exhibits rise and fall times of 17.7 and 40.2 s, respectively, and an estimated shot-noise-limited specific detectivity of 1.3 * 10^6 Jones. These findings highlight the importance of controlling surface oxidation to balance interparticle charge transport and dark-current suppression, offering insights for the development of solution-processed Te-based photodetectors for short-wave infrared applications.",
+      "published": "2026-11-06",
+      "link": "http://arxiv.org/abs/2611.10135v1",
+      "methods": [
+        "SEM / TEM"
+      ]
+    },
+    {
+      "title": "Quantum theory of laser noise in coherent-scattering levitated optomechanics",
+      "summary": "State purity is a key resource for experimental tests of quantum mechanics with massive objects. Cavity cooling of a levitated nanoparticle via coherent scattering stands out as a strategy to prepare highly pure states of its roto-translational motion. In several cases, though, the performance of cooling by coherent scattering is limited by the classical fluctuations of the laser field. Here we present a quantum theory of coherent-scattering experiments which includes the effect of the laser amplitude and phase noise. We derive a master equation for the noise-averaged particle's dynamics, valid for both center-of-mass and rotational degrees of freedom, and quantify the cooling performance for different levels of noise in state-of-the-art experiments. We compute approximate analytical expressions for the laser-noise-induced heating rates and excess phonon number in both regimes of weak and strong optomechanical coupling. Moreover, our model can be applied to laser noise processes with generic power spectral densities and finite correlation times. This work offers a toolbox to quantify and optimize the state purity in coherent-scattering experiments, and opens new avenues towards the preparation of quantum states with levitated systems.",
+      "published": "2026-10-23",
+      "link": "http://arxiv.org/abs/2610.32368v1",
+      "methods": [
+        "SEM / TEM"
+      ]
+    },
+    {
+      "title": "Molecular Precursor Chemistry Shapes Early-Stage Reaction Pathways in Nitrogen-Doped Carbon Nanotube Synthesis",
+      "summary": "The structural characteristics of carbon nanotubes are usually discussed in terms of processes occurring during nanotube nucleation and subsequent growth from an already formed catalyst nanoparticle. Here, we show that their structural trajectory can begin much earlier, within the first nanoseconds of precursor decomposition and catalyst formation. We combine experiment and reactive molecular dynamics to compare nitrogen-free CNT synthesis with two closely related aromatic nitrogen precursors, pyridine and pyrazine, containing one and two nitrogen atoms per molecule, respectively. Experimentally, both nitrogen-containing precursors promote bamboo-like CNT formation and produce substantially more structurally disordered CNTs than the nitrogen-free reference. Notably, nitrogen incorporation does not scale simply with the amount of nitrogen supplied, demonstrating a strong contribution from precursor chemistry. Reactive molecular dynamics reveals that nitrogen-containing precursors significantly modify local Fe-carbon and Fe-SiO2 interactions during catalyst evolution, while pyridine and pyrazine exhibit distinct decomposition pathways, with pyrazine showing significantly greater decomposition within the simulated timescale. These results demonstrate that precursor chemistry influences the local chemical environment and early catalyst evolution, highlighting its potential role in the initial stages of CNT growth.",
+      "published": "2026-10-12",
+      "link": "http://arxiv.org/abs/2610.16831v1",
+      "methods": [
+        "Nanomaterials Synthesis"
+      ]
+    },
+    {
+      "title": "Nanofluid transport in Taylor bubble flows",
+      "summary": "Taylor bubble flows with nanoparticle suspensions are regularly encountered in non-isothermal chemical synthesis and microfluidics. Despite this, a complete mechanistic insight into the coupled thermal and hydrodynamic interactions remains unresolved. Here, a Eulerian-Lagrangian framework has been developed to address this, capturing two-way momentum, energy exchange, and nanoparticle interactions under non-isothermal conditions. We find that Brownian motion acts in two opposing ways, enhancing local particle-fluid energy exchange yet driving a thermophoretic drift away from the heated wall that strengthens as particle diameter is reduced below 100 nm. At particle volume fractions of $φ\\sim 10^{-2}$, Taylor flow departs from the Nusselt scaling with dimensionless slug length, $\\tilde{L}_s$, observed for particle-free flows. This coincides with alterations to bubble topology that co-benefit nanoparticle momentum and energy exchange with the carrier fluid. Examining both Poiseuille and Taylor flow problems, we observe contrasting, often opposing dimensionless heat transport behaviours, questioning the suitability of traditionally accepted mixture approaches. This work reveals that, in the visco-inertial regime ($Re > 500$), it is the interplay of hydrodynamic, Brownian, and interfacial forces, combined with the Taylor bubble and slug flow topology, which determine positive or negative $Nu$ outcomes. Interestingly, short-range particle forces at the liquid-gas interface work synergistically with the convective motion in the slug to alter local particle concentration and energy exchanges within downstream thin film and near-wall regions. The intensity of this convective flow was found to impact both slug and film transport phenomena, improving the redistribution of nanoparticles when $\\tilde{L}_s \\leq 1.6$ and with increasing $Re$.",
+      "published": "2026-10-11",
+      "link": "http://arxiv.org/abs/2610.15812v1",
+      "methods": [
+        "Nanomaterials Synthesis"
+      ]
+    },
+    {
+      "title": "Mn--Cr dopant association in dilute co-doped $\\mathrm{ZnAl_2O_4}$ revealed by combined EPR and optical spectroscopy",
+      "summary": "Efficient and durable phosphors made from abundant elements underpin energy-saving solid-state lighting, near-infrared light sources for sensing, and X-ray and biomedical imaging. Co-doping is a standard route to brighter phosphors, yet the fate of the co-dopants is rarely established. We combine quantitative electron paramagnetic resonance (EPR) spin counting with photoluminescence, photoluminescence excitation, and X-ray-excited spectroscopy across two dilute Mn/Cr co-doping series of hydrothermally grown $\\mathrm{ZnAl_2O_4}$ nanoparticles and show that the two ions can form an exchange-coupled, edge-sharing Cr--Mn defect complex, with $\\mathrm{Mn^{2+/4+}}$ entering an octahedral site next to $\\mathrm{Cr^{3+}}$. The octahedral Mn lifts the inversion symmetry of the $\\mathrm{Cr^{3+}}$ site and strengthens its parity-forbidden absorption, enhancing the $\\mathrm{Cr^{3+}}$ emission without energy transfer. The population of the defect complex follows the law of mass action, and above a threshold Mn concentration, Mn re-partitions into EPR-silent octahedral configurations that quench both emissions. Concentration optima in co-doped phosphors can thus reflect defect speciation, not only energy-transfer efficiency, which opens a structural design handle for brighter emitters.",
+      "published": "2026-10-09",
+      "link": "http://arxiv.org/abs/2610.14262v1",
       "methods": [
         "Hydrothermal"
       ]
     },
     {
-      "title": "CarboSAMY: An automated deep-learning workflow for characterizing carbonaceous particles in transmission electron microscopy images",
-      "summary": "Transmission electron microscopy (TEM) images provide direct information on nanoparticle morphology, but quantitative analysis remains labor-intensive, with image segmentation being particularly challenging for heterogeneous particles and complex grid backgrounds. Carbonaceous particles, displaying complex morphologies, often with low contrast on c...",
-      "authors": [
-        "Ethan T. Xiong",
-        "Nishan Sapkota",
-        "James Tordiff"
-      ],
-      "published": "2026-12-22",
-      "link": "http://arxiv.org/abs/2612.37530v1",
+      "title": "Small Distortions, Big Polarization: Tetragonal BaTiO3 Nanoparticles for High-Performance Piezoelectric Nanogenerators",
+      "summary": "Lead-free ferroelectric BaTiO3 (BTO) nanoparticles with stabilized tetragonal distortion were synthesized via a ligand-assisted sol-gel method to serve as the active piezoelectric phase in high-performance hybrid piezoelectric nanogenerators (PENGs) operating with triboelectric synergy. XRD, Raman spectroscopy, and Pair Distribution Function (PDF) analysis confirmed pseudo-cubic tetragonal BTO nanoparticle, annealed at 900°C (BTO-900, ~54nm) and well-defined tetragonal BTO annealed at 1200°C (BTO-1200, ~104nm). Density Functional Theory (DFT) calculations confirmed enhanced Ti-O covalency, stronger Ti 3d-O 2p hybridization, narrower HOMO-LUMO gap, and improved dipole coherence in BTO-900, indicating superior ferroelectric polarization, piezoelectric activity, and charge retention. BTO-900-PDMS PENG device generated a high open-circuit voltage of ~100 V and stored ~29 μJ energy, and superior capacitor-charging performance of BTO-900, while the optimized BTO-1200 based device showed a higher power density of ~649 μW cm-2 and short-circuit current of ~181 μA. The superior performance of BTO-900 was attributed to enhanced defect-assisted charge trapping, interfacial polarization, and impedance-controlled charge retention. By coupling the intrinsic piezoelectric response of covalency-engineered tetragonal BTO with triboelectric charge generation at the BTO-PDMS interface, this work establishes nanoparticle size and bonding engineering as an effective route to high-output, lead-free piezoelectric nanogenerators for self-powered electronics.",
+      "published": "2026-10-06",
+      "link": "http://arxiv.org/abs/2610.08762v1",
       "methods": [
-        "General / Theoretical"
+        "Sol-Gel",
+        "XRD"
       ]
     },
     {
-      "title": "Loop-linear graft blend improves the mechanical properties of polymer nanocomposites",
-      "summary": "Grafted nanoparticles (gNPs) mechanically reinforce the polymer matrix through graft-matrix entanglements along with inter-particle graft-graft entanglements, which depend on graft length, grafting density, and nanoparticle (NP) loading. Here we show, by chemistry-specific coarse-grained molecular dynamics of poly(methyl methacrylate)-grafted silic...",
-      "authors": [
-        "Sri Maddukuri",
-        "Pinar Akcora",
-        "Sinan Keten"
-      ],
-      "published": "2026-12-21",
-      "link": "http://arxiv.org/abs/2612.35321v1",
+      "title": "Model-Guided Design of Nanoparticle Dispersity through Process-Chain Optimization",
+      "summary": "The design of high-quality nanoparticles requires the production of materials with narrow particle size distributions, as these strongly influence the functionalities of the final product. To achieve this goal, it is useful to consider a coupled process chain in which nanoparticles are first synthesized and subsequently fractionated by chromatographic separation. We introduce a novel mathematical optimization model for the integrated optimization of coupled nanoparticle synthesis and separation processes. The proposed model simultaneously accounts for process performance and economic objectives through a cost function that incorporates both production costs and achievable profit defined by the particle quality. For efficient evaluation of the synthesis model, we employ the exact method of moments. The resulting non-convex process-design problem is solved numerically using local optimization. Optimization results of our approach are demonstrated for the prototypical design of gold nanoparticles. The computational results show that optimized solutions of the coupled synthesis--separation process are capable of accurately representing both process stages while achieving optimized particle quality. The proposed model highlights the potential of mathematical optimization for the design of coupled nanoparticle production process-chains.",
+      "published": "2026-10-05",
+      "link": "http://arxiv.org/abs/2610.06155v1",
       "methods": [
-        "General / Theoretical"
+        "Nanomaterials Synthesis"
       ]
     },
     {
-      "title": "Rapid state expansion of a levitated nanoparticle in an optical bottle beam",
-      "summary": "Levitated optomechanics investigates the quantum motion of solid-state objects in levitation. We levitate a dielectric nanoparticle in a single-beam optical trap (motional frequency 47 kHz) that can be switched to an inverted-potential configuration (inverted frequency 70 kHz) on a nanosecond timescale. The inverted potential is generated by the da...",
-      "authors": [
-        "Thomas Dinter",
-        "Lorenzo Dania",
-        "Lukas Novotny"
-      ],
-      "published": "2026-12-21",
-      "link": "http://arxiv.org/abs/2612.35223v1",
+      "title": "Judd-Ofelt analysis of holmium-doped alumino-silicate optical glass prepared by MCVD combined with nanoparticle doping",
+      "summary": "We present a detailed Judd--Ofelt (JO) analysis of Ho$^{3+}$-doped alumino-silicate optical fiber preforms in a wide range of compositions and prepared by both the standard solution doping method as well as the more advanced nanoparticle doping. The absorption spectra were measured, the absorption cross sections were calculated for each observed transition, and the Judd--Ofelt analysis was conducted. The preforms exhibited the values of JO parameters of $Ω_2 = (7.2--10.6) \\times 10^{-20}\\,\\mathrm{cm}^2$, depending on the Al$_2$O$_3$ content, and $Ω_4$ and $Ω_6$ around $2.5$ and $1.2 \\times 10^{-20}\\,\\mathrm{cm}^2$, respectively. The radiative transition parameters, such as transition probabilities, branching ratios, and radiative lifetimes, were calculated. The radiative lifetime of the ${}^5I_7 \\rightarrow {}^5I_8$ transition, in the $16.1--17.2\\,\\mathrm{ms}$ range, combined with a measured value in the $0.9--1.9\\,\\mathrm{ms}$ range, was used to calculate the quantum efficiency, which was in the $5--11\\,\\%$ range. The preforms prepared by nanoparticle doping containing high Al$_2$O$_3$ contents above $8\\,\\mathrm{mol.}\\,\\%$ exhibited superior values of measured lifetime (above $1.5\\,\\mathrm{ms}$) and quantum efficiency (above $8\\,\\%$) compared to the standard solution-doped samples. To the best of our knowledge, this work is the first comprehensive report on the JO analysis of Ho$^{3+}$-doped alumino-silicate glass. The calculated parameters may be used in various calculations, simulations, and modelling of holmium-doped fiber lasers and other devices.",
+      "published": "2026-09-30",
+      "link": "http://arxiv.org/abs/2609.39555v1",
       "methods": [
-        "General / Theoretical"
+        "CVD"
       ]
     },
     {
-      "title": "Geometric construction of atomic clusters: a unified shell formalism implemented in AtomClusterForge",
-      "summary": "We extend a geometric formalism developed for icosahedral aggregates to provide a unified description of shell construction and assembly across several structural families. Individual shells are obtained by cutting and folding nets from two-dimensional lattices, and shell sequences within each family are represented by paths on the corresponding la...",
-      "authors": [
-        "Silvia Fasce",
-        "Mattia Piero Rossi",
-        "Diana Nelli"
-      ],
-      "published": "2026-12-21",
-      "link": "http://arxiv.org/abs/2612.35206v1",
+      "title": "5DSTEM of Liquid-Phase Nanocrystal Growth Bridges Ensemble Kinetics and Nanoscale Dynamics",
+      "summary": "Resolving how ensemble growth kinetics emerge from particle- and grain-level dynamics is essential for predictive control of nanocrystal synthesis. Here, time-resolved four-dimensional scanning transmission electron microscopy (4DSTEM), extended into five dimensions (5DSTEM) through continuous acquisition, is used to simultaneously resolve morphology, crystallographic orientation, and lattice strain during Au nanocrystal growth in aqueous HAuCl4. Although ensemble growth follows surface-reaction-limited kinetics, individual nanoparticles exhibit distinct pathways, including continuous growth and discrete coalescence through oriented attachment. These pathways display characteristic orientation dynamics, with stable or gradually selected orientations during continuous growth and abrupt reconfiguration followed by alignment during coalescence. At the ensemble level, the out-of-plane orientation distribution is established early and remains stable, whereas in-plane orientations remain broadly distributed without global alignment. Tensile strain develops progressively from particle surfaces and interfaces, directly linking lattice distortion with evolving morphology and crystallographic structure. By connecting ensemble kinetics with particle- and grain-resolved structural evolution, 5DSTEM provides a general framework for uncovering heterogeneous growth mechanisms and for relating synthesis pathways to structure-dependent properties in functional nanomaterials.",
+      "published": "2026-09-22",
+      "link": "http://arxiv.org/abs/2609.25549v1",
       "methods": [
-        "General / Theoretical"
-      ]
-    },
-    {
-      "title": "Resonance, losses, and fragmentation of dipolar chain networks in magnetic fluids",
-      "summary": "In this work, we simulate magnetic nanoparticles to study the effect of particle interactions on the dynamic response, agglomeration, and energy dissipation of magnetic fluids at finite temperatures. We find that, in zero field, the dynamic susceptibility resolves both the resonance of the magnetic moment and the slower Néel and Brownian relaxation...",
-      "authors": [
-        "Santiago Helbig",
-        "Andrey A. Kuznetsov",
-        "Deniz Mostarac"
-      ],
-      "published": "2026-12-21",
-      "link": "http://arxiv.org/abs/2612.34980v1",
-      "methods": [
-        "General / Theoretical"
-      ]
-    },
-    {
-      "title": "Multiphoton imaging at the single-pulse and single-nanomarker limit using harmonic nanoparticles in living cells",
-      "summary": "Nonlinear optical microscopy enables nowadays deep-tissue imaging of dynamic cellular processes with high spatial resolution. However, conventional multiphoton approaches typically rely on high photon budgets ($\\sim$ 100 to 1000 laser pulses per pixel) to generate sufficient signal. This can induce severe photodamage and impair cell viability. Here...",
-      "authors": [
-        "Moritz Domack",
-        "Praghadhesh Thiagarajan",
-        "Valentin Rosner"
-      ],
-      "published": "2026-12-21",
-      "link": "http://arxiv.org/abs/2612.34648v1",
-      "methods": [
-        "General / Theoretical"
-      ]
-    },
-    {
-      "title": "Ultrafast Magnetization switching in spherical magnetic nanoparticles under a chirped microwave pulse",
-      "summary": "Fast and energy-efficient magnetization reversal has attracted significant attention in terms of both fundamental insights and applications in information technology. Here, we present a numerical study of ultrafast switching in a single-domain spherical nanoparticle driven by a circularly polarized cosine-chirped microwave pulse (CCMP), modeled usi...",
-      "authors": [
-        "M. Mizanur Rahman",
-        "M. A. Jafar Pikul",
-        "Mohammad A. Jasem"
-      ],
-      "published": "2026-12-20",
-      "link": "http://arxiv.org/abs/2612.32989v1",
-      "methods": [
-        "General / Theoretical"
-      ]
-    },
-    {
-      "title": "ShapeNets: Physically Informed Image Analysis from Atomic Lattices to Ferroelectric Domains and Nanoparticles",
-      "summary": "In many microscopy experiments, the geometry of the structure of interest is known before the first image is acquired. We introduce ShapeNets, neural networks that incorporate this knowledge into their first layer through analytical image filters. Training on simulated images teaches the network to combine the filter responses and, where appropriat...",
-      "authors": [
-        "Newsha Javanmardi",
-        "Kamyar Barakati",
-        "Munireach Nannory"
-      ],
-      "published": "2026-12-19",
-      "link": "http://arxiv.org/abs/2612.32238v1",
-      "methods": [
-        "General / Theoretical"
+        "SEM / TEM"
       ]
     }
   ]
