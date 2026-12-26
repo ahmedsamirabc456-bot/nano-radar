@@ -1,0 +1,32 @@
+name: Daily Nano Radar Update
+
+on:
+  schedule:
+    - cron: '0 * * * *' # يشتغل تلقائياً عند بداية كل ساعة (24 مرة يومياً)
+  workflow_dispatch:    # عشان تقدر تشغله يدوياً في أي وقت للتجربة
+
+permissions:
+  contents: write
+
+jobs:
+  update-papers:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run Nano Fetcher Script
+        run: python fetch_nano.py
+
+      - name: Commit and Push Updated Data
+        run: |
+          git config --global user.name "NanoRadar Bot"
+          git config --global user.email "bot@github.com"
+          git add papers.json
+          git commit -m "Auto-update: Latest Nanotechnology papers" || exit 0
+          git push
