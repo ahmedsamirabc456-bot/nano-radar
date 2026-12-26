@@ -1,47 +1,847 @@
 {
-  "last_updated": "2026-12-26 17:28 UTC",
-  "total_papers": 50,
+  "last_updated": "2026-12-26 17:40 UTC",
+  "total_papers": 100,
   "papers": [
+    {
+      "title": "Effect of Annealing Time on Spin-Coated ZnO Thin Film Properties",
+      "summary": "Published in OpenAlex (Progress in Physics of Applied Materials). Click 'Read Paper' to view the full abstract and details.",
+      "published": "2027-05-01",
+      "link": "https://doi.org/10.22075/ppam.2026.41142.1224",
+      "pdf_link": "https://ppam.semnan.ac.ir/article_10934_ac90e5f00f7542d99231f63fb0dfeecf.pdf",
+      "source": "OpenAlex (Progress in Physics of Applied Materials)",
+      "methods": [
+        "Nanomaterials Synthesis"
+      ],
+      "materials": [
+        "ZnO"
+      ],
+      "applications": []
+    },
+    {
+      "title": "A comprehensive review of nanomaterials: Their synthesis, properties and applications",
+      "summary": "Nanotechnology operates at the intersection of chemistry, physics, biology, and engineering, exploiting unique chemical and physical properties that emerge when materials are restricted to the nanoscale ( ). This review presents an integrative framework unifying the dimensional classification, synthetic strategies, characterization workflows, and application domains of nanostructures. We categorize nanomaterials by spatial confinement into zero-dimensional (0D), one-dimensional (1D), two-dimensional (2D), and three-dimensional (3D) architectures, alongside their chemical groupings across carbon-based, metallic, metal-oxide, semiconductor, and hybrid systems. Synthetic methodologies are critically evaluated across top-down physical breakdown, bottom-up chemical assembly, radiation-induced processing, biological/green routes, sonochemical/photochemical methods, and hybrid processing, emphasizing reaction mechanics, yield, and scale-up constraints. Furthermore, we establish a multi-technique characterization workflow mapping techniques directly to structural, electronic, optical, vibrational, and thermal properties. Finally, we discuss key performance parameters across biomedical, electronic, energy, environmental, and industrial sectors while addressing safety protocols, environmental fate, ecotoxicity, and industrial commercialization bottlenecks.",
+      "published": "2027-01-15",
+      "link": "https://doi.org/10.56053/11.1.37",
+      "pdf_link": "https://etnano.com/index.php/journal/article/download/354/339",
+      "source": "OpenAlex (Experimental and Theoretical NANOTECHNOLOGY)",
+      "methods": [
+        "Sonochemical",
+        "Photochemical",
+        "SEM / TEM"
+      ],
+      "materials": [],
+      "applications": [
+        "Drug Delivery",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Photocatalytic activity of UV-assisted hierarchical CuBi 2 O 4 nanorod clusters synthesized via a facile hydrothermal approach",
+      "summary": "Hierarchical CuBi 2 O 4 nanorod clusters made by a simple hydrothermal method efficiently degraded the antibiotic metronidazole under UV light, mainly through holes and hydroxyl radicals, and stayed stable on reuse.",
+      "published": "2027-01-01",
+      "link": "https://doi.org/10.1039/d6ma01448h",
+      "pdf_link": "https://pubs.rsc.org/ma/article-pdf/doi/10.1039/D6MA01448H/15174936/d6ma01448h.pdf",
+      "source": "OpenAlex (Materials Advances)",
+      "methods": [
+        "Hydrothermal"
+      ],
+      "materials": [],
+      "applications": [
+        "Photocatalysis",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Vanadium-based cathode materials for Zn-, Al-, Mg-, and NH 4 + -based aqueous rechargeable batteries: modification strategies and energy-storage mechanisms",
+      "summary": "Aqueous rechargeable batteries employing vanadium-based cathodes, including aqueous zinc-ion batteries (AZIBs), aqueous aluminum-ion batteries (AAlIBs), aqueous magnesium-ion batteries (AMgIBs), and aqueous ammonium-ion batteries (NH4 +-IBs), have gained increasing attention as promising alternatives to conventional lithium-ion batteries (LIBs) because of their improved safety, cost effectiveness, and environmental compatibility. In this background, vanadium-based cathode materials, owing to their multivalent redox capabilities (V2+ to V5+), diverse architectures (e.g., layered, tunnel-like, or three-dimensional frameworks), and elevated theoretical capacities, perform even more outstandingly. These characteristics can help overcome challenges, such as narrow electrochemical stability windows (∼1.23 V), sluggish ion diffusion, and cathode dissolution. A comprehensive analysis of vanadium oxides, vanadates, phosphates, sulfides, nitrides, and their composites across these aqueous battery platforms is given in this review. Various performance-enhancing strategies like ion/water intercalation, surface engineering, defect engineering, and heterostructure design were emphasized. Additionally, this review outlines future research directions for advancing these aqueous ion battery technologies toward practical applications in grid-scale storage and portable electronics. Focusing on the materials design and mechanism study, this review discusses the key challenges and opportunities for vanadium-based materials as a promising cathode in aqueous rechargeable batteries, both for fundamental research and practical applications. This study serves to promote future efforts toward the development of vanadium-based materials and related materials for applications in aqueous rechargeable batteries.",
+      "published": "2027-01-01",
+      "link": "https://doi.org/10.1039/d6sc04339a",
+      "pdf_link": "https://doi.org/10.1039/d6sc04339a",
+      "source": "OpenAlex (Chemical Science)",
+      "methods": [
+        "Nanomaterials Synthesis"
+      ],
+      "materials": [],
+      "applications": [
+        "Batteries / Energy"
+      ]
+    },
+    {
+      "title": "ONE-STEP ELECTROGENERATED MANGANESE OXIDE/CARBON COMPOSITE ASPOTENTIAL ELECTRODE MATERIAL FOR PSEUDO-SUPERCAPACITORS",
+      "summary": "The increasing demand for energy worldwide has led to the development of supercapacitors, which are energy storage devices known for their high-power density, quick charging and discharging capabilities, large capacity, long lifespan, and environmental benefits. Here, we discuss the method for synthesizing manganese oxide/carbon composite materials through a one-step electrolysis process for potential application as supercapacitive electrode materials. The deposition of manganese oxide on graphite, together with the exfoliation of carbon flakes from the graphite electrodes induced by gas evolution during water electrolysis, led to the electrogeneration of a manganese oxide–carbon composite powder. After investigation of physical properties, the powder of manganese oxides/carbon composite was coated onto planar indium tin oxide (ITO) electrodes. Evaluation of the electrochemical performance and charge storage capacity revealed that ITO electrodes modified with the electrogenerated composite exhibited superior electrochemical performance compared with those modified only with a physical mixture of manganese oxide and carbon nanotubes.",
+      "published": "2027-01-01",
+      "link": "https://doi.org/10.65382/2221-8688-2027-1-17-28",
+      "pdf_link": "https://chemprob.org/wp-content/uploads/2026/01/17-28-1.pdf",
+      "source": "OpenAlex (Chemical Problems)",
+      "methods": [
+        "Nanomaterials Synthesis"
+      ],
+      "materials": [
+        "CNTs"
+      ],
+      "applications": [
+        "Batteries / Energy",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Detection of Unmarked Non-Metallic Underground Pipelines Using Fine-Grained Strontium Ferrite-Based Powders",
+      "summary": "An obvious global trend is the spread of plastic pipelines in the construction and repair of underground utilities, including gas distribution pipelines. Despite the advantages of non-metallic pipes, their use is associated with a number of specific problems characteristic of plastic materials. One of such significant problems facing the gas industry is the problem of detecting underground non-metallic utilities and selectively identifying them from adjacent facilities. Pipelines not linked to the global coordinate system in a timely manner can lead to significant economic costs in case of abnormal situations during construction and installation works. The paper investigates an original method of searching for non-metallic utilities associated with the introduction of magnetic powder into the gas flow. It is shown that in the case of the site location in the urban area it is a low-information and ambiguous method. On the contrary, in the open area, in the absence of third-party ferromagnetic interference, this method is not only potentially applicable, but deserves close attention and further research, for which the appropriate design of the test site is proposed. Potential application of the method will increase the informative value of data on the underground location of non-metallic pipelines by 15% for gas distribution pipelines of various diameters, considering the achievement of a magnetic induction level above the pipeline in the range of 60-120 nT.",
+      "published": "2027-01-01",
+      "link": "https://doi.org/10.5829/ije.2027.40.05b.11",
+      "pdf_link": "https://www.ije.ir/article_245063_be7be2193fd34525bd2a52b0fdc2c946.pdf",
+      "source": "OpenAlex (International Journal of Engineering)",
+      "methods": [
+        "SEM / TEM"
+      ],
+      "materials": [],
+      "applications": [
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Evaluation of photocatalytic properties of Bi 0.5 Na 0.5 Ca(TiO 3) 2 perovskites by a mechanochemical method",
+      "summary": "Bi 0. 5 Na 0. 5 Ca(TiO 3) 2 (BNCT) perovskites were prepared by high-energy ball milling for 2 h followed by heat treatment at 400, 500, 600, and 700 °C for 1 h, yielding the BNCT4, BNCT5, BNCT6, and BNCT7 samples, respectively.",
+      "published": "2027-01-01",
+      "link": "https://doi.org/10.1039/d6mr00051g",
+      "pdf_link": "https://pubs.rsc.org/mr/article-pdf/doi/10.1039/d6mr00051g/14985763/d6mr00051g.pdf",
+      "source": "OpenAlex (RSC Mechanochemistry)",
+      "methods": [
+        "Ball Milling"
+      ],
+      "materials": [
+        "Perovskite"
+      ],
+      "applications": [
+        "Photocatalysis",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Surface chemistry of zirconia and hafnia colloidal nanocrystals: from fundamentals to applications",
+      "summary": "Zirconia (ZrO2) and hafnia (HfO2) colloidal nanocrystals (NCs) have attracted interest in various areas from medicine to electronics and catalysis. For each application, the ligand shell needs to be carefully engineered since the interactions of NCs with each other and their environment are dictated by their complex surface. This starts with understanding what is present on the surface of as-synthesized NCs depending on the synthesis method. In this review, we provide a detailed overview of ligand binding and exchange on the surface of ZrO2 and HfO2 NCs. We draw a contrast between nonaqueous and aqueous media due to solvent-dependent differences in ligand binding. Moreover, we demonstrate how fundamental insights into the surface chemistry impact the design and performance of these NCs as radioenhancers, X-ray computed tomography contrast agents, fluorescence bioimaging probes, electronic/optical components, inorganic fillers for dental materials, or catalysts.",
+      "published": "2027-01-01",
+      "link": "https://doi.org/10.1039/d6mh01362g",
+      "pdf_link": "https://pubs.rsc.org/MH/article-pdf/doi/10.1039/D6MH01362G/0/D6MH01362G.pdf",
+      "source": "OpenAlex (Materials Horizons)",
+      "methods": [
+        "BET"
+      ],
+      "materials": [],
+      "applications": [
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Robust e-beam-evaporated Ta 2 O 5 thin film for the photocatalytic degradation of mixed organic dyes under visible LED light and sunlight",
+      "summary": "A tantalum pentoxide (Ta2O5) thin film deposited via electron-beam evaporation is tested as a reusable photocatalytic electrode for organic dye degradation under visible LED light and sunlight irradiation. X-ray diffraction revealed the Ta2O5 thin film to be highly textured along the (911) plane. FESEM analysis revealed the surface morphology to be smooth and compact in nature. Photoluminescence measurements revealed visible light emission in the violet and blue regions due to intrinsic defects. The Ta2O5 film exhibited a high optical transmittance of 75% at 550 nm with a direct band gap value of 3.9 eV. Electrical transport properties analysed by the Hall-effect technique confirmed n-type conductivity of the deposited films with a carrier mobility of 3.39 cm2 V-1 s-1. The photocatalytic efficacy of the Ta2O5 film was explored by degrading organic dyes in individual and mixed forms under both visible LED light and sunlight irradiation. A maximum photocatalytic degradation efficiency of 98% was attained for the methylene blue dye in mixed form (methyl violet, malachite green and methylene blue) within 90 minutes of the reaction period. The Ta2O5 thin film photocatalyst demonstrated excellent structural integrity and performance even after 15 photocatalytic reaction trials using the same electrode. The advantages, like photocatalyst immobility, a low photocatalyst-to-pollutant ratio, and reusability, are discussed in sufficient detail by correlating with the experimental data.",
+      "published": "2027-01-01",
+      "link": "https://doi.org/10.1039/d6na00546b",
+      "pdf_link": "https://pubs.rsc.org/na/article-pdf/doi/10.1039/d6na00546b/15133545/d6na00546b.pdf",
+      "source": "OpenAlex (Nanoscale Advances)",
+      "methods": [
+        "XRD",
+        "SEM / TEM",
+        "UV-Vis"
+      ],
+      "materials": [],
+      "applications": [
+        "Photocatalysis",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Green-synthesized hierarchical α-MoO 3 nanorods: visible-light-associated photocytotoxicity toward melanoma cells",
+      "summary": "Morus nigra -assisted hydrothermal synthesis yields α-MoO 3 nanorods with characterized mesoporosity; comparative A375 vs. HaCaT testing reveals a light-associated enhancement in apparent cytotoxicity (PI = 1.49).",
+      "published": "2027-01-01",
+      "link": "https://doi.org/10.1039/d6ma01115b",
+      "pdf_link": "https://pubs.rsc.org/ma/article-pdf/doi/10.1039/D6MA01115B/15133952/d6ma01115b.pdf",
+      "source": "OpenAlex (Materials Advances)",
+      "methods": [
+        "Hydrothermal"
+      ],
+      "materials": [],
+      "applications": [
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Sustainable synthesis of a Co-MOF–ZrO 2 composite for corrosion protection of mild steel in an aggressive acidic environment",
+      "summary": "The Co-HOBt-ZrO 2 composite demonstrates potential application as an effective corrosion inhibitor for mild steel in acidic environments, particularly in sulfuric acid (H 2 SO 4) solutions.",
+      "published": "2027-01-01",
+      "link": "https://doi.org/10.1039/d6su00536e",
+      "pdf_link": "https://pubs.rsc.org/su/article-pdf/doi/10.1039/d6su00536e/15143436/d6su00536e.pdf",
+      "source": "OpenAlex (RSC Sustainability)",
+      "methods": [
+        "Nanomaterials Synthesis"
+      ],
+      "materials": [
+        "MOF"
+      ],
+      "applications": []
+    },
+    {
+      "title": "Al-rich serrated edges of coffin-shaped ZSM-5 zeolites for C 4 olefin catalytic cracking",
+      "summary": "Epitaxial growth of Al-rich serrated edges on coffin-shaped ZSM-5 enhances the spatial accessibility of acid sites and facilitates molecular diffusion, thereby improving the stability and propylene yield retention during C 4 olefin cracking.",
+      "published": "2027-01-01",
+      "link": "https://doi.org/10.1039/d6ma01393g",
+      "pdf_link": "https://pubs.rsc.org/ma/article-pdf/doi/10.1039/d6ma01393g/15155628/d6ma01393g.pdf",
+      "source": "OpenAlex (Materials Advances)",
+      "methods": [
+        "Nanomaterials Synthesis"
+      ],
+      "materials": [],
+      "applications": [
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "ZSM-5 assembled on rice husk-derived bio-silica for rapid cracking of polyolefin waste to liquid fuels",
+      "summary": "Advancing the circular economy: A ZSM-5/bio-SiO 2 catalyst derived from rice husks-a waste biomass-has been developed, which empowered the selective upcycling of polyolefin plastic waste into valuable liquid products.",
+      "published": "2027-01-01",
+      "link": "https://doi.org/10.1039/d6gc04822f",
+      "pdf_link": "https://pubs.rsc.org/gc/article-pdf/doi/10.1039/D6GC04822F/15162454/d6gc04822f.pdf",
+      "source": "OpenAlex (Green Chemistry)",
+      "methods": [
+        "Wet Chemical",
+        "SEM / TEM"
+      ],
+      "materials": [],
+      "applications": [
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Temperature-driven phase evolution of CuO–Fe 2 O 3 nanocomposites via solvent-free synthesis: structural characterization and electrochemical energy storage performance",
+      "summary": "External solvent-free thermal decomposition gives temperature-controlled CuO–Fe 2 O 3 phase evolution; defect-rich, mixed-phase CF-700 delivers 652 F g −1 at 1 A g −1, outperforming predominantly CuFe 2 O 4 CF-900 (245 F g −1).",
+      "published": "2027-01-01",
+      "link": "https://doi.org/10.1039/d6ma01280a",
+      "pdf_link": "https://pubs.rsc.org/ma/article-pdf/doi/10.1039/D6MA01280A/15171003/d6ma01280a.pdf",
+      "source": "OpenAlex (Materials Advances)",
+      "methods": [
+        "Thermal Decomposition",
+        "SEM / TEM"
+      ],
+      "materials": [
+        "CuO"
+      ],
+      "applications": [
+        "Batteries / Energy",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Photocatalytic valorization and upcycling of plastic waste",
+      "summary": "Photocatalytic plastic upcycling converts polymeric waste into valuable chemicals and fuels. This review connects pretreatment, reaction mechanisms and catalyst design with product selectivity across diverse polymers and mixed waste streams.",
+      "published": "2027-01-01",
+      "link": "https://doi.org/10.1039/d6gc04434d",
+      "pdf_link": "https://pubs.rsc.org/gc/article-pdf/doi/10.1039/d6gc04434d/15180403/d6gc04434d.pdf",
+      "source": "OpenAlex (Green Chemistry)",
+      "methods": [
+        "Nanomaterials Synthesis"
+      ],
+      "materials": [],
+      "applications": [
+        "Photocatalysis",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Controlled continuous-flow non-aqueous synthesis of ZnO nanostructures",
+      "summary": "Continuous-flow synthesis offers the possibility of high throughput and precise control of reaction parameters, but has not been deeply explored for non-aqueous methods yet. The present study investigates the continuous laminar flow synthesis of zinc oxide (ZnO) nanostructures via the benzyl alcohol route in a simple millifluidic setup. The reaction conditions can be varied through the choice of process parameters such as flow rate, temperature, and precursor concentration. The continuous approach enables controlled residence times and provides insights into the formation mechanism of ZnO nanostructures in the benzyl alcohol route. It is possible to stop the synthesis at different stages by adjusting the flow rate, thus enabling the observation of the temporal evolution of the product. A peculiar reaction sequence was observed from nucleation on precursor fragments to aggregated star-shaped nanorods and their subsequent breakup into individual rods. In comparison to batch synthesis, the continuous process offers accelerated reaction kinetics, improved heat transfer, shorter reaction times, and allows for a more pronounced nanorod growth with higher aspect ratios. Despite mechanistic similarities, differences in aggregate morphology were observed: continuous synthesis yielded star-shaped intermediates, while batch synthesis mainly produced bouquet-like structures. These findings highlight the potential of simple millifluidic systems for rapid screening and controlled investigation of nanoparticle synthesis. The ability to adjust parameters efficiently and monitor the temporal evolution of structures underscores their value for mechanistic studies and for tailoring nanomaterials' properties beyond what conventional batch methods can achieve.",
+      "published": "2027-01-01",
+      "link": "https://doi.org/10.1039/d6na00726k",
+      "pdf_link": "https://pubs.rsc.org/na/article-pdf/doi/10.1039/D6NA00726K/15178474/d6na00726k.pdf",
+      "source": "OpenAlex (Nanoscale Advances)",
+      "methods": [
+        "SEM / TEM"
+      ],
+      "materials": [
+        "ZnO"
+      ],
+      "applications": [
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Advances in reinforcers for biopolymer-based packaging – a critical review",
+      "summary": "Strategically selected, well-dispersed reinforcers enhance the functional performance of biopolymer packaging. Safe, low-loading and scalable solutions are essential for sustainable circular packaging.",
+      "published": "2027-01-01",
+      "link": "https://doi.org/10.1039/d6fb00440g",
+      "pdf_link": "https://pubs.rsc.org/fb/article-pdf/doi/10.1039/d6fb00440g/15223478/d6fb00440g.pdf",
+      "source": "OpenAlex (Sustainable Food Technology)",
+      "methods": [
+        "Nanomaterials Synthesis"
+      ],
+      "materials": [],
+      "applications": []
+    },
+    {
+      "title": "Green Synthesis of Perovskite-Type LaMnO3 Nanoparticle: Morphological and Zeta-Potential Characterization",
+      "summary": "Published in OpenAlex (Advanced Journal of Chemistry-Section A). Click 'Read Paper' to view the full abstract and details.",
+      "published": "2027-01-01",
+      "link": "https://doi.org/10.48309/ajca.2027.582626.2141",
+      "pdf_link": "https://www.ajchem-a.com/article_245120_70c5a169f2dd6cba6e48c930f637620f.pdf",
+      "source": "OpenAlex (Advanced Journal of Chemistry-Section A)",
+      "methods": [
+        "Green Synthesis"
+      ],
+      "materials": [
+        "Perovskite"
+      ],
+      "applications": []
+    },
+    {
+      "title": "Factors controlling charge separation in a rhodium–lanthanum co-doped SrTiO 3 hydrogen evolution photocatalyst",
+      "summary": "The dominant factors controlling photo-chemical charge separation in Rh,La:SrTiO 3 were investigated. The typically loaded Ru cocatalyst and La/Rh-ratio sensitively affect the function as a H 2 evolution photocatalyst.",
+      "published": "2027-01-01",
+      "link": "https://doi.org/10.1039/d6el00138f",
+      "pdf_link": "https://pubs.rsc.org/el/article-pdf/doi/10.1039/d6el00138f/15226943/d6el00138f.pdf",
+      "source": "OpenAlex (EES Solar)",
+      "methods": [
+        "Nanomaterials Synthesis"
+      ],
+      "materials": [],
+      "applications": [
+        "Photocatalysis",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "A triazine-functionalized chitosan/rice husk-IRMOF-3 nanocomposite as a sustainable bio-adsorbent for amoxicillin removal",
+      "summary": "Transforming agricultural residues into high-performance functional materials is a crucial aspect of sustainable development and the circular bioeconomy. In this study, agricultural rice husk waste was valorized to fabricate a novel bio-based nanocomposite (CS-TA@RH-IRMOF-3) for the efficient remediation of amoxicillin (AMX) from aqueous media. First, the RH-IRMOF-3 nanofiller was prepared through an in situ hydrothermal reaction involving rice husk, zinc nitrate, and 2-aminoterephthalic acid. Second, triazine-functionalized chitosan (CS-TA) was synthesized by reacting chitosan with cyanuric chloride and melamine. Finally, the nanocomposite was fabricated by dispersing CS-TA and RH-IRMOF-3 in ethanol at room temperature. Analytical studies showed that the resulting nanoscale adsorbent (CS-TA@RH-IRMOF-3), with particle diameters around 100 nm, exhibited a specific surface area of 8.17 m2 g-1 and a pore diameter of 23.54 nm. Subsequently, this material was used to remove amoxicillin (AMX), a pharmaceutical pollutant, from wastewater, demonstrating a high adsorption capacity of 197.4 mg g-1 for AMX, along with good stability and recyclability over six successive cycles. Kinetic profiling was well described by the pseudo-second-order model, with external film diffusion significantly contributing to the mass transfer rate. Thermodynamic evaluation indicated that the process is spontaneous (ΔG 0). This superior performance is attributed to the cooperative effects among the multifunctional ligand, metal centers, hydrogen bonding with the hydroxyl and amino groups of chitosan and triazine groups, as well as electrostatic and physical interactions. Furthermore, CS-TA@RH-IRMOF-3 exhibited excellent chemical stability and reusability, maintaining high removal efficiency over six successive cycles. These findings highlight the potential of this bio-derived hybrid composite as a robust and recyclable candidate for pharmaceutical wastewater remediation.",
+      "published": "2027-01-01",
+      "link": "https://doi.org/10.1039/d6na00910g",
+      "pdf_link": "https://pubs.rsc.org/na/article-pdf/doi/10.1039/d6na00910g/15230622/d6na00910g.pdf",
+      "source": "OpenAlex (Nanoscale Advances)",
+      "methods": [
+        "Hydrothermal",
+        "SEM / TEM",
+        "BET"
+      ],
+      "materials": [
+        "MOF"
+      ],
+      "applications": [
+        "Water Treatment",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Biosensor Application of Nickel Oxide (NiO) Nanoparticles Synthesis by Green Method Using Oat Seed Extra",
+      "summary": "Published in OpenAlex (Journal of Nanostructures). Click 'Read Paper' to view the full abstract and details.",
+      "published": "2027-01-01",
+      "link": "https://doi.org/10.22052/jns.2027.01.001",
+      "pdf_link": "https://jns.kashanu.ac.ir/article_115852_a2b22b2af30b809f4ab71006809f21b2.pdf",
+      "source": "OpenAlex (Journal of Nanostructures)",
+      "methods": [
+        "Nanomaterials Synthesis"
+      ],
+      "materials": [],
+      "applications": [
+        "Gas Sensors"
+      ]
+    },
+    {
+      "title": "LaNiO 3 perovskite-based electrochemical platform for sensitive trace lead quantification in food samples",
+      "summary": "Perovskite nanocrystals were synthesized using a plant-mediated green route using the Sesbania grandiflora leaf extract as well as synthetic samples conventionally prepared via a hydrothermal process. XRD, FTIR spectroscopy, FE-SEM with EDS mapping, HR-TEM, XPS, and BET surface area analyses were used to comprehensively characterize the materials. Structural analysis confirmed that both the chemically synthesized (C-LaNiO3) and green-synthesized (SG-LaNiO3) samples exhibit a rhombohedral phase with a nanostructured morphology, with crystallite sizes of about 21 nm and 17 nm, respectively. HR-TEM analysis revealed that the average particle size was 65.61 nm (C-LaNiO3) and 61.65 nm (SG-LaNiO3), which means that there was slight agglomeration and the morphological distribution was relatively uniform. BET analysis showed that both the samples have similar surface areas, but SG-LaNiO3 has mesoporosity and C-LaNiO3 has a predominantly macroporous nature. The structural analysis also showed that SG-LaNiO3 has a higher density of defects, a microstrain value of 2.3 × 10-3 (vs. 1.6 × 10-3), a dislocation density of 3.46 × 1015 m-2 (vs. 2.27 × 1015 m-2) and a stacking fault probability of 4.2 × 10-3 (vs. 3.1 × 10-3), which confirmed the increased density of defects in the green-synthesized material. XPS analysis also supported the existence of core-level peaks of La 3d, Ni 2p, O 1s and C 1s. The electrochemical performance assessed using differential pulse voltammetry (DPV) in a 0.1 M sodium acetate buffer (pH 5) demonstrated better sensing properties in the sensor based on SG-LaNiO3, which included a linear detection range of 0.5-5 µM, a low detection limit (0.14 µM), low limit of quantification (0.48 µM), high sensitivity (78.6 µA µM-1 cm-2), and better stability (77.8%). The practical applicability of the method to detect Pb2+ was confirmed by reliable recovery in real milk samples.",
+      "published": "2027-01-01",
+      "link": "https://doi.org/10.1039/d6ra09714f",
+      "pdf_link": "https://pubs.rsc.org/ra/article-pdf/doi/10.1039/d6ra09714f/15245464/d6ra09714f.pdf",
+      "source": "OpenAlex (RSC Advances)",
+      "methods": [
+        "Hydrothermal",
+        "FTIR",
+        "XRD",
+        "SEM / TEM",
+        "XPS",
+        "BET"
+      ],
+      "materials": [
+        "Perovskite"
+      ],
+      "applications": [
+        "Gas Sensors",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "High-performance photocatalytic and antibacterial properties of Fe-doped WO 3 catalysts supported on diatomite",
+      "summary": "An Fe-doped WO3/diatomite composite was prepared through an ultrasonic-assisted hydrothermal calcination method to couple mineral adsorption with semiconductor photocatalysis. The optimized 10 wt% Fe:WO3/diatomite hybrid (10% WF-D) showed markedly enhanced tetracycline (TC) removal, achieving 57.1% total elimination within 180 min, with 39.4% attributed to adsorption and 29.1% to photocatalytic degradation-substantially higher than either component alone. TC adsorption followed the Langmuir isotherm (Langmuir model, q max = 86.5 mg g-1) and pseudo-second-order kinetics governed by intraparticle diffusion. Photocatalytic degradation proceeded via pseudo-first-order kinetics (k = 2.0 × 10-3 min-1), driven mainly by photogenerated holes (h+) and hydroxyl radicals (OH˙). Introducing H2O2 effectively scavenged electrons, increased OH˙ formation, and accelerated TC degradation to 44.1% within 60 min, corresponding to a 4.9-fold kinetic enhancement (k = 9.6 × 10-3 min-1) and an overall removal efficiency of 69.6%. The composite also exhibited strong antibacterial activity against Escherichia coli. Our approach not only provides an effective solution for antibiotic removal and bacterial disinfection but also opens up a pathway to enhance the photocatalytic performance of materials with weak photogenerated electron reduction ability by utilizing H2O2. Furthermore, it points toward the design of bifunctional materials capable of both adsorbing and mineralizing organic pollutants by taking advantage of low-cost, naturally hierarchical materials Fe:WO3/diatomite.",
+      "published": "2027-01-01",
+      "link": "https://doi.org/10.1039/d6ra09097d",
+      "pdf_link": "https://pubs.rsc.org/ra/article-pdf/doi/10.1039/d6ra09097d/15241767/d6ra09097d.pdf",
+      "source": "OpenAlex (RSC Advances)",
+      "methods": [
+        "Hydrothermal",
+        "Sonochemical",
+        "SEM / TEM"
+      ],
+      "materials": [],
+      "applications": [
+        "Photocatalysis",
+        "Water Treatment",
+        "Antibacterial",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Hf-based double perovskite half-metallic oxides: a new frontier for high-temperature spintronics",
+      "summary": "This review summarizes recent advances in Hf-based double perovskite oxides both from theoretical and experimental aspects.",
+      "published": "2027-01-01",
+      "link": "https://doi.org/10.1039/d6ma01324d",
+      "pdf_link": "https://pubs.rsc.org/ma/article-pdf/doi/10.1039/D6MA01324D/15244173/d6ma01324d.pdf",
+      "source": "OpenAlex (Materials Advances)",
+      "methods": [
+        "SEM / TEM"
+      ],
+      "materials": [
+        "Perovskite"
+      ],
+      "applications": []
+    },
+    {
+      "title": "Thermal reconstruction of spent Mn-rich NMC cathodes for peroxymonosulfate activation: structure–performance evolution and multimetal redox behavior",
+      "summary": "The direct catalytic upcycling of spent lithium-ion battery cathodes offers a sustainable route to simultaneously mitigate battery waste and generate functional materials for advanced water treatment; however, the structure-activity relationship governing thermally reconstructed Mn-rich cathodes remains poorly understood. Herein, a spent Mn-rich layered nickel-manganese-cobalt (NMC) cathode was directly converted into a peroxymonosulfate (PMS) activator through thermal treatment without acid leaching, chemical modification, or external active components. Temperature screening from 400 to 900 °C for 2 h revealed a non-monotonic relationship between XRD-derived structural evolution and PMS activation, with 800 °C providing the highest catalytic activity. Subsequent holding-time optimization established 1 h as sufficient for maximum performance. Detailed characterization of the selected C-800-1h catalyst revealed removal of binder-derived surface species, reorganization of the mixed-metal oxide surface, and changes in the local electronic environments of Mn-, Ni-, and Co-containing sites. Despite a decrease in BET surface area from 16.02 to 0.82 m2 g-1 after calcination, catalytic activity increased markedly, indicating that surface area alone did not govern PMS activation. During temperature screening, C-800 exhibited an apparent rate constant of 0.3242 min-1, 6.3 times that of the raw cathode and more than 30 times that of PMS alone. Under optimized conditions, 99.70% methylene blue removal was achieved using 0.5 mM PMS, with high activity maintained over pH 3-11 and an apparent activation energy of 13.31 kJ mol-1. Reactive-species quenching, hot-filtration, time-resolved ICP-MS, dissolved-metal controls, and post-reaction XPS supported coupled heterogeneous-homogeneous PMS activation involving Mn-, Ni-, and Co-containing redox centers. Dissolved transition-metal species contributed appreciably, although the complete C-800-1h/PMS system remained substantially more active than dissolved-metal controls, indicating an essential contribution from surface-associated catalytic sites. Scavenger experiments indicated a predominant contribution from 1O2, with SO4˙- acting as an important complementary oxidant. Liquid chromatography-mass spectrometry and total organic carbon analyses further evidenced sequential N-demethylation, chromophore cleavage, and 56.36 ± 4.13% mineralization. The catalyst retained 87.75% degradation efficiency after five cycles while preserving its layered framework. These findings establish thermal reconstruction as a structure-guided strategy for directly upcycling spent Mn-rich cathodes into effective PMS catalysts.",
+      "published": "2027-01-01",
+      "link": "https://doi.org/10.1039/d6ra08081b",
+      "pdf_link": "https://pubs.rsc.org/ra/article-pdf/doi/10.1039/d6ra08081b/15242038/d6ra08081b.pdf",
+      "source": "OpenAlex (RSC Advances)",
+      "methods": [
+        "XRD",
+        "SEM / TEM",
+        "XPS",
+        "BET"
+      ],
+      "materials": [],
+      "applications": [
+        "Water Treatment",
+        "Batteries / Energy",
+        "Catalysis"
+      ]
+    },
     {
       "title": "Preparation and sintering behavior of ultra-low temperature sinterable Ag nanoparticles",
       "summary": "Low temperature sintering technology is becoming a key enabler for materials processing and advanced packaging, and its multiple low temperature densification mechanisms are delivering significant performance improvements and process innovations in the metallurgy, ceramics, and semiconductor industries. In this study, we employed the hydrothermal reduction method to reduce the silver carboxylate precursors with alkanolamine. Ag nanoparticles were synthesized with in-situ encapsulation of carboxylic acids, and a series of Ag nanoparticles with an average particle size ranging from 34.25 to 56.70 nm were obtained. The results showed that as the chain length of the carboxyl groups increased, the growth of Ag nanoparticles was inhibited, resulting in a gradual decrease in particle size. Subsequently, an ultra-low-temperature sintering printing paste was prepared, and conductive thin films with a volume resistivity as low as 7.14 micro-ohm-cm were achieved at 140 degrees Celsius. Moreover, the sintering behaviors and evolution process of Ag nanoparticles were studied. On the basis of scanning electron microscopy (SEM), simultaneous thermal analysis (STA), thickness and resistance measurement methods, we further revealed that the evolution of the microstructure was strongly correlated with variations in macroscopic physical properties, including mass, heat flow, thickness and volume resistivity.",
       "published": "2026-12-23",
       "link": "http://arxiv.org/abs/2612.38411v1",
+      "pdf_link": "http://arxiv.org/pdf/2612.38411v1.pdf",
+      "source": "arXiv",
       "methods": [
         "Hydrothermal",
         "SEM / TEM"
+      ],
+      "materials": [],
+      "applications": [
+        "Catalysis"
       ]
+    },
+    {
+      "title": "Natural bioactive compounds as antivirals against chikungunya virus: global research trends and current insights (2006-2025).",
+      "summary": "Published in PubMed (Future Sci OA). Click 'Read Paper' to view the full abstract and details.",
+      "published": "2026-12-17",
+      "link": "https://doi.org/10.1080/20565623.2026.2780116",
+      "pdf_link": "https://doi.org/10.1080/20565623.2026.2780116",
+      "source": "PubMed (Future Sci OA)",
+      "methods": [
+        "Nanomaterials Synthesis"
+      ],
+      "materials": [],
+      "applications": []
+    },
+    {
+      "title": "Silver nanoparticles anchored binary and ternary nanocomposites of ZnO and TiO&lt;sub&gt;2&lt;/sub&gt; with enhanced antibacterial and antibiofilm potential against drug-resistant bacterial pathogens.",
+      "summary": "Published in PubMed (Artif Cells Nanomed Biotechnol). Click 'Read Paper' to view the full abstract and details.",
+      "published": "2026-12-17",
+      "link": "https://doi.org/10.1080/21691401.2026.2772295",
+      "pdf_link": "https://doi.org/10.1080/21691401.2026.2772295",
+      "source": "PubMed (Artif Cells Nanomed Biotechnol)",
+      "methods": [
+        "Nanomaterials Synthesis"
+      ],
+      "materials": [
+        "ZnO",
+        "Silver NPs (Ag)"
+      ],
+      "applications": [
+        "Antibacterial"
+      ]
+    },
+    {
+      "title": "Green synthesis of copper oxide nanoparticles using &lt;i&gt;Hibiscus rosa-sinensis&lt;/i&gt; flower powder extract: structural characterization and antioxidant, antimicrobial and in-vitro cytotoxicity evaluation.",
+      "summary": "Published in PubMed (In Vitro Model). Click 'Read Paper' to view the full abstract and details.",
+      "published": "2026-12-15",
+      "link": "https://doi.org/10.1007/s44164-026-00157-3",
+      "pdf_link": "https://doi.org/10.1007/s44164-026-00157-3",
+      "source": "PubMed (In Vitro Model)",
+      "methods": [
+        "Green Synthesis"
+      ],
+      "materials": [
+        "CuO"
+      ],
+      "applications": [
+        "Antibacterial"
+      ]
+    },
+    {
+      "title": "Engineering herbicide tolerance through genome editing: molecular mechanisms, technological generations, and prospects for canola improvement.",
+      "summary": "Published in PubMed (GM Crops Food). Click 'Read Paper' to view the full abstract and details.",
+      "published": "2026-12-10",
+      "link": "https://doi.org/10.1080/21645698.2026.2773187",
+      "pdf_link": "https://doi.org/10.1080/21645698.2026.2773187",
+      "source": "PubMed (GM Crops Food)",
+      "methods": [
+        "Nanomaterials Synthesis"
+      ],
+      "materials": [],
+      "applications": [
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Curcumin-loaded ZIF-8/dECM hydrogel promotes chondrogenic differentiation of BMSCs in vitro.",
+      "summary": "Published in PubMed (Biochem Biophys Rep). Click 'Read Paper' to view the full abstract and details.",
+      "published": "2026-12-09",
+      "link": "https://doi.org/10.1016/j.bbrep.2026.102936",
+      "pdf_link": "https://doi.org/10.1016/j.bbrep.2026.102936",
+      "source": "PubMed (Biochem Biophys Rep)",
+      "methods": [
+        "Nanomaterials Synthesis"
+      ],
+      "materials": [],
+      "applications": []
     },
     {
       "title": "Microwave-Induced Formation of Gold Nanoparticles on CVD-Grown Graphene for Flexible Transparent Electrodes",
       "summary": "Graphene grown by chemical vapor deposition combines high optical transmittance with mechanical flexibility, but its relatively high sheet resistance after transfer limits its use in flexible transparent electrodes. In our previous work, we formed gold nanoparticles (Au-NPs) on graphene by dipping the films in an AuCl$_3$ solution and exposing them to MeV electron irradiation without a separate annealing step. Here, we used brief microwave irradiation to form Au-NPs on AuCl$_3$-treated graphene without an electron accelerator and examined how irradiation time affected electrode performance. Scanning electron microscopy revealed Au-NPs on graphene after 30 s of microwave irradiation. AuCl$_3$ treatment alone reduced the monolayer sheet resistance from approximately 430 to 280 $Ω$ sq$^{-1}$. Among the exposure times tested, 30 s yielded the lowest monolayer sheet resistance (approximately 170 $Ω$ sq$^{-1}$), with an optical transmittance of approximately 95.5 % at 550 nm. At 60 and 90 s, the Raman D band strengthened relative to the G band. The mean sheet resistance returned to approximately the level of the unirradiated AuCl$_3$-treated film at 60 s and exceeded that of pristine graphene at 90 s, consistent with increased defect scattering. Au-NP-decorated trilayer graphene on polyethylene terephthalate exhibited a sheet resistance of approximately 85 $Ω$ sq$^{-1}$ at approximately 90 % transmittance. Near the end of 200 bending cycles, resistance had increased by approximately 12 % when measured at a bending radius of 5 mm and by 6 % when measured flat.",
       "published": "2026-12-07",
       "link": "http://arxiv.org/abs/2612.12093v1",
+      "pdf_link": "http://arxiv.org/pdf/2612.12093v1.pdf",
+      "source": "arXiv",
       "methods": [
         "CVD",
         "SEM / TEM",
         "Raman"
+      ],
+      "materials": [
+        "Graphene",
+        "Gold NPs (Au)"
+      ],
+      "applications": [
+        "Catalysis"
       ]
+    },
+    {
+      "title": "Ionic-alkaline microenvironment sensitizes bacteria to programmable temperature-tunable magnetic hyperthermia for sequential regeneration of infected bone.",
+      "summary": "Published in PubMed (Bioact Mater). Click 'Read Paper' to view the full abstract and details.",
+      "published": "2026-12-04",
+      "link": "https://doi.org/10.1016/j.bioactmat.2026.11.030",
+      "pdf_link": "https://doi.org/10.1016/j.bioactmat.2026.11.030",
+      "source": "PubMed (Bioact Mater)",
+      "methods": [
+        "SEM / TEM"
+      ],
+      "materials": [],
+      "applications": [
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Fe-Cu co-doped electron pump coating amplifies bacteria starvation for infected bone repair of implants.",
+      "summary": "Published in PubMed (Bioact Mater). Click 'Read Paper' to view the full abstract and details.",
+      "published": "2026-12-03",
+      "link": "https://doi.org/10.1016/j.bioactmat.2026.11.024",
+      "pdf_link": "https://doi.org/10.1016/j.bioactmat.2026.11.024",
+      "source": "PubMed (Bioact Mater)",
+      "methods": [
+        "Nanomaterials Synthesis"
+      ],
+      "materials": [],
+      "applications": []
     },
     {
       "title": "Enhancement of Photoluminescence and Low Phytotoxicity of Carbon Dots Synthesized from Industrial Orange By-product and Functionalized with Citric Acid and Ascorbic Acid",
       "summary": "Biomass-derived carbon dots (CDs) are promising nanomaterials for optical, biotechnological, and agricultural applications because of their tunable photoluminescence and potential biological compatibility. In this study, CDs were synthesized from industrial orange by product through a microwave assisted route under three conditions: without an additional acid, with ascorbic acid (CDs AA), and with citric acid (CDs CA). UV Vis spectra exhibited characteristic absorption bands near 270 nm and 340 nm, graphitic transitions associated with surface functional groups, respectively. CDs AA displayed the highest photoluminescence intensity, indicating more effective surface passivation and enhanced radiative recombination. TEM analysis revealed quasi-spherical nanoparticles with average diameters ranging from 3.08 to 4.14 nm. Raman analysis showed that CDs AA had the lowest structural disorder with ratio D and G band (1.29), whereas CDs-CA exhibited the highest ratio D and G band (1.52). FTIR analysis confirmed distinct oxygen-containing surface functionalities among the samples. Phytotoxicity was evaluated using Solanum lycopersicum seeds exposed to concentrations ranging from 50 to 1000 mg L-1. Germination indices ranged from 80.0 to 114.1%, indicating that none of the treatments were phytotoxic. Unmodified CDs and CDs CA produced stimulatory germination-index responses at selected concentrations, whereas CDs AA maintained seed germination despite moderate reductions in relative radicle growth. Overall, ascorbic acid-assisted synthesis improved the optical performance of biomass-derived CDs while preserving short term biological compatibility, supporting their potential use in sensing and sustainable agricultural technologies.",
       "published": "2026-12-01",
       "link": "http://arxiv.org/abs/2612.01549v1",
+      "pdf_link": "http://arxiv.org/pdf/2612.01549v1.pdf",
+      "source": "arXiv",
       "methods": [
         "FTIR",
         "SEM / TEM",
         "UV-Vis",
         "Raman"
+      ],
+      "materials": [
+        "Carbon Dots"
+      ],
+      "applications": [
+        "Gas Sensors",
+        "Catalysis"
       ]
+    },
+    {
+      "title": "Mechanobiological co-design of hydrogel carriers for organoid transplantation and functional restoration.",
+      "summary": "Published in PubMed (Bioact Mater). Click 'Read Paper' to view the full abstract and details.",
+      "published": "2026-11-28",
+      "link": "https://doi.org/10.1016/j.bioactmat.2026.11.017",
+      "pdf_link": "https://doi.org/10.1016/j.bioactmat.2026.11.017",
+      "source": "PubMed (Bioact Mater)",
+      "methods": [
+        "Nanomaterials Synthesis"
+      ],
+      "materials": [],
+      "applications": []
+    },
+    {
+      "title": "A mitochondria-targeted peptide nanomedicine rejuvenates aged bone regeneration by restoring mitochondrial homeostasis and reversing cellular senescence.",
+      "summary": "Published in PubMed (Bioact Mater). Click 'Read Paper' to view the full abstract and details.",
+      "published": "2026-11-27",
+      "link": "https://doi.org/10.1016/j.bioactmat.2026.11.023",
+      "pdf_link": "https://doi.org/10.1016/j.bioactmat.2026.11.023",
+      "source": "PubMed (Bioact Mater)",
+      "methods": [
+        "Nanomaterials Synthesis"
+      ],
+      "materials": [],
+      "applications": []
     },
     {
       "title": "Nanoparticles with a BANG: Detonation-Driven Synthesis of Metals and Metal Oxides",
       "summary": "Bristol Accelerated Nanoparticle Generation (BANG) method is a solvent- and capping-agent-free nanoparticle synthesis. Previous work was limited mostly to gold, silver and copper particles. Here, the method is extended to ten further elements, including Pb, Bi, Tl, Mn, Fe, Zn, Pt, Ni, Cd and Pd. Detonation in air favoured metal formation for less oxophilic metals, whereas detonation of silver azide under nitrogen suppressed detectable silver oxide formation while retaining locally identified hexagonal close-packed (HCP) Ag alongside face-centred cubic (FCC) Ag. The outcome of the synthesis can be modified by changing the detonation environment, while the highly non-equilibrium conditions provide access to phases that are difficult to obtain using conventional synthetic routes. BANG is a broadly applicable, highly non-equilibrium nanoparticle synthesis method whose products are governed by precursor chemistry and atmosphere, with potential access to kinetically trapped phases and direct supported-particle deposition.",
       "published": "2026-11-24",
       "link": "http://arxiv.org/abs/2611.32985v1",
+      "pdf_link": "http://arxiv.org/pdf/2611.32985v1.pdf",
+      "source": "arXiv",
       "methods": [
         "Detonation Synthesis"
+      ],
+      "materials": [],
+      "applications": [
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Hydrogen sulfide in colorectal cancer: mechanisms, roles, and therapeutic potential.",
+      "summary": "Published in PubMed (Med Gas Res). Click 'Read Paper' to view the full abstract and details.",
+      "published": "2026-11-20",
+      "link": "https://doi.org/10.4103/mgr.medgasres-d-26-00117",
+      "pdf_link": "https://doi.org/10.4103/mgr.medgasres-d-26-00117",
+      "source": "PubMed (Med Gas Res)",
+      "methods": [
+        "Nanomaterials Synthesis"
+      ],
+      "materials": [],
+      "applications": [
+        "Drug Delivery",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Bioactive gas-eluting biomaterial platforms: gaseous medicine strategy for peripheral nerve injury.",
+      "summary": "Published in PubMed (Med Gas Res). Click 'Read Paper' to view the full abstract and details.",
+      "published": "2026-11-20",
+      "link": "https://doi.org/10.4103/mgr.medgasres-d-26-00156",
+      "pdf_link": "https://doi.org/10.4103/mgr.medgasres-d-26-00156",
+      "source": "PubMed (Med Gas Res)",
+      "methods": [
+        "Nanomaterials Synthesis"
+      ],
+      "materials": [],
+      "applications": [
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "A copper(II) complex-based cuproptosis-inducing system regulating metabolism and homeostasis for antitumor therapy.",
+      "summary": "Published in PubMed (Bioact Mater). Click 'Read Paper' to view the full abstract and details.",
+      "published": "2026-11-19",
+      "link": "https://doi.org/10.1016/j.bioactmat.2026.07.007",
+      "pdf_link": "https://doi.org/10.1016/j.bioactmat.2026.07.007",
+      "source": "PubMed (Bioact Mater)",
+      "methods": [
+        "SEM / TEM"
+      ],
+      "materials": [],
+      "applications": [
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "An injectable multifunctional hydrogel for targeted microenvironment regulation in diabetic meibomian gland dysfunction.",
+      "summary": "Published in PubMed (Bioact Mater). Click 'Read Paper' to view the full abstract and details.",
+      "published": "2026-11-19",
+      "link": "https://doi.org/10.1016/j.bioactmat.2026.11.015",
+      "pdf_link": "https://doi.org/10.1016/j.bioactmat.2026.11.015",
+      "source": "PubMed (Bioact Mater)",
+      "methods": [
+        "BET"
+      ],
+      "materials": [],
+      "applications": []
+    },
+    {
+      "title": "A prostate-specific membrane antigen-targeted nanoplatform for synergistic prostate cancer therapy through androgen receptor transcriptional repression and self-reinforcing chemodynamic pathway.",
+      "summary": "Published in PubMed (Bioact Mater). Click 'Read Paper' to view the full abstract and details.",
+      "published": "2026-11-19",
+      "link": "https://doi.org/10.1016/j.bioactmat.2026.10.036",
+      "pdf_link": "https://doi.org/10.1016/j.bioactmat.2026.10.036",
+      "source": "PubMed (Bioact Mater)",
+      "methods": [
+        "Nanomaterials Synthesis"
+      ],
+      "materials": [],
+      "applications": [
+        "Drug Delivery",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Sequential delivery of eosinophil cationic protein and interleukin-4 enhances their therapeutic efficacy for myocardial infarction.",
+      "summary": "Published in PubMed (Bioact Mater). Click 'Read Paper' to view the full abstract and details.",
+      "published": "2026-11-18",
+      "link": "https://doi.org/10.1016/j.bioactmat.2026.08.054",
+      "pdf_link": "https://doi.org/10.1016/j.bioactmat.2026.08.054",
+      "source": "PubMed (Bioact Mater)",
+      "methods": [
+        "Nanomaterials Synthesis"
+      ],
+      "materials": [],
+      "applications": [
+        "Drug Delivery",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Dual-synergistic engineered MXene sonosensitizer with stabilized semiquinone radicals enables biofilm eradication and immunomodulatory bone regeneration in osteomyelitis.",
+      "summary": "Published in PubMed (Bioact Mater). Click 'Read Paper' to view the full abstract and details.",
+      "published": "2026-11-13",
+      "link": "https://doi.org/10.1016/j.bioactmat.2026.11.001",
+      "pdf_link": "https://doi.org/10.1016/j.bioactmat.2026.11.001",
+      "source": "PubMed (Bioact Mater)",
+      "methods": [
+        "SEM / TEM"
+      ],
+      "materials": [
+        "MXene"
+      ],
+      "applications": []
+    },
+    {
+      "title": "Atomically dispersed nanoactivators drive innate mitochondrial biogenesis for active neuroprotection in ischemic stroke.",
+      "summary": "Published in PubMed (Bioact Mater). Click 'Read Paper' to view the full abstract and details.",
+      "published": "2026-11-11",
+      "link": "https://doi.org/10.1016/j.bioactmat.2026.10.037",
+      "pdf_link": "https://doi.org/10.1016/j.bioactmat.2026.10.037",
+      "source": "PubMed (Bioact Mater)",
+      "methods": [
+        "Nanomaterials Synthesis"
+      ],
+      "materials": [],
+      "applications": []
+    },
+    {
+      "title": "Constructing functionalized cartilage organoids by preserving mitochondrial homeostasis to accelerate cartilage repair.",
+      "summary": "Published in PubMed (Bioact Mater). Click 'Read Paper' to view the full abstract and details.",
+      "published": "2026-11-11",
+      "link": "https://doi.org/10.1016/j.bioactmat.2026.11.007",
+      "pdf_link": "https://doi.org/10.1016/j.bioactmat.2026.11.007",
+      "source": "PubMed (Bioact Mater)",
+      "methods": [
+        "Nanomaterials Synthesis"
+      ],
+      "materials": [],
+      "applications": []
+    },
+    {
+      "title": "Staged photothermal hydrogel containing manganese-doped bioactive glass nanoparticles promotes infected bone regeneration by engaging Schwann cell PI3K/AKT signaling and neuro-osteogenic coupling.",
+      "summary": "Published in PubMed (Bioact Mater). Click 'Read Paper' to view the full abstract and details.",
+      "published": "2026-11-06",
+      "link": "https://doi.org/10.1016/j.bioactmat.2026.10.039",
+      "pdf_link": "https://doi.org/10.1016/j.bioactmat.2026.10.039",
+      "source": "PubMed (Bioact Mater)",
+      "methods": [
+        "Nanomaterials Synthesis"
+      ],
+      "materials": [],
+      "applications": [
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Green-synthesized carbon-rich CuO nanoparticles integrated with an IoT platform for smart nitrite monitoring in complex food and water samples.",
+      "summary": "Published in PubMed (Talanta). Click 'Read Paper' to view the full abstract and details.",
+      "published": "2026-10-29",
+      "link": "https://doi.org/10.1016/j.talanta.2026.130864",
+      "pdf_link": "https://doi.org/10.1016/j.talanta.2026.130864",
+      "source": "PubMed (Talanta)",
+      "methods": [
+        "Nanomaterials Synthesis"
+      ],
+      "materials": [
+        "CuO"
+      ],
+      "applications": []
+    },
+    {
+      "title": "Mapping engineered-bacteria research identifies drug delivery and cancer therapy as emerging translational frontiers.",
+      "summary": "Published in PubMed (Eng Microbiol). Click 'Read Paper' to view the full abstract and details.",
+      "published": "2026-10-29",
+      "link": "https://doi.org/10.1016/j.engmic.2026.100311",
+      "pdf_link": "https://doi.org/10.1016/j.engmic.2026.100311",
+      "source": "PubMed (Eng Microbiol)",
+      "methods": [
+        "Nanomaterials Synthesis"
+      ],
+      "materials": [],
+      "applications": [
+        "Drug Delivery",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Disrupting the cholesterol-mechanics axis enables ferroptosis and deep drug delivery in hepatocellular carcinoma.",
+      "summary": "Published in PubMed (Bioact Mater). Click 'Read Paper' to view the full abstract and details.",
+      "published": "2026-10-27",
+      "link": "https://doi.org/10.1016/j.bioactmat.2026.09.025",
+      "pdf_link": "https://doi.org/10.1016/j.bioactmat.2026.09.025",
+      "source": "PubMed (Bioact Mater)",
+      "methods": [
+        "Nanomaterials Synthesis"
+      ],
+      "materials": [],
+      "applications": [
+        "Drug Delivery"
+      ]
+    },
+    {
+      "title": "Breaking the degenerative triad: Microenvironment reprogramming biomaterials for intervertebral disc regeneration.",
+      "summary": "Published in PubMed (Bioact Mater). Click 'Read Paper' to view the full abstract and details.",
+      "published": "2026-10-23",
+      "link": "https://doi.org/10.1016/j.bioactmat.2026.10.026",
+      "pdf_link": "https://doi.org/10.1016/j.bioactmat.2026.10.026",
+      "source": "PubMed (Bioact Mater)",
+      "methods": [
+        "Nanomaterials Synthesis"
+      ],
+      "materials": [],
+      "applications": []
+    },
+    {
+      "title": "Ultraviolet light induced photocatalytic behavior of hydrothermally synthesized tetragonal zircon type bismuth vanadate nanoparticles.",
+      "summary": "Published in PubMed (Talanta). Click 'Read Paper' to view the full abstract and details.",
+      "published": "2026-10-20",
+      "link": "https://doi.org/10.1016/j.talanta.2026.130807",
+      "pdf_link": "https://doi.org/10.1016/j.talanta.2026.130807",
+      "source": "PubMed (Talanta)",
+      "methods": [
+        "Hydrothermal"
+      ],
+      "materials": [],
+      "applications": [
+        "Photocatalysis",
+        "Catalysis"
       ]
     },
     {
@@ -49,9 +849,17 @@
       "summary": "Efficient and durable phosphors made from abundant elements underpin energy-saving solid-state lighting, near-infrared light sources for sensing, and X-ray and biomedical imaging. Co-doping is a standard route to brighter phosphors, yet the fate of the co-dopants is rarely established. We combine quantitative electron paramagnetic resonance (EPR) spin counting with photoluminescence, photoluminescence excitation, and X-ray-excited spectroscopy across two dilute Mn/Cr co-doping series of hydrothermally grown $\\mathrm{ZnAl_2O_4}$ nanoparticles and show that the two ions can form an exchange-coupled, edge-sharing Cr--Mn defect complex, with $\\mathrm{Mn^{2+/4+}}$ entering an octahedral site next to $\\mathrm{Cr^{3+}}$. The octahedral Mn lifts the inversion symmetry of the $\\mathrm{Cr^{3+}}$ site and strengthens its parity-forbidden absorption, enhancing the $\\mathrm{Cr^{3+}}$ emission without energy transfer. The population of the defect complex follows the law of mass action, and above a threshold Mn concentration, Mn re-partitions into EPR-silent octahedral configurations that quench both emissions. Concentration optima in co-doped phosphors can thus reflect defect speciation, not only energy-transfer efficiency, which opens a structural design handle for brighter emitters.",
       "published": "2026-10-09",
       "link": "http://arxiv.org/abs/2610.14262v1",
+      "pdf_link": "http://arxiv.org/pdf/2610.14262v1.pdf",
+      "source": "arXiv",
       "methods": [
         "Hydrothermal",
         "UV-Vis"
+      ],
+      "materials": [],
+      "applications": [
+        "Drug Delivery",
+        "Gas Sensors",
+        "Catalysis"
       ]
     },
     {
@@ -59,9 +867,17 @@
       "summary": "Helium incorporation during magnetron sputtering can strongly affect thin film growth and lead to the formation of gas/solid nanocomposites and nanoporous structures. Here, molecular dynamics (MD) simulations are used to investigate the trapping mechanism of helium atoms (He) and the subsequent formation of He bubbles during the sputter deposition of aluminum (Al) and titanium (Ti) thin films. The simulations account for the kinetic energy distributions of sputtered metal atoms and backscattered gas species. Results indicate that He is efficiently incorporated into the growing films, leading to the formation of high-pressure, dense He bubbles, with a much higher He-to-metal atomic ratio in Ti ($\\sim$ 60%) than in Al ($\\sim$ 12%). More importantly, the simulations reveal a clear energy dependence of He trapping in Ti: background He atoms at thermal energies are essentially not incorporated, whereas efficient trapping starts at an incident energy of approximately 20 eV and increases up to a saturation regime near 100 eV. Simulated thermal desorption spectroscopy (TDS) further reveals distinct release mechanisms in the two investigated metals: He desorption from Al occurs at higher temperatures and is preceded by the removal of surface Al atoms, whereas He and Ti atom desorption starts continuously around 950 K, leading to a porous structure. Comparative simulations with argon (Ar) demonstrate negligible trapping even at comparable kinetic energy or momentum, showing that neither parameter alone accounts for the strong He incorporation observed in Ti. The above results are in very good agreement with what is reported in literature for low-kinetic energy He ion implantation in metal surfaces, suggesting similar insertion mechanisms. They clarify the atomistic conditions governing noble gas trapping during film growth and provide a basis for controlling He incorporation and porosity in films synthesized by magnetron sputtering.",
       "published": "2026-10-09",
       "link": "http://arxiv.org/abs/2610.13509v2",
+      "pdf_link": "http://arxiv.org/pdf/2610.13509v2.pdf",
+      "source": "arXiv",
       "methods": [
         "Sputtering",
         "SEM / TEM"
+      ],
+      "materials": [
+        "Graphene"
+      ],
+      "applications": [
+        "Catalysis"
       ]
     },
     {
@@ -69,10 +885,16 @@
       "summary": "Lead-free ferroelectric BaTiO3 (BTO) nanoparticles with stabilized tetragonal distortion were synthesized via a ligand-assisted sol-gel method to serve as the active piezoelectric phase in high-performance hybrid piezoelectric nanogenerators (PENGs) operating with triboelectric synergy. XRD, Raman spectroscopy, and Pair Distribution Function (PDF) analysis confirmed pseudo-cubic tetragonal BTO nanoparticle, annealed at 900°C (BTO-900, ~54nm) and well-defined tetragonal BTO annealed at 1200°C (BTO-1200, ~104nm). Density Functional Theory (DFT) calculations confirmed enhanced Ti-O covalency, stronger Ti 3d-O 2p hybridization, narrower HOMO-LUMO gap, and improved dipole coherence in BTO-900, indicating superior ferroelectric polarization, piezoelectric activity, and charge retention. BTO-900-PDMS PENG device generated a high open-circuit voltage of ~100 V and stored ~29 μJ energy, and superior capacitor-charging performance of BTO-900, while the optimized BTO-1200 based device showed a higher power density of ~649 μW cm-2 and short-circuit current of ~181 μA. The superior performance of BTO-900 was attributed to enhanced defect-assisted charge trapping, interfacial polarization, and impedance-controlled charge retention. By coupling the intrinsic piezoelectric response of covalency-engineered tetragonal BTO with triboelectric charge generation at the BTO-PDMS interface, this work establishes nanoparticle size and bonding engineering as an effective route to high-output, lead-free piezoelectric nanogenerators for self-powered electronics.",
       "published": "2026-10-06",
       "link": "http://arxiv.org/abs/2610.08762v1",
+      "pdf_link": "http://arxiv.org/pdf/2610.08762v1.pdf",
+      "source": "arXiv",
       "methods": [
         "Sol-Gel",
         "XRD",
         "Raman"
+      ],
+      "materials": [],
+      "applications": [
+        "Catalysis"
       ]
     },
     {
@@ -80,19 +902,31 @@
       "summary": "Magnetron-sputtering inert-gas condensation (MS-IGC) provides a scalable, environmentally friendly vapour-phase synthesis approach for preparing customised nanoparticles (NPs) with bespoke properties via fine-tuning several deposition parameters. However, this high-level control comes with a caveat: the synthesis mechanisms are affected by deposition parameters in complicated ways, often yielding unpredictable outputs. This report details the working mechanism of a typical MS-IGC system, achieving in situ synthesis, size screening, and directional deposition of nanoclusters through the synergistic operation of the three vacuum chambers (condensation, screening, and deposition). The study systematically explores the regulation laws of multiple key process parameters (e.g., inert-gas flows, aggregation length, etc.) on the formation, size distribution, and deposition behaviour of nanoclusters, to rationalise their chosen values toward optimised output. To this end, multiple linear regression analysis was performed to isolate the effect of each deposition parameter and thus quantify its effect on the NP size and size distribution. Our results indicate that parameters that may prolong the nascent NPs' residence inside the condensation chamber (most prominently, the exit nozzle diameter) can positively affect the final NP size. This study expands the understanding of NP formation, enabling improved experimental control and process optimisation.",
       "published": "2026-07-20",
       "link": "http://arxiv.org/abs/2609.19043v1",
+      "pdf_link": "http://arxiv.org/pdf/2609.19043v1.pdf",
+      "source": "arXiv",
       "methods": [
         "Sputtering",
         "SEM / TEM"
-      ]
+      ],
+      "materials": [],
+      "applications": []
     },
     {
       "title": "Are we facing a reproducibility crises in materials synthesis? A systematic review of Turkevich AuNP synthesis and CVD MoS2 growth",
       "summary": "Reproducibility remains a major challenge in materials synthesis, particularly for nanomaterials whose properties are highly sensitive to experimental conditions. Here, we present a systematic review and meta-analysis evaluating the reproducibility of two widely used synthesis routes: the Turkevich method for gold nanoparticles (AuNPs) and the chemical vapor deposition (CVD) growth of MoS2. An adapted PRISMA-based protocol combined with a modified SPIDER framework was applied to assess methodological transparency, parameter reporting, and experimental consistency across the literature. More than 1,300 articles for each case study were retrieved from Scopus and Web of Science and systematically screened using structured checklists and a Python-based text classification algorithm validated against independent human reviewers. Despite the extensive literature and the widespread perception of these methods as reproducible, only a small fraction of studies rigorously addressed synthesis reproducibility. Critical experimental parameters were frequently underreported, and statistical analyses were rarely included, limiting inter-laboratory comparability and reproducibility. These findings demonstrate the value of systematic reviews and meta-analyses as tools for identifying reproducibility gaps and guiding the development of more transparent and reliable synthesis protocols in materials science.",
       "published": "2026-07-16",
       "link": "http://arxiv.org/abs/2607.14849v1",
+      "pdf_link": "http://arxiv.org/pdf/2607.14849v1.pdf",
+      "source": "arXiv",
       "methods": [
         "CVD",
         "SEM / TEM"
+      ],
+      "materials": [
+        "Gold NPs (Au)"
+      ],
+      "applications": [
+        "Catalysis"
       ]
     },
     {
@@ -100,10 +934,17 @@
       "summary": "In this study, poly xylitol dodecanedioic acid was synthesized from xylitol and dodecanedioic acid monomers in a 1:1 molar ratio with Mw = 4038 g/mol using the polycondensation method. bilayer nanofibers with optimal morphology and average diameter of 271 70 nm were fabricated using electrospinning in voltage of 15 kV and flow rate of 0.5 ml/h, incorporating 15% PXDDA, 15% gelatin, and 20% poly caprolactone polymer solutions. this diameter of nanofibers was perfectly aligned with genetic algorithm in ANN model with a cost value of 0.0054 and R = 0.99 rather than RSM model. to enhance the stability of the electrospun nanofibers, glutaraldehyde was employed as a crosslinking agent. additionally, nitrogen doped activated carbon nanoparticles served as carriers for clindamycin, intended for spin coating between the layers of PXDDA/Gel/PCL nanofibers. Results indicated that an increase in capsule concentration enhanced bilayer nanofiber contact angle while swelling percentage progressively increased in optimal point of CD concentration over 12 hours. furthermore, drug release followed higuchi kinetics, exhibiting high correlation values for the best-fit model. biodegradability, antibacterial efficacy, cell culture assessments, and MTT assay demonstrated optimizing drug concentration improved cell attachment and viability compared to the control sample.",
       "published": "2026-06-20",
       "link": "http://arxiv.org/abs/2606.21987v1",
+      "pdf_link": "http://arxiv.org/pdf/2606.21987v1.pdf",
+      "source": "arXiv",
       "methods": [
         "ALD",
         "Electrospinning",
         "BET"
+      ],
+      "materials": [],
+      "applications": [
+        "Antibacterial",
+        "Catalysis"
       ]
     },
     {
@@ -111,21 +952,50 @@
       "summary": "The two-birds-one-stone mineralization of CO2 by olivine, is a promising method to both capture carbon directly from the atmosphere and at the same time locking it for storage or utilization. Converting olivine to the nanoscale considerably enhances the kinetics without the need for high temperatures or pressures. Here we present the fabrication of olivine nanoparticles from a natural rock that were fabricated in a gas aggregation magnetron nanoparticle generator. The nanoparticle yield was optimized by enhancing the argon plasma sputter plasma by hydrogen introduction and varying the aggregation distance. The hysteresis of the argon sputter plasma with respect to power is a promising property towards energy efficiency. The formation of well-defined olivine nanoparticles and their subsequent absorption of atmospheric CO2 was confirmed by a suite of techniques. The olivine sputter target surface revealed an intricate interplay between the sputter plasma and olivine composition in terms of crystallinity and morphology. More broadly, this work forms the next step in the practical application of Olivine nanoparticles for economical carbon capture and storage, it also is the starting point for the use of this specific nanoparticle technology for mineral-to-nanoparticle conversion.",
       "published": "2026-06-18",
       "link": "http://arxiv.org/abs/2606.27389v3",
+      "pdf_link": "http://arxiv.org/pdf/2606.27389v3.pdf",
+      "source": "arXiv",
       "methods": [
         "Sputtering",
         "SEM / TEM",
         "BET"
+      ],
+      "materials": [
+        "Graphene"
+      ],
+      "applications": [
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Cancer-associated fibroblast programs across cancers: Functional axes and double-edged roles in pancreatic ductal adenocarcinoma.",
+      "summary": "Published in PubMed (Genes Dis). Click 'Read Paper' to view the full abstract and details.",
+      "published": "2026-06-09",
+      "link": "https://doi.org/10.1016/j.gendis.2026.102275",
+      "pdf_link": "https://doi.org/10.1016/j.gendis.2026.102275",
+      "source": "PubMed (Genes Dis)",
+      "methods": [
+        "Nanomaterials Synthesis"
+      ],
+      "materials": [],
+      "applications": [
+        "Drug Delivery"
       ]
     },
     {
       "title": "Fabry-Perot Interference, g-factor Anisotropy, and Gate-Tunable Quantum dot in Chiral Tellurium Nanowires",
-      "summary": "Chiral materials with strong spin-orbit coupling offer a unique platform for exploring the interplay between topology, chirality, and quantum transport yet the quantum coherent regime in elemental tellurium nanostructures remains largely unexplored. Here we demonstrate phase-coherent quasi-ballistic transport, anisotropic Zeeman spectroscopy, and gate-tunable quantum dot formation in hydrothermally grown t-tellurium nanowires. Single nanowire field-effect transistors exhibit p-type transport with hole mobilities rising from approx. 80 cm2 V-1 s-1 at 210 K to approx. 190 cm2 V-1 s-1 at 1 K, consistent with a crossover from phonon-limited to Coulomb scattering dominated regimes near 50 K. Notably, devices segregate into two distinct regimes based on their room temperature two-terminal resistance : low-resistance devices (< 30 kOhm) exhibit Fabry-Perot interference, whereas high resistance devices (> 30 kOhm) display Coulomb-blockade behavior revealing a two-terminal resistance-driven transition between quasi-ballistic and strongly localized transport regimes. Zeeman spectroscopy in in-plane and out-of-plane magnetic fields yields highly anisotropic Lande g-factors (an in-plane gparallel = 1.18 and an out-of-plane gperp = 18.41) and directly resolves a spin-orbit energy gap DeltaSO = 0.864 meV from an avoided crossing. These results establish chiral tellurium nanowires as a versatile platform for gate-defined spin qubits exploiting large, tunable g-factors and for hybrid tellurium-superconductor architectures targeting Majorana zero modes in an elemental vdW system.",
+      "summary": "Chiral materials with strong spin-orbit coupling offer a unique platform for exploring the interplay between topology, chirality, and quantum transport yet the quantum coherent regime in elemental tellurium nanostructures remains largely unexplored. Here we demonstrate phase-coherent quasi-ballistic transport, anisotropic Zeeman spectroscopy, and gate-tunable quantum dot formation in hydrothermally grown t-tellurium nanowires. Single nanowire field-effect transistors exhibit p-type transport with hole mobilities rising from approx. 80 cm2 V-1 s-1 at 210 K to approx. 190 cm2 V-1 s-1 at 1 K, consistent with a crossover from phonon-limited to Coulomb scattering dominated regimes near 50 K. Notably, devices segregate into two distinct regimes based on their room temperature two-terminal resistance : low-resistance devices ( 30 kOhm) display Coulomb-blockade behavior revealing a two-terminal resistance-driven transition between quasi-ballistic and strongly localized transport regimes. Zeeman spectroscopy in in-plane and out-of-plane magnetic fields yields highly anisotropic Lande g-factors (an in-plane gparallel = 1.18 and an out-of-plane gperp = 18.41) and directly resolves a spin-orbit energy gap DeltaSO = 0.864 meV from an avoided crossing. These results establish chiral tellurium nanowires as a versatile platform for gate-defined spin qubits exploiting large, tunable g-factors and for hybrid tellurium-superconductor architectures targeting Majorana zero modes in an elemental vdW system.",
       "published": "2026-06-08",
       "link": "http://arxiv.org/abs/2606.10001v1",
+      "pdf_link": "http://arxiv.org/pdf/2606.10001v1.pdf",
+      "source": "arXiv",
       "methods": [
         "Hydrothermal",
         "SEM / TEM",
         "BET"
+      ],
+      "materials": [],
+      "applications": [
+        "Catalysis"
       ]
     },
     {
@@ -133,10 +1003,17 @@
       "summary": "Chitosan-based packaging systems are being studied as alternatives to traditional food packaging made from petroleum sources. The research that has been carried out so far has mostly focused on analyzing their material properties, formulation strategies, or biodegradable behavior. However, as a result, there is a gap left in understanding how the upstream impacts affect the functional advantages of food packaging and the end-of-life results of the formulation process. This review evaluates what trade-offs exist as well as what factors affect the sustainability of chitosan-based packages. Beginning with chitin extraction from crustacean waste, key processing steps, including demineralization, deproteinization, and nanoparticle synthesis, are assessed in terms of chemical intensity, energy demand, and associated emissions. Manufacturing routes, including solvent-based and green synthesis approaches, are compared with those of conventional plastics to identify relative environmental burdens. The use phase is analyzed with respect to antimicrobial functionality, shelf life extension, and potential reductions in food waste. End-of-life pathways, including biodegradation and composting, are evaluated alongside uncertainties related to degradation behavior and nanoparticle fate. The review takes into account life-cycle issues and offers a scientifically based viewpoint on how to differentiate between packaging applications whose environmental benefits can be determined and those whose ecological footprint, lack of functionality, and uncertainty regarding disposal make it impossible to assess sustainability.",
       "published": "2026-06-08",
       "link": "http://arxiv.org/abs/2606.20654v2",
+      "pdf_link": "http://arxiv.org/pdf/2606.20654v2.pdf",
+      "source": "arXiv",
       "methods": [
         "Green Synthesis",
         "SEM / TEM",
         "BET"
+      ],
+      "materials": [],
+      "applications": [
+        "Antibacterial",
+        "Catalysis"
       ]
     },
     {
@@ -144,9 +1021,16 @@
       "summary": "Antimicrobial photodynamic therapy (aPDT) is a promising modality for inactivation of antibiotic resistant bacteria, relying on the activation of a photosensitizer (PS) by light of a specific wavelength. This process results in the formation of reactive oxygen species, which ultimately induce cell death. However, aPDT in its conventional form, is limited by the shallow penetration of visible light, restricting its effectiveness for treatment of soft tissue and orthopaedic tissues. To overcome this limitation, near-infrared (NIR) absorbing PS can be used. However, poor stability in vivo after injection, ineffective microbial targeting due to hydrophilic nature and off-site tissue damage are the issues with use of NIR absorbing bare PSs. This issue can be mitigated by combining NIR light with a upconverting nanoparticles (UCNPs), which mediate in conversion of NIR into visible light for effective PS activation. In this study, LaF$_3$:Er$^{3+}$,Yb$^{3+}$ nanoparticles were synthesized using a hydrothermal method and coated with Rose Bengal (RB), a promising hydrophilic PS for aPDT, to evaluate the potential for NIR-triggered aPDT. Characterization of the synthesized UCNPs confirmed the crystalline structure, size distribution and successful RB functionalization. Photophysical studies demonstrated efficient energy transfer between UCNPs and RB, leading to singlet oxygen ($^1$O$_2$) generation in vitro. Antibacterial studies against Methicilin resistant Staphylococcus aureus (MRSA), a superbug of implicated soft tissue and orthopaedic infections, revealed significant photo-bactericidal efficacy upon NIR irradiation, indicating the potential of RB-coated UCNPs for aPDT applications.",
       "published": "2026-05-26",
       "link": "http://arxiv.org/abs/2605.26557v1",
+      "pdf_link": "http://arxiv.org/pdf/2605.26557v1.pdf",
+      "source": "arXiv",
       "methods": [
         "Hydrothermal",
         "BET"
+      ],
+      "materials": [],
+      "applications": [
+        "Antibacterial",
+        "Catalysis"
       ]
     },
     {
@@ -154,12 +1038,18 @@
       "summary": "This research paper investigates new and first insights into the magnetic and magnetocaloric properties of one-dimensional (1D) cobalt ferrite CoFe2O4 (CFO) nanofibers elaborated by sol gel based electrospinning technique, particularly focusing on their behavior at low temperatures for specific applications. The calcined CFO nanofibers microstructural, structural, magnetic, and magnetocaloric properties were explored. The nanofibers (NFs) microstructure, with an average diameter of 210 nm, was examined by scanning and transmission electron microscopies (SEM, TEM). The X-ray diffraction (XRD) of the CFO nanofibers showed a pure cubic close-packed (c.c.p) spinel crystalline structure with the F d 3 -m space group. The Raman spectroscopic studies further confirm the cubic inverse spinel phase. The Magnetic properties were explored as a function of temperature, ranging from 10 to 300 K, a ferromagnetic behaviour was observed with the highest saturation magnetization of 75.87 emu g(-1) and a coercivity of 723 Oe at room temperature. The variation of the magnetic entropy was measured indirectly using the Maxwell approach with an increasing magnetic field. A maximum of Delta(S)=1.71 J K-1 was reached around 32 K. At 180 K, the associated adiabatic temperature change, Delta (Tmax), was 0.93 K, with a large RCP value of 7.58 J kg-1 was measured, which is reasonably high for the corresponding nanoparticles (NPs). This work may suggest that 1D CFO nanofibers offer a promising route for the production of nanostructured magnetic materials, potentially impacting various electronic and electromagnetic device applications at low temperatures.",
       "published": "2026-05-20",
       "link": "http://arxiv.org/abs/2605.21697v1",
+      "pdf_link": "http://arxiv.org/pdf/2605.21697v1.pdf",
+      "source": "arXiv",
       "methods": [
         "Sol-Gel",
         "Electrospinning",
         "XRD",
         "SEM / TEM",
         "Raman"
+      ],
+      "materials": [],
+      "applications": [
+        "Catalysis"
       ]
     },
     {
@@ -167,6 +1057,8 @@
       "summary": "Multiferroic CFO-BCTSn composite nanofibers were synthesized using a sol-gel electrospinning method. Electron microscopy revealed well-defined fibers with diameters of 120-150 nm. Structural analyses using X-ray diffraction, Raman spectroscopy, and high-resolution transmission electron microscopy confirmed the coexistence of the spinel CFO phase and the perovskite BCTSn phase without detectable secondary phases. Magnetic hysteresis measurements demonstrated the magnetic behavior of the nanofibers, while piezoresponse force microscopy confirmed their piezoelectric properties. Magnetoelectric coupling was evidenced by differences between the magnetic hysteresis loops of electrically poled and unpoled samples. These lead-free composite nanofibers show potential for nanoscale magnetoelectric devices and magnetic field sensing applications.",
       "published": "2026-05-20",
       "link": "http://arxiv.org/abs/2605.20986v1",
+      "pdf_link": "http://arxiv.org/pdf/2605.20986v1.pdf",
+      "source": "arXiv",
       "methods": [
         "Sol-Gel",
         "Electrospinning",
@@ -174,6 +1066,12 @@
         "SEM / TEM",
         "Raman",
         "BET"
+      ],
+      "materials": [
+        "Perovskite"
+      ],
+      "applications": [
+        "Gas Sensors"
       ]
     },
     {
@@ -181,9 +1079,15 @@
       "summary": "Laser ablation in liquids enables the synthesis of surfactant-free nanoparticles but remains limited in productivity due to intrinsic constraints imposed by the liquid environment. These constraints include nonlinear optical losses, material redeposition, and cavitation bubble-induced shielding. Temporal intensity shaping of the incident laser pulse offers a potential route to mitigate these limitations. Here, ultrashort GHz-burst ablation is applied to laser ablation of gold in water. By distributing the pulse energy into a sequence of picosecond sub-pulses arriving within the nanosecond time window preceding cavitation bubble formation, GHz-burst irradiation enables energy delivery before the onset of bubble-induced shielding. This increases the threshold fluence for nonlinear losses and yields an ablation efficiency enhancement of up to a factor of three compared to single-pulse ablation. Importantly, this efficiency gain is not accompanied by an increase in cavitation bubble size or lifetime. In addition to enhanced efficiency, burst irradiation yields a twofold narrower nanoparticle size distribution. These results demonstrate that GHz-burst ablation is a promising approach to increase productivity while simultaneously improving nanoparticle quality.",
       "published": "2026-05-13",
       "link": "http://arxiv.org/abs/2605.13327v1",
+      "pdf_link": "http://arxiv.org/pdf/2605.13327v1.pdf",
+      "source": "arXiv",
       "methods": [
         "Laser Ablation",
         "SEM / TEM"
+      ],
+      "materials": [],
+      "applications": [
+        "Catalysis"
       ]
     },
     {
@@ -191,10 +1095,16 @@
       "summary": "This article presents a numerical simulation of solvent diffusion in transition metal dichalcogenide based nanomaterials during solvothermal reaction, leading to layer exfoliation and, consequently, a reduction in the average nanoparticle size. By solving modified Ficks law of diffusion and utilizing the dynamic bond percolation model, this study examines the evolution of a system of nanoparticles. During the simulation, the effects of key parameters, such as the diffusivity variable that determines the diffusion rate, and the number of iterations needed to achieve enhanced nanoparticle size uniformity, have been analyzed. To gain more insight into the size evolution of the nanoparticles, avalanche statistics, and fluctuations in the average nanoparticle size by Shannon entropy has been utilized. The size distribution observed for different diffusivity variables and iterations has also been studied, which predicts the probability of finding the nanoparticles of specific sizes within the system. A correlation between the iteration for maximum entropy and the minimum of relative change in particle size with iteration has been established, indicating that an iteration exists that takes the system towards saturation in terms of the average size of the nanoparticles. The numerical findings indicate that the experimental parameters, such as solvent selectivity and diffusivity, as well as reaction time, play significant roles in determining nanoparticle size and uniformity, thereby enhancing potential material applications.",
       "published": "2026-04-10",
       "link": "http://arxiv.org/abs/2604.09751v1",
+      "pdf_link": "http://arxiv.org/pdf/2604.09751v1.pdf",
+      "source": "arXiv",
       "methods": [
         "Solvothermal",
         "SEM / TEM",
         "BET"
+      ],
+      "materials": [],
+      "applications": [
+        "Catalysis"
       ]
     },
     {
@@ -202,10 +1112,16 @@
       "summary": "High-entropy alloy nanoparticles synthesized via laser ablation in liquid are promising for catalysis due to their ability to form simple solid solutions despite chemical complexity. In this study, noble metal HEA NPs (CuPdAgPtAu) are produced from equimolar and Cu- or Ag-enriched bulk targets. Advanced electron microscopy, XRD, and atomistic simulations are used for structural and compositional analysis. Equimolar targets and NPs exhibit a single fcc phase. In contrast, Cu- or Ag-enriched targets show phase segregation into two fcc phases, which is not observed in the synthesized NPs. Simulations predict segregation tendencies, including Ag surface enrichment and Pt core enrichment due to surface energy differences. However, experimentally, individual NPs remain compositionally homogeneous. Thermal stability studies reveal that phase segregation can be induced post-synthesis. Upon heating, Cu-Ag segregation occurs, forming a second fcc phase similar to bulk targets. These findings demonstrate that rapid quenching during laser ablation suppresses thermodynamically driven segregation and stabilizes metastable solid solutions under kinetic control. Subsequent slow heating overcomes kinetic barriers, enabling equilibrium phase formation at higher temperatures. The thermal stability of these NPs and their tunable composition, including Cu enrichment beyond equilibrium limits, make them promising for high-temperature catalytic applications while reducing noble metal usage.",
       "published": "2026-04-01",
       "link": "http://arxiv.org/abs/2604.00793v1",
+      "pdf_link": "http://arxiv.org/pdf/2604.00793v1.pdf",
+      "source": "arXiv",
       "methods": [
         "Laser Ablation",
         "XRD",
         "SEM / TEM"
+      ],
+      "materials": [],
+      "applications": [
+        "Catalysis"
       ]
     },
     {
@@ -213,10 +1129,17 @@
       "summary": "Gallium oxide (Ga$_2$O$_3$) is a wide-bandgap semiconductor with exceptional electrical and optical properties, making it a promising material for optoelectronic and sensing applications. In this work, we demonstrate for the first time the formation of plasmonic silver (Ag) and gold (Au) nanoparticles embedded in Ga$_2$O$_3$ thin films via ion implantation. Ga$_2$O$_3$ films deposited by RF sputtering on sapphire substrates were implanted with Ag or Au ions at 150 keV and a nominal fluence of 5 $\\times$ 10$^{16}$ ions/cm$^2$, followed by thermal annealing between 200 and 700 °C. Rutherford backscattering spectrometry (RBS) measurements revealed saturation effects during implantation, resulting in lower incorporated fluences, as well as out-diffusion with post-implantation annealing. Transmission electron microscopy confirmed the formation of metallic nanoparticles with a distribution consistent with the metal profiles measured by RBS. Optical absorption measurements showed a pronounced localized surface plasmon resonance (LSPR) band in the Ag-implanted films, visible even in the as-implanted state and red-shifting with increasing annealing temperature, while Au-implanted films exhibited a distinct LSPR peak only after annealing at $\\geq$500 °C. The observed LSPR shifts with annealing are attributed primarily to changes in the Ga$_2$O$_3$ matrix rather than a change in nanoparticle size. These results establish ion implantation as a viable approach for integrating plasmonic nanostructures into Ga$_2$O$_3$.",
       "published": "2026-03-24",
       "link": "http://arxiv.org/abs/2603.23110v1",
+      "pdf_link": "http://arxiv.org/pdf/2603.23110v1.pdf",
+      "source": "arXiv",
       "methods": [
         "Sputtering",
         "SEM / TEM",
         "BET"
+      ],
+      "materials": [],
+      "applications": [
+        "Gas Sensors",
+        "Catalysis"
       ]
     },
     {
@@ -224,10 +1147,18 @@
       "summary": "Perovskite based nanocomposites provide a versatile platform for tailoring light matter coupling and carrier injection in low dimensional optoelectronics. In particular hybrid structures incorporating transition metal dichalcogenides (TMDCs) enable tunable band alignment and excitonic dynamics. However, the central challenge lies in the scalable synthesis of defect controlled layered TMDCs suitable for coherent interfacial coupling. Here we demonstrate geometry dependent femtosecond (fs) laser ablation in liquid as a scalable strategy for defect controlled exfoliation of WS2 and in situ formation of WS2/CsPbBr3 nanocomposite. Using 50 fs pulses at identical fluence, we directly compare Gaussian and Bessel beam profiles to elucidate how spatial energy distribution governs nonlinear carrier generation, Coulomb stress and electron-lattice energy transfer. Multiphysics modeling combining nonlinear absorption, Coulomb instability criteria and two temperature dynamics reveals that the axially extended, weakly diffracting Bessel profile excites carrier densities above the electronic destabilization threshold while reducing the peak lattice heating. In contrast, Gaussian excitation concentrates energy within the focal volume, promoting rapid thermalization and defect formation. Spectroscopic analysis reveals reduced trap assisted recombination and enhanced excitonic stability in Bessel processed samples. Transient absorption spectroscopy (TAS) further demonstrates prolonged carrier lifetime. Extending this approach, single step ablation yields WS2/CsPbBr3 hybrids exhibiting Type-I band alignment and geometry dependent interfacial carrier injection, evidenced by photoluminescence quenching and modified ultrafast decay dynamics.",
       "published": "2026-03-05",
       "link": "http://arxiv.org/abs/2603.04990v1",
+      "pdf_link": "http://arxiv.org/pdf/2603.04990v1.pdf",
+      "source": "arXiv",
       "methods": [
         "Laser Ablation",
         "SEM / TEM",
         "UV-Vis"
+      ],
+      "materials": [
+        "Perovskite"
+      ],
+      "applications": [
+        "Catalysis"
       ]
     },
     {
@@ -235,9 +1166,17 @@
       "summary": "Improving the performance of metallic implants increasingly relies on the development of multifunctional surface modifications that combine structural stability, bioactivity, and prevention of bacterial colonization. Medium-entropy alloys (MEAs) represent a promising approach for such coatings, as their chemical complexity allows the formation of structurally stable matrices with tunable properties. In this study, Ti-Nb-Zr and Ti-Nb-Zr-Ag thin films were deposited by magnetron sputtering and subjected to annealing at temperatures of up to 1100 $^{\\circ}$C to evaluate the influence of Ag, added for its antibacterial potential, on structural evolution. The as-deposited Ag-free film was fully amorphous, whereas the Ag-containing film exhibited a predominantly amorphous matrix with finely dispersed crystalline nanoparticles, indicating that Ag promoted early-stage crystallization. Both films displayed a fine columnar morphology (column diameter $\\sim$15 nm) with dome-like protrusions, a hierarchical surface structure favorable for protein adhesion. Upon annealing, the Ag-free film recrystallized into a granular, loosely packed morphology, while the Ag-containing film retained a compact structure, demonstrating the stabilizing role of Ag. These findings underscore the potential of Ag-containing amorphous MEAs for forming multifunctional coatings with enhanced thermal stability, antibacterial functionality, and biointerface-relevant surface features for advanced biomedical applications.",
       "published": "2026-02-23",
       "link": "http://arxiv.org/abs/2602.20129v1",
+      "pdf_link": "http://arxiv.org/pdf/2602.20129v1.pdf",
+      "source": "arXiv",
       "methods": [
         "Sputtering",
         "SEM / TEM"
+      ],
+      "materials": [],
+      "applications": [
+        "Drug Delivery",
+        "Antibacterial",
+        "Catalysis"
       ]
     },
     {
@@ -245,8 +1184,17 @@
       "summary": "Two-dimensional hybrid nanocomposites combining graphene-like materials and transition metal dichalcogenides (TMDCs) are created using various synthesis methods and are vital for environmental sensing due to the synergistic effects of their components. These hybrid materials offer enhanced sensitivity, selectivity, surface-to-volume ratio, tunable electronic properties, strong interaction with analytes, and fast detection capabilities, which address the limitations of individual materials. This is due to their outstanding surface-to-volume ratio, tunable electronic properties, strong interactions with analytes, as well as their high sensitivity, selectivity, and fast detection capabilities, which are crucial for environmental sensing. Herein, a hydrothermally synthesized and polyvinylpyrrolidone (PVP)-stabilized 1T phase tungsten disulfide/reduced graphene oxide, 1T-WS2/PVP/rGO, hybrid nanocomposite is reported. The intrinsic liquid crystalline behavior of the synthesized composite enables the formation of highly uniform films for effective humidity sensing. The optostructural characterization and key performance parameters, including response and recovery times, of the 1T-WS2/PVP/rGO hybrid nanocomposite-based structure are comprehensively analyzed and studied. This is the first to report on the synthesis of a 1T-WS2/PVP/rGO hybrid nanocomposite, its liquid crystalline phase formation, and application in humidity sensing. The proposed sensing platform introduces a novel approach to humidity sensing using 1T-WS2/PVP/rGO liquid crystalline films, which combine the metallic advantages of 1T-WS2, the stabilizing role of PVP and the conductive framework of rGO into aligned LC structures for enhanced sensitivity, rapid response and environmental robustness.",
       "published": "2026-02-15",
       "link": "http://arxiv.org/abs/2602.23385v1",
+      "pdf_link": "http://arxiv.org/pdf/2602.23385v1.pdf",
+      "source": "arXiv",
       "methods": [
         "Hydrothermal"
+      ],
+      "materials": [
+        "Graphene"
+      ],
+      "applications": [
+        "Gas Sensors",
+        "Catalysis"
       ]
     },
     {
@@ -254,8 +1202,14 @@
       "summary": "Deploying fibrous membranes for passive daytime radiative cooling (PDRC) on large and irregular surfaces is highly desirable but remains challenging, owing to the slow deposition rates and the need for electrically conductive substrates in conventional electrospinning. Here, we demonstrate a high-throughput in-situ strategy for fabricating nanocomposite PDRC fibrous membranes via solution blow spinning. This method achieves deposition rates 8-12 times faster than electrospinning and can be applied directly onto nonplanar, nonconductive objects. The resulting membranes, composed of styrene-ethylene-butylene-styrene (SEBS) fibers embedded with Y2O3 nanoparticles, achieve sub-ambient cooling of up to 7.0 °C outdoors, effectively delaying ice melting. Moreover, they are fully recyclable through simple cleaning, dissolution, and reprocessing. This scalable and sustainable fabrication route provides a versatile and practical platform for integrating PDRC fibrous membranes across diverse surfaces, paving the way toward real-world thermal management applications.",
       "published": "2026-02-07",
       "link": "http://arxiv.org/abs/2602.07328v1",
+      "pdf_link": "http://arxiv.org/pdf/2602.07328v1.pdf",
+      "source": "arXiv",
       "methods": [
         "Electrospinning"
+      ],
+      "materials": [],
+      "applications": [
+        "Catalysis"
       ]
     },
     {
@@ -263,10 +1217,19 @@
       "summary": "We investigate iron-cobalt (Fe-Co) alloys as a representative high-performance catalyst system for SWCNT growth in a systematic manner by combining chemical vapor deposition (CVD) experiments with chirality-resolved spectroscopic analysis, as well as molecular dynamics (MD) simulations based on density functional theory-derived machine learning force fields while varying the Fe-Co ratio. Using zeolite-based SWCNTs prepared by alcohol CVD, absorption and photoluminescence spectroscopy, together with two-dimensional excitation-emission fitting was employed to quantify chirality-specific growth efficiency. Two distinct growth regimes were identified. At a relatively low temperature of 600 C, pure Co exhibits the highest catalytic activity, promoting efficient growth of small-diameter (0.7-0.9 nm) SWCNTs. In contrast, at 850 C, the Fe0.75Co0.25 alloy shows a pronounced enhancement in growth efficiency compared with pure Fe, pure Co, and other Fe-Co compositions, also yielding larger diameter tubes (0.9-1.1nm). Similar growth behavior was observed on SiO2 substrates, enabling detailed transmission electron microscopy analysis of catalyst nanoparticles. Electron microscopy and energy-dispersive X-ray spectroscopy reveal that high SWCNT yields correlate with the formation of small, uniform Fe-Co nanoparticles with Co-enriched surfaces, in excellent agreement with MD simulations. Lastly, MD results are summarized in a composition-diameter phase diagram that rationalizes the experimentally observed growth trends. The exceptional performance of the Fe0.75Co0.25 catalyst at high temperature is attributed to the stabilization of small and uniform catalyst clusters, providing mechanistic insight into the synergistic roles of alloy composition and temperature in SWCNT growth.",
       "published": "2026-02-04",
       "link": "http://arxiv.org/abs/2602.04606v1",
+      "pdf_link": "http://arxiv.org/pdf/2602.04606v1.pdf",
+      "source": "arXiv",
       "methods": [
         "CVD",
         "SEM / TEM",
         "UV-Vis"
+      ],
+      "materials": [
+        "SiO2",
+        "CNTs"
+      ],
+      "applications": [
+        "Catalysis"
       ]
     },
     {
@@ -274,11 +1237,17 @@
       "summary": "The formation of heterogeneous lanthanide-ion clusters in CaF$_2$ was investigated experimentally and computationally. CaF$_2$ nanoparticles co-doped with 20~mol\\% Yb$^{3+}$ and 2~mol\\% Ln$^{3+}$ (Ln$^{3+}$ = Ce$^{3+}$, Pr$^{3+}$, Nd$^{3+}$, Sm$^{3+}$, Eu$^{3+}$, Gd$^{3+}$, Ho$^{3+}$, Er$^{3+}$, and Tm$^{3+}$) were synthesized via a hydrothermal method. The structural and morphological properties were characterized using powder X-ray diffraction, dynamic light scattering, and transmission electron microscopy techniques. High-resolution Fourier transform infra-red spectroscopy revealed the presence of Yb$^{3+}$ isolated cubic centers and various cluster sites. The relative concentration of the clusters varied with the choice of the co-doping ion. Calculations based on density functional theory were used to estimate the formation energies and local coordination structures of different clusters. The calculations indicate that the neutral $C_{4v}$ aggregations containing Ln$^{3+}$ tend to decrease across the lanthanide series, while the negatively charged derivatives of hexameric clusters are relatively constant. This variation matches the experimental results. This study advances understanding of the clustering mechanisms in lanthanide-doped CaF$_2$ nanoparticles and has implications for luminescence optimization in advanced nanomaterials.",
       "published": "2026-01-27",
       "link": "http://arxiv.org/abs/2601.19566v1",
+      "pdf_link": "http://arxiv.org/pdf/2601.19566v1.pdf",
+      "source": "arXiv",
       "methods": [
         "Hydrothermal",
         "XRD",
         "SEM / TEM",
         "DLS"
+      ],
+      "materials": [],
+      "applications": [
+        "Catalysis"
       ]
     },
     {
@@ -286,10 +1255,18 @@
       "summary": "Metal-organic framework (MOF) derived materials formed through high temperature processes show great potential as catalysts. However, understanding of structure-property relationships between the initial MOF and the resulting MOF-derived catalyst is limited because the amorphous nature of the catalyst challenges standard structural characterization methods. Neural network approaches that learn interatomic potentials from density functional theory offer a promising solution. We simulated the pyrolysis of UiO-66, UiO-67 and MIP-206 using both foundational and fine-tuned machine learned interatomic potentials (MLIPs). To mimic experimental conditions, an atmosphere of CO2 and H2 was introduced and the structures were doped with 20 wt% copper to probe the effect of copper on the structural evolution of MOFs. These simulations provide atomistic insights into gas evolution, metal nanoparticle formation, and linker decomposition that were compared to available experimental data. Overall, this work demonstrates the potential of MLIPs to accurately model high temperature MOF dynamics under experimentally relevant conditions and guide the design of new catalytic materials.",
       "published": "2026-01-23",
       "link": "http://arxiv.org/abs/2601.16459v1",
+      "pdf_link": "http://arxiv.org/pdf/2601.16459v1.pdf",
+      "source": "arXiv",
       "methods": [
         "Pyrolysis",
         "SEM / TEM",
         "BET"
+      ],
+      "materials": [
+        "MOF"
+      ],
+      "applications": [
+        "Catalysis"
       ]
     },
     {
@@ -297,9 +1274,15 @@
       "summary": "Metal - organic nanocomposite thin films represent a versatile class of materials whose properties can be effectively tuned through external stimuli. In this study, Ag+C60 and Au+C60 nanocomposite thin films were briefly investigated to elucidate the effects of ion irradiation on both their morphology and electrical properties. The films were synthesized by co-deposition of noble metals and fullerenes, using ion beam sputtering of metal targets combined with simultaneous thermal evaporation of C60. The as - deposited films were characterized by ion beam analysis to determine their composition and element depth distributions. Subsequently, the samples were irradiated at room temperature with either a continuous Ar ion beam or a pulsed C ion beam, both at an energy of 20 keV and a fluence of 1 x 1015 ions/cm2. Irradiation-induced morphological changes were examined by scanning electron microscopy. While the C-irradiated films retained compact and homogeneous surface morphologies, Ar irradiation induced pronounced surface restructuring, resulting in highly corrugated and porous-like surfaces. In addition to morphology, the electrical resistance of the films was measured. The results indicate that C-irradiated samples exhibit only minor changes in resistivity, whereas Ar irradiation strongly affects the electrical properties, with the most significant impact observed for the Au+C60 system. The observed changes in electrical resistance closely correlate with the irradiation-induced surface morphology. The measurement results are briefly discussed below.",
       "published": "2026-01-22",
       "link": "http://arxiv.org/abs/2601.15835v1",
+      "pdf_link": "http://arxiv.org/pdf/2601.15835v1.pdf",
+      "source": "arXiv",
       "methods": [
         "Sputtering",
         "SEM / TEM"
+      ],
+      "materials": [],
+      "applications": [
+        "Catalysis"
       ]
     },
     {
@@ -307,12 +1290,20 @@
       "summary": "In this work we report a new and simple method that combines the pulsed laser ablation in liquids (PLAL) and the Sol-Gel techniques to obtain nanocomposite glasses and gelatins. Gold nanoparticles (Au-NPs) are generated by PLAL using the corresponding target. The target is submerged in a transparent liquid solution made previously with tetraetylorthosilicate (TEOS) adding diluted hydrochloric acid as catalyzer. In the case of gelatins commercial gelatin and tap water are used. The laser source is a Nd:YAG laser emitting at 1064 nm, with an energy of 100 mJ and 8 ns pulse duration at 10 Hz repetition rate focused on the target in a 2 mm diameter laser spot. The ablation time is 10 min for the glasses and gelatins. The Au-NPs are uniformly dispersed in the solution. After the ablation process the gels are sealed and stored at room temperature for several days. The samples are characterized by UV-Vis spectroscopy, HRTEM, ellipsometry and AFM microscopy, these measurements reveal optical transparency and a refractive index near 1.45 for the pure glass, whereas a colorful aspect, a refractive index of 1.42, and a small surface roughness of 1.92 nm for the glass containing Au-NPs. In the case of gelatins self-sustained flexible films are obtained.",
       "published": "2026-01-15",
       "link": "http://arxiv.org/abs/2601.10889v1",
+      "pdf_link": "http://arxiv.org/pdf/2601.10889v1.pdf",
+      "source": "arXiv",
       "methods": [
         "Sol-Gel",
         "Laser Ablation",
         "SEM / TEM",
         "UV-Vis",
         "AFM"
+      ],
+      "materials": [
+        "Gold NPs (Au)"
+      ],
+      "applications": [
+        "Catalysis"
       ]
     },
     {
@@ -320,9 +1311,17 @@
       "summary": "This article presents a novel fabrication route for miniaturized piezoelectric actuators that relies exclusively on processes based on femtosecond (fs) laser ablation. Previous work has already demonstrated that fs-lasers are uniquely suited for the fabrication of piezoelectric actuators based on PMN-PT, which are required for multiaxial strain-tuning of quantum dots (QDs) to enable, e.g. the generation of highly entangled photon pairs. Building on these foundations, the present work advances actuator performance and capabilities by introducing a local thinning strategy. This approach allows the realization of smaller devices, which in turn enables lower operating voltages, while simultaneously offering the possibility of integrating multiple quantum light sources on a single chip. The article provides a detailed description of the full fabrication chain, entirely based on fs-laser processing steps, from substrate thinning to metal layer structuring and final device definition. A particular focus is placed on the final cutting process, where the implementation of a third-harmonic ultraviolet (UV) fs-laser wavelength significantly improves edge quality and shape definition compared to the second harmonic (SH) wavelength used in previous work. The device fabricated through the combination of local thinning and UV-based cutting promises not only to enhance the efficiency of strain transfer but also to ensure the mechanical stability required for practical applications. These results establish fs-laser-based fabrication as a versatile and scalable method for next-generation piezoelectric actuators, paving the way for advanced strain-engineering approaches in semiconductor quantum optics and integrated quantum photonics.",
       "published": "2026-01-14",
       "link": "http://arxiv.org/abs/2601.09476v2",
+      "pdf_link": "http://arxiv.org/pdf/2601.09476v2.pdf",
+      "source": "arXiv",
       "methods": [
         "Laser Ablation",
         "SEM / TEM"
+      ],
+      "materials": [
+        "Quantum Dots"
+      ],
+      "applications": [
+        "Catalysis"
       ]
     },
     {
