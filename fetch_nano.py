@@ -15,6 +15,9 @@ HEADERS = {
 # الحد الأقصى للأرشيف التراكمي عشان ملف الموقع يفضل سريع (تقدر ترفعه براحتك)
 MAX_ARCHIVE_SIZE = 2000
 
+# الحد الأدنى لطول الملخص (لاستبعاد الملخصات القصيرة جداً)
+MIN_SUMMARY_LENGTH = 300
+
 # قواميس التصنيف التلقائي
 METHODS_KEYWORDS = {
     'Sol-Gel': ['sol-gel', 'sol gel'],
@@ -133,8 +136,9 @@ def build_paper(title, summary, published, link, source, pdf_link=''):
     summary = clean_text(summary)
     if not title or not link:
         return None
-    if not summary:
-        summary = f"Published in {source}. Click 'Read Paper' to view the full abstract and details."
+    # استبعاد الأبحاث ذات الملخص القصير جداً
+    if not summary or len(summary) < MIN_SUMMARY_LENGTH:
+        return None
     full_text = f"{title} {summary}"
     methods = detect_keywords(full_text, METHODS_KEYWORDS)
     if not methods:
@@ -264,7 +268,9 @@ def main():
         try:
             with open('papers.json', 'r', encoding='utf-8') as f:
                 old_data = json.load(f)
-                existing_papers = old_data.get('papers', []) if isinstance(old_data, dict) else old_data
+                raw_old = old_data.get('papers', []) if isinstance(old_data, dict) else old_data
+                # تصفية أي أبحاث قديمة ملخصها قصير جداً
+                existing_papers = [p for p in raw_old if len(clean_text(p.get('summary', ''))) >= MIN_SUMMARY_LENGTH]
             print(f"Loaded {len(existing_papers)} existing papers from archive.")
         except Exception as e:
             print(f"Warning: could not read old papers.json ({e}), starting fresh.")
