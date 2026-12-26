@@ -14,7 +14,8 @@
       --text: #f8fafc;
       --muted: #94a3b8;
       --summary: #cbd5e1;
-      --badge-bg: #0284c7;
+      --syn-bg: #059669;   /* أخضر لطرق التحضير */
+      --char-bg: #0284c7;  /* أزرق لطرق التوصيف */
     }
     body {
       font-family: system-ui, -apple-system, sans-serif;
@@ -64,6 +65,108 @@
       font-size: 0.88rem;
       margin-top: 10px;
     }
+    .legend {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-top: 16px;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    .legend-item {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      display: inline-block;
+    }
+    .dot-syn { background: var(--syn-bg); }
+    .dot-char { background: var(--char-bg); }
+
+    /* تنسيق مربع البحث */
+    .search-container {
+      position: relative;
+      max-width: 600px;
+      margin: 22px auto 12px;
+      display: flex;
+      align-items: center;
+    }
+    .search-input {
+      width: 100%;
+      padding: 12px 44px 12px 18px;
+      border-radius: 25px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      font-size: 0.95rem;
+      outline: none;
+      transition: 0.2s;
+    }
+    [dir="rtl"] .search-input {
+      padding: 12px 18px 12px 44px;
+    }
+    .search-input:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.15);
+    }
+    .search-clear {
+      position: absolute;
+      right: 14px;
+      background: transparent;
+      border: none;
+      color: var(--muted);
+      font-size: 1.2rem;
+      cursor: pointer;
+      display: none;
+    }
+    [dir="rtl"] .search-clear { right: auto; left: 14px; }
+    .search-clear:hover { color: var(--text); }
+    .search-count {
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+
+    /* تظليل الكلمة المبحوث عنها */
+    mark {
+      background: #facc15;
+      color: #0f172a;
+      padding: 0 3px;
+      border-radius: 3px;
+      font-weight: 600;
+    }
+
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      justify-content: center;
+      margin: 14px 0 8px;
+    }
+    .filter-btn {
+      background: var(--card);
+      color: var(--summary);
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 20px;
+      font-size: 0.8rem;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    .filter-btn:hover { border-color: var(--accent); color: var(--text); }
+    .filter-btn.active {
+      background: var(--accent);
+      color: var(--bg);
+      border-color: var(--accent);
+      font-weight: bold;
+    }
+
     .card {
       background: var(--card);
       padding: 22px;
@@ -75,13 +178,16 @@
     .summary { color: var(--summary); font-size: 0.95rem; line-height: 1.6; }
     .badge {
       display: inline-block;
-      background: var(--badge-bg);
       color: white;
       padding: 4px 10px;
       border-radius: 20px;
       font-size: 0.8rem;
       margin: 4px 6px 10px 0;
+      font-weight: 500;
     }
+    .badge-syn { background: var(--syn-bg); }
+    .badge-char { background: var(--char-bg); }
+
     .actions {
       display: flex;
       justify-content: space-between;
@@ -123,6 +229,15 @@
       margin-top: 8px;
       line-height: 1.7;
     }
+    .no-results {
+      text-align: center;
+      color: var(--muted);
+      padding: 40px 20px;
+      background: var(--card);
+      border-radius: 12px;
+      margin-top: 20px;
+      border: 1px dashed var(--border);
+    }
     footer {
       text-align: center;
       margin-top: 40px;
@@ -140,8 +255,26 @@
       <h1 id="site-title">🔬 AhmedSamir Nano Radar</h1>
       <div class="subtitle" id="site-subtitle">Autonomous Nanotechnology Research &amp; Synthesis Feed</div>
       <div class="meta" id="update-time">Loading latest research papers...</div>
+      <div class="legend">
+        <div class="legend-item"><span class="dot dot-syn"></span> <span id="legend-syn">Synthesis Method</span></div>
+        <div class="legend-item"><span class="dot dot-char"></span> <span id="legend-char">Characterization</span></div>
+      </div>
     </header>
 
+    <!-- مربع البحث -->
+    <div class="search-container">
+      <input
+        type="text"
+        id="search-input"
+        class="search-input"
+        placeholder="🔍 Search papers (e.g., Ag, Hydrothermal, FTIR, graphene)..."
+        oninput="handleSearch()"
+      />
+      <button class="search-clear" id="search-clear" onclick="clearSearch()" title="Clear">&times;</button>
+    </div>
+    <div class="search-count" id="search-count"></div>
+
+    <div class="filter-bar" id="filter-bar"></div>
     <div id="papers-list"></div>
 
     <footer>
@@ -152,6 +285,12 @@
   <script>
     let currentLang = 'en';
     let papersData = null;
+    let activeFilter = 'ALL';
+    let searchQuery = '';
+
+    const CHAR_METHODS = new Set([
+      'FTIR', 'XRD', 'SEM / TEM', 'UV-Vis', 'XPS', 'Raman', 'DLS', 'TGA', 'AFM', 'BET'
+    ]);
 
     const i18n = {
       en: {
@@ -162,6 +301,12 @@
         translateBtn: '🌐 Translate to Arabic',
         translating: 'Translating...',
         hideAr: 'Hide Translation',
+        allFilter: 'All Papers',
+        legendSyn: 'Synthesis Method',
+        legendChar: 'Characterization',
+        searchPlaceholder: '🔍 Search papers (e.g., Ag, Hydrothermal, FTIR, graphene)...',
+        noResults: 'No papers match your search. Try another keyword.',
+        foundCount: (n) => `Showing ${n} matching paper(s)`,
         lastUpdated: (date, total) => `Last Auto-Update: ${date} | Total Papers: ${total}`
       },
       ar: {
@@ -172,6 +317,12 @@
         translateBtn: '🌐 ترجمة الملخص للعربي',
         translating: 'جاري الترجمة...',
         hideAr: 'إخفاء الترجمة',
+        allFilter: 'كل الأبحاث',
+        legendSyn: 'طريقة تحضير',
+        legendChar: 'توصيف وتحليل',
+        searchPlaceholder: '🔍 ابحث داخل الأبحاث (مثل: Ag, Hydrothermal, FTIR, graphene)...',
+        noResults: 'لا توجد أبحاث مطابقة لبحثك. جرّب كلمة أخرى.',
+        foundCount: (n) => `تم العثور على ${n} بحث مطابق`,
         lastUpdated: (date, total) => `آخر تحديث تلقائي: ${date} | عدد الأبحاث: ${total}`
       }
     };
@@ -184,10 +335,38 @@
       document.getElementById('ui-lang-btn').innerText = i18n[currentLang].btnSwitch;
       document.getElementById('site-title').innerText = i18n[currentLang].title;
       document.getElementById('site-subtitle').innerText = i18n[currentLang].subtitle;
+      document.getElementById('legend-syn').innerText = i18n[currentLang].legendSyn;
+      document.getElementById('legend-char').innerText = i18n[currentLang].legendChar;
+      document.getElementById('search-input').placeholder = i18n[currentLang].searchPlaceholder;
+      if (papersData) {
+        renderFilters();
+        renderPapers();
+      }
+    }
+
+    function handleSearch() {
+      const input = document.getElementById('search-input');
+      searchQuery = input.value.trim();
+      document.getElementById('search-clear').style.display = searchQuery ? 'block' : 'none';
       if (papersData) renderPapers();
     }
 
-    // استخدام ترجمة Google Translate المجانية السريعة بدون حد يومي مزعج
+    function clearSearch() {
+      const input = document.getElementById('search-input');
+      input.value = '';
+      searchQuery = '';
+      document.getElementById('search-clear').style.display = 'none';
+      if (papersData) renderPapers();
+      input.focus();
+    }
+
+    function highlightText(text, query) {
+      if (!query) return text;
+      const escaped = query.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      const regex = new RegExp(`(${escaped})`, 'gi');
+      return text.replace(regex, '<mark>$1</mark>');
+    }
+
     async function translateLongText(text) {
       const url = `https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=ar&dt=t&q=${encodeURIComponent(text)}`;
       const res = await fetch(url);
@@ -232,19 +411,59 @@
       }
     }
 
+    function setFilter(method) {
+      activeFilter = method;
+      renderFilters();
+      renderPapers();
+    }
+
+    function renderFilters() {
+      const t = i18n[currentLang];
+      const bar = document.getElementById('filter-bar');
+      const allMethods = new Set();
+      papersData.papers.forEach(p => p.methods.forEach(m => allMethods.add(m)));
+
+      let html = `<button class="filter-btn ${activeFilter === 'ALL' ? 'active' : ''}" onclick="setFilter('ALL')">${t.allFilter}</button>`;
+      Array.from(allMethods).sort().forEach(m => {
+        const icon = CHAR_METHODS.has(m) ? '🔍' : '🧪';
+        html += `<button class="filter-btn ${activeFilter === m ? 'active' : ''}" onclick="setFilter('${m}')">${icon} ${m}</button>`;
+      });
+      bar.innerHTML = html;
+    }
+
     function renderPapers() {
       const t = i18n[currentLang];
       document.getElementById('update-time').innerText = t.lastUpdated(papersData.last_updated, papersData.total_papers);
       const list = document.getElementById('papers-list');
       list.innerHTML = '';
 
+      const qLower = searchQuery.toLowerCase();
+      let matchedCount = 0;
+
       papersData.papers.forEach((p, idx) => {
-        const badges = p.methods.map(m => `<span class="badge">🧪 ${m}</span>`).join('');
+        if (activeFilter !== 'ALL' && !p.methods.includes(activeFilter)) return;
+
+        if (qLower) {
+          const inTitle = p.title.toLowerCase().includes(qLower);
+          const inSummary = p.summary.toLowerCase().includes(qLower);
+          const inMethods = p.methods.some(m => m.toLowerCase().includes(qLower));
+          if (!inTitle && !inSummary && !inMethods) return;
+        }
+
+        matchedCount++;
+
+        const badges = p.methods.map(m => {
+          const isChar = CHAR_METHODS.has(m);
+          const cls = isChar ? 'badge badge-char' : 'badge badge-syn';
+          const icon = isChar ? '🔍' : '🧪';
+          return `<span class="${cls}">${icon} ${m}</span>`;
+        }).join('');
+
         list.innerHTML += `
           <div class="card">
-            <h2>${p.title}</h2>
+            <h2>${highlightText(p.title, searchQuery)}</h2>
             <div>${badges}</div>
-            <p class="summary">${p.summary}</p>
+            <p class="summary">${highlightText(p.summary, searchQuery)}</p>
             <div id="ar-box-${idx}" style="display:none;"></div>
             <div class="actions">
               <span style="color:var(--muted); font-size:0.85rem;">📅 ${p.published}</span>
@@ -255,12 +474,27 @@
             </div>
           </div>`;
       });
+
+      const countEl = document.getElementById('search-count');
+      if (searchQuery || activeFilter !== 'ALL') {
+        countEl.innerText = t.foundCount(matchedCount);
+      } else {
+        countEl.innerText = '';
+      }
+
+      if (matchedCount === 0) {
+        list.innerHTML = `<div class="no-results">${t.noResults}</div>`;
+      }
     }
 
     fetch('papers.json')
       .then(res => res.json())
       .then(data => {
         papersData = data;
+        document.getElementById('legend-syn').innerText = i18n[currentLang].legendSyn;
+        document.getElementById('legend-char').innerText = i18n[currentLang].legendChar;
+        document.getElementById('search-input').placeholder = i18n[currentLang].searchPlaceholder;
+        renderFilters();
         renderPapers();
       })
       .catch(() => {
