@@ -18,7 +18,7 @@ query = (
 encoded_query = urllib.parse.quote(query)
 url = (
     f'https://export.arxiv.org/api/query?search_query={encoded_query}'
-    '&sortBy=submittedDate&sortOrder=descending&max_results=20'
+    '&sortBy=submittedDate&sortOrder=descending&max_results=50'
 )
 
 HEADERS = {
