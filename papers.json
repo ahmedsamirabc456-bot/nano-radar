@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-26 15:30 UTC",
-  "total_papers": 20,
+  "last_updated": "2026-12-26 17:13 UTC",
+  "total_papers": 50,
   "papers": [
     {
       "title": "Preparation and sintering behavior of ultra-low temperature sinterable Ag nanoparticles",
@@ -217,6 +217,336 @@
         "Sputtering",
         "SEM / TEM",
         "BET"
+      ]
+    },
+    {
+      "title": "Beam Geometry-Controlled Nonequilibrium Formation of WS2/CsPbBr3 Hybrids and Interfacial Carrier Dynamics",
+      "summary": "Perovskite based nanocomposites provide a versatile platform for tailoring light matter coupling and carrier injection in low dimensional optoelectronics. In particular hybrid structures incorporating transition metal dichalcogenides (TMDCs) enable tunable band alignment and excitonic dynamics. However, the central challenge lies in the scalable synthesis of defect controlled layered TMDCs suitable for coherent interfacial coupling. Here we demonstrate geometry dependent femtosecond (fs) laser ablation in liquid as a scalable strategy for defect controlled exfoliation of WS2 and in situ formation of WS2/CsPbBr3 nanocomposite. Using 50 fs pulses at identical fluence, we directly compare Gaussian and Bessel beam profiles to elucidate how spatial energy distribution governs nonlinear carrier generation, Coulomb stress and electron-lattice energy transfer. Multiphysics modeling combining nonlinear absorption, Coulomb instability criteria and two temperature dynamics reveals that the axially extended, weakly diffracting Bessel profile excites carrier densities above the electronic destabilization threshold while reducing the peak lattice heating. In contrast, Gaussian excitation concentrates energy within the focal volume, promoting rapid thermalization and defect formation. Spectroscopic analysis reveals reduced trap assisted recombination and enhanced excitonic stability in Bessel processed samples. Transient absorption spectroscopy (TAS) further demonstrates prolonged carrier lifetime. Extending this approach, single step ablation yields WS2/CsPbBr3 hybrids exhibiting Type-I band alignment and geometry dependent interfacial carrier injection, evidenced by photoluminescence quenching and modified ultrafast decay dynamics.",
+      "published": "2026-03-05",
+      "link": "http://arxiv.org/abs/2603.04990v1",
+      "methods": [
+        "Laser Ablation",
+        "SEM / TEM",
+        "UV-Vis"
+      ]
+    },
+    {
+      "title": "Microstructural Evolution and Crystallization Behavior of Amorphous Medium-Entropy Ti-Nb-Zr-Ag Thin Films",
+      "summary": "Improving the performance of metallic implants increasingly relies on the development of multifunctional surface modifications that combine structural stability, bioactivity, and prevention of bacterial colonization. Medium-entropy alloys (MEAs) represent a promising approach for such coatings, as their chemical complexity allows the formation of structurally stable matrices with tunable properties. In this study, Ti-Nb-Zr and Ti-Nb-Zr-Ag thin films were deposited by magnetron sputtering and subjected to annealing at temperatures of up to 1100 $^{\\circ}$C to evaluate the influence of Ag, added for its antibacterial potential, on structural evolution. The as-deposited Ag-free film was fully amorphous, whereas the Ag-containing film exhibited a predominantly amorphous matrix with finely dispersed crystalline nanoparticles, indicating that Ag promoted early-stage crystallization. Both films displayed a fine columnar morphology (column diameter $\\sim$15 nm) with dome-like protrusions, a hierarchical surface structure favorable for protein adhesion. Upon annealing, the Ag-free film recrystallized into a granular, loosely packed morphology, while the Ag-containing film retained a compact structure, demonstrating the stabilizing role of Ag. These findings underscore the potential of Ag-containing amorphous MEAs for forming multifunctional coatings with enhanced thermal stability, antibacterial functionality, and biointerface-relevant surface features for advanced biomedical applications.",
+      "published": "2026-02-23",
+      "link": "http://arxiv.org/abs/2602.20129v1",
+      "methods": [
+        "Sputtering",
+        "SEM / TEM"
+      ]
+    },
+    {
+      "title": "Polyvinylpyrrolidone planarized liquid crystalline 1T-WS2/rGO hybrid nanocomposites-based humidity sensing platform",
+      "summary": "Two-dimensional hybrid nanocomposites combining graphene-like materials and transition metal dichalcogenides (TMDCs) are created using various synthesis methods and are vital for environmental sensing due to the synergistic effects of their components. These hybrid materials offer enhanced sensitivity, selectivity, surface-to-volume ratio, tunable electronic properties, strong interaction with analytes, and fast detection capabilities, which address the limitations of individual materials. This is due to their outstanding surface-to-volume ratio, tunable electronic properties, strong interactions with analytes, as well as their high sensitivity, selectivity, and fast detection capabilities, which are crucial for environmental sensing. Herein, a hydrothermally synthesized and polyvinylpyrrolidone (PVP)-stabilized 1T phase tungsten disulfide/reduced graphene oxide, 1T-WS2/PVP/rGO, hybrid nanocomposite is reported. The intrinsic liquid crystalline behavior of the synthesized composite enables the formation of highly uniform films for effective humidity sensing. The optostructural characterization and key performance parameters, including response and recovery times, of the 1T-WS2/PVP/rGO hybrid nanocomposite-based structure are comprehensively analyzed and studied. This is the first to report on the synthesis of a 1T-WS2/PVP/rGO hybrid nanocomposite, its liquid crystalline phase formation, and application in humidity sensing. The proposed sensing platform introduces a novel approach to humidity sensing using 1T-WS2/PVP/rGO liquid crystalline films, which combine the metallic advantages of 1T-WS2, the stabilizing role of PVP and the conductive framework of rGO into aligned LC structures for enhanced sensitivity, rapid response and environmental robustness.",
+      "published": "2026-02-15",
+      "link": "http://arxiv.org/abs/2602.23385v1",
+      "methods": [
+        "Hydrothermal"
+      ]
+    },
+    {
+      "title": "High-Throughput In-Situ Fabrication of Fibrous Membranes Enables Scalable Passive Radiative Cooling",
+      "summary": "Deploying fibrous membranes for passive daytime radiative cooling (PDRC) on large and irregular surfaces is highly desirable but remains challenging, owing to the slow deposition rates and the need for electrically conductive substrates in conventional electrospinning. Here, we demonstrate a high-throughput in-situ strategy for fabricating nanocomposite PDRC fibrous membranes via solution blow spinning. This method achieves deposition rates 8-12 times faster than electrospinning and can be applied directly onto nonplanar, nonconductive objects. The resulting membranes, composed of styrene-ethylene-butylene-styrene (SEBS) fibers embedded with Y2O3 nanoparticles, achieve sub-ambient cooling of up to 7.0 °C outdoors, effectively delaying ice melting. Moreover, they are fully recyclable through simple cleaning, dissolution, and reprocessing. This scalable and sustainable fabrication route provides a versatile and practical platform for integrating PDRC fibrous membranes across diverse surfaces, paving the way toward real-world thermal management applications.",
+      "published": "2026-02-07",
+      "link": "http://arxiv.org/abs/2602.07328v1",
+      "methods": [
+        "Electrospinning"
+      ]
+    },
+    {
+      "title": "Structures of iron and cobalt bimetallic clusters for optimized chemical vapor deposition growth of single-walled carbon nanotubes",
+      "summary": "We investigate iron-cobalt (Fe-Co) alloys as a representative high-performance catalyst system for SWCNT growth in a systematic manner by combining chemical vapor deposition (CVD) experiments with chirality-resolved spectroscopic analysis, as well as molecular dynamics (MD) simulations based on density functional theory-derived machine learning force fields while varying the Fe-Co ratio. Using zeolite-based SWCNTs prepared by alcohol CVD, absorption and photoluminescence spectroscopy, together with two-dimensional excitation-emission fitting was employed to quantify chirality-specific growth efficiency. Two distinct growth regimes were identified. At a relatively low temperature of 600 C, pure Co exhibits the highest catalytic activity, promoting efficient growth of small-diameter (0.7-0.9 nm) SWCNTs. In contrast, at 850 C, the Fe0.75Co0.25 alloy shows a pronounced enhancement in growth efficiency compared with pure Fe, pure Co, and other Fe-Co compositions, also yielding larger diameter tubes (0.9-1.1nm). Similar growth behavior was observed on SiO2 substrates, enabling detailed transmission electron microscopy analysis of catalyst nanoparticles. Electron microscopy and energy-dispersive X-ray spectroscopy reveal that high SWCNT yields correlate with the formation of small, uniform Fe-Co nanoparticles with Co-enriched surfaces, in excellent agreement with MD simulations. Lastly, MD results are summarized in a composition-diameter phase diagram that rationalizes the experimentally observed growth trends. The exceptional performance of the Fe0.75Co0.25 catalyst at high temperature is attributed to the stabilization of small and uniform catalyst clusters, providing mechanistic insight into the synergistic roles of alloy composition and temperature in SWCNT growth.",
+      "published": "2026-02-04",
+      "link": "http://arxiv.org/abs/2602.04606v1",
+      "methods": [
+        "CVD",
+        "SEM / TEM",
+        "UV-Vis"
+      ]
+    },
+    {
+      "title": "Lanthanide-Dependent Clustering in Yb$^{3+}$/Ln$^{3+}$ Co-Doped CaF$_2$ Nanocrystals: Correlating Spectroscopic Signatures with DFT Insights",
+      "summary": "The formation of heterogeneous lanthanide-ion clusters in CaF$_2$ was investigated experimentally and computationally. CaF$_2$ nanoparticles co-doped with 20~mol\\% Yb$^{3+}$ and 2~mol\\% Ln$^{3+}$ (Ln$^{3+}$ = Ce$^{3+}$, Pr$^{3+}$, Nd$^{3+}$, Sm$^{3+}$, Eu$^{3+}$, Gd$^{3+}$, Ho$^{3+}$, Er$^{3+}$, and Tm$^{3+}$) were synthesized via a hydrothermal method. The structural and morphological properties were characterized using powder X-ray diffraction, dynamic light scattering, and transmission electron microscopy techniques. High-resolution Fourier transform infra-red spectroscopy revealed the presence of Yb$^{3+}$ isolated cubic centers and various cluster sites. The relative concentration of the clusters varied with the choice of the co-doping ion. Calculations based on density functional theory were used to estimate the formation energies and local coordination structures of different clusters. The calculations indicate that the neutral $C_{4v}$ aggregations containing Ln$^{3+}$ tend to decrease across the lanthanide series, while the negatively charged derivatives of hexameric clusters are relatively constant. This variation matches the experimental results. This study advances understanding of the clustering mechanisms in lanthanide-doped CaF$_2$ nanoparticles and has implications for luminescence optimization in advanced nanomaterials.",
+      "published": "2026-01-27",
+      "link": "http://arxiv.org/abs/2601.19566v1",
+      "methods": [
+        "Hydrothermal",
+        "XRD",
+        "SEM / TEM",
+        "DLS"
+      ]
+    },
+    {
+      "title": "Simulations of High Temperature Decomposition of Metal-Organic Frameworks to form Amorphous Catalysts",
+      "summary": "Metal-organic framework (MOF) derived materials formed through high temperature processes show great potential as catalysts. However, understanding of structure-property relationships between the initial MOF and the resulting MOF-derived catalyst is limited because the amorphous nature of the catalyst challenges standard structural characterization methods. Neural network approaches that learn interatomic potentials from density functional theory offer a promising solution. We simulated the pyrolysis of UiO-66, UiO-67 and MIP-206 using both foundational and fine-tuned machine learned interatomic potentials (MLIPs). To mimic experimental conditions, an atmosphere of CO2 and H2 was introduced and the structures were doped with 20 wt% copper to probe the effect of copper on the structural evolution of MOFs. These simulations provide atomistic insights into gas evolution, metal nanoparticle formation, and linker decomposition that were compared to available experimental data. Overall, this work demonstrates the potential of MLIPs to accurately model high temperature MOF dynamics under experimentally relevant conditions and guide the design of new catalytic materials.",
+      "published": "2026-01-23",
+      "link": "http://arxiv.org/abs/2601.16459v1",
+      "methods": [
+        "Pyrolysis",
+        "SEM / TEM",
+        "BET"
+      ]
+    },
+    {
+      "title": "Effects of pulsed and continuous light and heavy ion irradiation on the morphology and electrical properties of Ag+C60 and Au+C60 composite thin films",
+      "summary": "Metal - organic nanocomposite thin films represent a versatile class of materials whose properties can be effectively tuned through external stimuli. In this study, Ag+C60 and Au+C60 nanocomposite thin films were briefly investigated to elucidate the effects of ion irradiation on both their morphology and electrical properties. The films were synthesized by co-deposition of noble metals and fullerenes, using ion beam sputtering of metal targets combined with simultaneous thermal evaporation of C60. The as - deposited films were characterized by ion beam analysis to determine their composition and element depth distributions. Subsequently, the samples were irradiated at room temperature with either a continuous Ar ion beam or a pulsed C ion beam, both at an energy of 20 keV and a fluence of 1 x 1015 ions/cm2. Irradiation-induced morphological changes were examined by scanning electron microscopy. While the C-irradiated films retained compact and homogeneous surface morphologies, Ar irradiation induced pronounced surface restructuring, resulting in highly corrugated and porous-like surfaces. In addition to morphology, the electrical resistance of the films was measured. The results indicate that C-irradiated samples exhibit only minor changes in resistivity, whereas Ar irradiation strongly affects the electrical properties, with the most significant impact observed for the Au+C60 system. The observed changes in electrical resistance closely correlate with the irradiation-induced surface morphology. The measurement results are briefly discussed below.",
+      "published": "2026-01-22",
+      "link": "http://arxiv.org/abs/2601.15835v1",
+      "methods": [
+        "Sputtering",
+        "SEM / TEM"
+      ]
+    },
+    {
+      "title": "Combining laser ablation and Sol-Gel techniques for the synthesis of nanostructured organic-inorganic matrices",
+      "summary": "In this work we report a new and simple method that combines the pulsed laser ablation in liquids (PLAL) and the Sol-Gel techniques to obtain nanocomposite glasses and gelatins. Gold nanoparticles (Au-NPs) are generated by PLAL using the corresponding target. The target is submerged in a transparent liquid solution made previously with tetraetylorthosilicate (TEOS) adding diluted hydrochloric acid as catalyzer. In the case of gelatins commercial gelatin and tap water are used. The laser source is a Nd:YAG laser emitting at 1064 nm, with an energy of 100 mJ and 8 ns pulse duration at 10 Hz repetition rate focused on the target in a 2 mm diameter laser spot. The ablation time is 10 min for the glasses and gelatins. The Au-NPs are uniformly dispersed in the solution. After the ablation process the gels are sealed and stored at room temperature for several days. The samples are characterized by UV-Vis spectroscopy, HRTEM, ellipsometry and AFM microscopy, these measurements reveal optical transparency and a refractive index near 1.45 for the pure glass, whereas a colorful aspect, a refractive index of 1.42, and a small surface roughness of 1.92 nm for the glass containing Au-NPs. In the case of gelatins self-sustained flexible films are obtained.",
+      "published": "2026-01-15",
+      "link": "http://arxiv.org/abs/2601.10889v1",
+      "methods": [
+        "Sol-Gel",
+        "Laser Ablation",
+        "SEM / TEM",
+        "UV-Vis",
+        "AFM"
+      ]
+    },
+    {
+      "title": "A complete fs-laser-ablation route to miniaturized single-crystal PMN-PT piezoelectric actuators",
+      "summary": "This article presents a novel fabrication route for miniaturized piezoelectric actuators that relies exclusively on processes based on femtosecond (fs) laser ablation. Previous work has already demonstrated that fs-lasers are uniquely suited for the fabrication of piezoelectric actuators based on PMN-PT, which are required for multiaxial strain-tuning of quantum dots (QDs) to enable, e.g. the generation of highly entangled photon pairs. Building on these foundations, the present work advances actuator performance and capabilities by introducing a local thinning strategy. This approach allows the realization of smaller devices, which in turn enables lower operating voltages, while simultaneously offering the possibility of integrating multiple quantum light sources on a single chip. The article provides a detailed description of the full fabrication chain, entirely based on fs-laser processing steps, from substrate thinning to metal layer structuring and final device definition. A particular focus is placed on the final cutting process, where the implementation of a third-harmonic ultraviolet (UV) fs-laser wavelength significantly improves edge quality and shape definition compared to the second harmonic (SH) wavelength used in previous work. The device fabricated through the combination of local thinning and UV-based cutting promises not only to enhance the efficiency of strain transfer but also to ensure the mechanical stability required for practical applications. These results establish fs-laser-based fabrication as a versatile and scalable method for next-generation piezoelectric actuators, paving the way for advanced strain-engineering approaches in semiconductor quantum optics and integrated quantum photonics.",
+      "published": "2026-01-14",
+      "link": "http://arxiv.org/abs/2601.09476v2",
+      "methods": [
+        "Laser Ablation",
+        "SEM / TEM"
+      ]
+    },
+    {
+      "title": "PEG- and PVP-assisted wet-chemical synthesis of ZnS nanocrystals via hydrothermal and co-precipitation methods for route-dependent structural and bandgap tuning",
+      "summary": "Zinc sulphide (ZnS) is a non-toxic, wide-bandgap II-VI semiconductor with well-established optoelectronic properties. This work presents a systematic, concentration-dependent comparison of PEG and PVP across two scalable aqueous routes, linking ligand chemistry to crystallite size and bandgap shifts. ZnS quantum dots (QDs) were synthesized using polymer-assisted wet-chemical methods, hydrothermal processing and room-temperature co-precipitation. Polyvinylpyrrolidone (PVP) and polyethylene glycol (PEG) were used as capping agents to examine their influence on particle growth, dispersion, and optical behaviour. Room-temperature co-precipitation produced QDs with crystallite sizes as small as 2.03 nm, whereas hydrothermal synthesis at elevated temperature yielded larger crystallites exceeding 6 nm. X-ray diffraction confirmed cubic zinc-blende ZnS in all samples, with peak broadening and small lattice-parameter variations consistent with nanoscale dimensions. UV-visible absorption spectra showed systematic shifts of the absorption edge, with optical bandgap values ranging from 3.60 to 3.80 eV, consistent with size-dependent quantum confinement. Fourier-transform infrared spectroscopy and dynamic light scattering verified effective polymer capping and particle size distribution, with PVP providing stronger growth suppression and improved dispersion compared to PEG. Overall, the results highlight how synthesis route and polymer-nanocrystal interactions govern the structural and optical properties of ZnS QDs. The demonstrated bandgap tuning and improved dispersion with PVP are relevant for UV optoelectronic coatings and QD-based layers used in photodetectors and LED interfaces.",
+      "published": "2026-01-12",
+      "link": "http://arxiv.org/abs/2601.07554v4",
+      "methods": [
+        "Hydrothermal",
+        "Co-precipitation",
+        "FTIR",
+        "XRD",
+        "SEM / TEM",
+        "UV-Vis",
+        "DLS"
+      ]
+    },
+    {
+      "title": "Influence of Surface Functionalization on the Colloidal Stability and Magnetic Properties of Ferrite Nanoparticles",
+      "summary": "Magnetite ferrite (Fe3O4) nanoparticles have attracted considerable interest due to their tunable physico-chemical properties and relevance in functional materials. In this work, uncoated Fe3O4 nanoparticles and surface-modified Fe3O4 nanoparticles coated with polyethylene glycol (PEG-6000) and citric acid (CA) were synthesized via a chemical co-precipitation method. The effect of surface functionalization on the structural, spectroscopic, magnetic, and colloidal properties of the nanoparticles was systematically investigated. X-ray diffraction analysis confirmed the formation of phase-pure Fe3O4 with an inverse spinel structure for all the samples. Fourier transform infrared and Raman spectroscopy verified successful surface modification while preserving the Fe-O framework of the magnetite core. Dynamic light scattering and zeta potential measurements indicated improved dispersion and colloidal stability for the surface-modified nanoparticles. Magnetization studies performed at room temperature revealed superparamagnetic behaviour for all samples, accompanied by a coating-dependent reduction in saturation magnetization. Overall, the results emphasize the critical role of surface chemistry in tailoring the physicochemical, magnetic, and colloidal behaviour of Fe3O4 nanoparticles. Keywords: Fe3O4 nanoparticles, PEG, Citric acid, Co-precipitation, Surface functionalization, Zeta potential, Colloidal stability, Magnetic properties",
+      "published": "2026-01-10",
+      "link": "http://arxiv.org/abs/2601.06585v1",
+      "methods": [
+        "Co-precipitation",
+        "XRD",
+        "SEM / TEM",
+        "Raman",
+        "DLS"
+      ]
+    },
+    {
+      "title": "ZnO/ZnS heterostructures as hole reservoir to boost Ni foam energy storage performance",
+      "summary": "Low-cost and environmentally friendly electrochemical energy storage systems are crucial to address the increasing global energy demand. Nanomaterials can play a pivotal role in catalysing charge storage and/or exchange, still the underlying mechanism often remains poorly investigated, as for ZnO/ZnS nanostructures onto Ni foam. In this work, we investigate hydrothermally grown ZnO/ZnS nanostructures decorating Ni foam for energy storage application. Morphology, structure and composition are evaluated via electron microscopy-based methodologies. The electrochemical energy storage performance is evaluated by cyclic voltammetry (CV) measurements with the aim to highlight the energy storage mechanism. When nickel foam (NF) is used as substrate, the system shows a predominant pseudocapacitive behaviour. By contrast, a modest and capacitive performance is measured on graphene paper (GP). Mott-Schottky (M-S) and open circuit potential (OCP) measurements suggests a key role of hole reservoir in ZnS decoration which boosts NF performances.",
+      "published": "2026-01-10",
+      "link": "http://arxiv.org/abs/2601.06509v2",
+      "methods": [
+        "Hydrothermal",
+        "SEM / TEM"
+      ]
+    },
+    {
+      "title": "Early bloodmaterial interfacial events and capillary transport on nanoparticle modified nanofibers",
+      "summary": "Electrospun poly(ε-caprolactone) (PCL)nanofibrous mats are widely considered for blood-contacting wound dressings and small-diameter vascular applications; however, their intrinsic hydrophobicity limits rapid wetting and controlled interaction with blood. In this work, we modulate the interfacial response of PCL nanofibers by incorporating oxide-shelled silicon nanoparticles (SiNPs) synthesized by pulsed laser ablation in liquid, a ligand-free approach that avoids organic stabilizers and preserves surface reactivity. Two composite architectures were designed: SiNPs embedded within the fiber bulk (PAC1,4,16) and SiNPs preferentially exposed at the fiber surface (SPAC1,4,16), with systematically increasing nanoparticle loadings. Structural characterization confirmed the retention of a homogeneous fibrous morphology and the targeted nanoparticle distribution. The dynamic interaction with whole blood was quantified using time-resolved contact-angle measurements, complemented by top-view optical microscopy and three-dimensional profilometry of dried droplets. Pristine PCL remained strongly hydrophobic whereas a hydrophilic PCL functionalized with APTES showed rapid spreading. Incorporation of SiNPs within the fiber volume led to only a moderate enhancement of wettability, and dried droplets retained compact morphologies with limited spreading. In contrast, surface-decorated mats displayed a sharp, concentration-dependent transition toward highly wettable behavior: for SPAC16, the contact angle fell below 20, droplet profiles became markedly flattened, and microscopy revealed extended plasma-rich regions surrounding a red-cell-rich core, indicative of pronounced phase separation within the nanofibrous network.",
+      "published": "2026-01-09",
+      "link": "http://arxiv.org/abs/2601.05809v1",
+      "methods": [
+        "Electrospinning",
+        "Laser Ablation",
+        "SEM / TEM"
+      ]
+    },
+    {
+      "title": "Calorimetric Measurement of the Surface Energy of Enstatite, MgSiO$_3$",
+      "summary": "Surface thermodynamics of minerals influence their properties and occurrence in both terrestrial and planetary systems. Using high-temperature oxide melt solution calorimetry, we report the first direct measurement of the surface energy of enstatite, MgSiO$_3$. Enstatite nanoparticles of different sizes were synthesized using the sol-gel method, characterized with X-ray diffraction, thermal analysis, infrared spectroscopy, surface area measurements, and electron microscopy. The materials consist of crystallites with sizes of $\\sim $10 - 20 nm, which are agglomerated into larger nanoparticles. Thus, both surface and interface terms contribute to the measured enthalpies. Analysis based on calorimetry and calculated surface and interface areas gives the surface enthalpy of enstatite as 4.79 $\\pm$ 0.45 J m$^{-2}$. This value is comparable to that of forsterite (Mg$_2$SiO$_4$) and larger than those of many nonsilicate oxide materials. This large surface energy may present a barrier to the nucleation of enstatite in planetary atmospheres and other geochemical and planetary environments. The interfacial energy of enstatite appears to be close to zero. The transition enthalpy from bulk orthoenstatite to bulk clinoenstatite is 0.34 $\\pm$ 0.93 kJ mol$^{-1}$, which is in agreement with earlier reports. The methodology developed here can be extended to other materials having complex structures and morphologies to separate surface and interfacial contributions to energetics.",
+      "published": "2026-01-04",
+      "link": "http://arxiv.org/abs/2601.01314v1",
+      "methods": [
+        "Sol-Gel",
+        "XRD",
+        "SEM / TEM",
+        "BET"
+      ]
+    },
+    {
+      "title": "Tailored Zn(1-x)TixAl2O4 Nanocomposite Particles via Sol-Gel Route for High-Performance Humidity Sensing",
+      "summary": "Humidity sensors play a vital role in industrial, healthcare, agricultural, and environmental applications; however, conventional sensors often suffer from issues like low sensitivity, slow response, and poor stability. This study investigates sol-gel synthesized Zn0.85Ti0.15Al2O4 nanocomposite ceramics for high-performance humidity sensing. X-ray Diffraction (XRD) analysis confirms a nanocrystalline structure, while the optical bandgap of 3.76 eV indicates the enhanced sensing potential. The sensor exhibits a significant decrease in resistance, from 500 MΩ (15% RH) to 90 MΩ(90% RH), with fast response (50 s) and recovery times (50 s). Low Hysteresis values (5.86% at 30% RH, 7.69% at 60% RH, and 4.28% at 90% RH) highlight high sensitivity, stability, and repeatability. These results indicate the potential of Zn0.85Ti0.15Al2O4as a promising material for next-generation resistive humidity sensors suitable for commercial and industrial deployment.",
+      "published": "2025-12-19",
+      "link": "http://arxiv.org/abs/2512.17439v1",
+      "methods": [
+        "Sol-Gel",
+        "XRD"
+      ]
+    },
+    {
+      "title": "Hydrothermal synthesis of SnO2 particles for the degradation of Methylene Blue (MB) dye in presence of sunlight",
+      "summary": "Three distinct samples were proceed through synthesis utilizing the hydrothermal method to develop tin dioxide (SnO2) nanoparticles. Consistency in all other parameters was ensured by maintaining a constant temperature and time throughout the synthesis. X-ray diffraction (XRD) and scanning electron microscopy (SEM) were used to examine how the surfactant affected the structural, morphological, and crystallographic characteristics. A tetragonal rutile SnO2 phase was confirmed to have formed by XRD investigation, with high crystallinity indicated by strong diffraction peaks. Higher precursor concentration samples showed aggregation, indicating that the smaller size of the nanoparticles caused them to interact. These findings show that changing the surfactant has a major impact on the crystallinity, size, and shape of SnO2 nanoparticles, which makes this technique establish for certain uses, including energy storage, gas sensors, and photocatalysis. Additionally, we examined the photocatalytic activity of the aforementioned samples, indicating from the UV-vis characterization results that the sample containing PEG as a surfactant performs better than others.",
+      "published": "2025-12-15",
+      "link": "http://arxiv.org/abs/2512.13137v1",
+      "methods": [
+        "Hydrothermal",
+        "XRD",
+        "SEM / TEM",
+        "UV-Vis",
+        "BET"
+      ]
+    },
+    {
+      "title": "Microparticle laser fragmentation in liquids: mechanisms, energetics, and efficiency quantified with single-pulse, single-particle precision",
+      "summary": "Microparticle laser fragmentation in liquids has emerged as a promising approach to generate nanoparticles with high efficiency. Despite its advantages, the underlying fragmentation mechanisms, their connection to the nanoparticle size distribution, and the energy efficiency of the process remain poorly understood. In this study for the first time, microparticle fragmentation is investigated in single-pulse, single-particle experiments on Au microparticles. Determining the absorbed peak fluence enables assessment of the process energetics. Pump-probe microscopy identifies photomechanical fracture of the molten microparticle volume and photothermal phase explosion of its superheated surface as the fragmentation mechanisms. We find that 83% of the absorbed laser energy is converted into cavitation bubble formation, while only 1% contributes to the surface energy of the generated nanoparticles. Despite this small fraction, MP-LFL outperforms laser ablation in liquids. The surface energy generated per absorbed energy is 10 times higher, and the overall energy efficiency is 14 times higher. This gain originates from the confined microparticle geometry, which minimizes energy losses and enhances photomechanical fragmentation via pressure focusing. These results position microparticle fragmentation in liquids as a fundamentally more energy-efficient approach for scalable, laser-based nanoparticle production than laser ablation in liquids.",
+      "published": "2025-12-15",
+      "link": "http://arxiv.org/abs/2512.13127v1",
+      "methods": [
+        "Laser Ablation"
+      ]
+    },
+    {
+      "title": "Solvent-Directed Femtosecond Laser Ablation: Tuning Phase and Defect Engineering in Hybrid CdPS3/CdS Nanostructures",
+      "summary": "The limited visible-light absorption of wide-bandgap van der Waals crystals fundamentally restricts their utility in solar energy conversion. Here, we report a surfactant-free, solvent-directed laser synthesis strategy to engineer the phase and optoelectronic properties of Cadmium Phosphorus Trisulfide (CdPS3). By exploiting the non-equilibrium thermodynamics of femtosecond pulsed laser ablation in liquid (fs-PLAL), we demonstrate a tunable transition from the stoichiometric ternary phase to a highly active binary-rich heterostructure. While ablation in water preserves the monoclinic CdPS3 lattice, the reducing environment of isopropanol triggers the formation of CdS quantum dots and metallic cadmium defect sites. This solvent-induced phase engineering transforms the ultraviolet-active host into a robust visible-light photocatalyst. The resulting hybrid CdPS3/CdS nanocolloids exhibit superior charge separation efficiency, driven by Schottky-like metal-semiconductor junctions, achieving ~ 90% degradation of Methylene Blue under 532 nm irradiation within 30 minutes. This work establishes fs-PLAL as a scalable defect-engineering tool for complex ternary layered materials, offering a new design of high-performance metal-thiophosphate-based photocatalysts.",
+      "published": "2025-12-09",
+      "link": "http://arxiv.org/abs/2512.09073v1",
+      "methods": [
+        "Laser Ablation",
+        "SEM / TEM"
+      ]
+    },
+    {
+      "title": "Single-Particle X-ray Scattering Reveals a High Local Supersaturation of Precursors as the Origin of CoO Assembly Formation",
+      "summary": "Single-particle small-angle X-ray scattering (SP-SAXS) enables quantitative morphological analysis by recording diffraction snapshots from isolated particles using X-ray free-electron laser (XFEL) pulses. Unlike conventional X-ray techniques, which average over the entire illuminated sample volume, SP-SAXS resolves low-contrast, less abundant, or transient species within heterogeneous particle populations that would otherwise remain hidden. Here, we apply SP-SAXS to investigate the solvothermal formation of CoO nanocrystal assemblies from a Co(acac)$_3$ precursor in benzyl alcohol. The single-particle data reveal amorphous, uniform-density Co(acac)$_2$ spheres as transient intermediates that directly crystallize into cavernous CoO nanocrystal assemblies, which explains why CoO forms as hierarchical aggregates rather than as isolated nanocrystals. These results demonstrate that SP-SAXS provides a powerful framework for disentangling morphological heterogeneity in nanoparticle formation processes.",
+      "published": "2025-12-09",
+      "link": "http://arxiv.org/abs/2512.08488v1",
+      "methods": [
+        "Solvothermal",
+        "SEM / TEM"
+      ]
+    },
+    {
+      "title": "High-performance thermochromic multilayer coatings with W-doped VO2 nanoparticles dispersed in SiO2 matrix prepared on glass at a low temperature",
+      "summary": "We report a high-performance thermochromic VO2-based coating prepared by using a three-step process, consisting of magnetron sputter depositions of SiO2 films and V-W films and their postannealing, on standard glass at a low substrate temperature of 350 °C without opening the vacuum chamber to atmosphere. It is formed by four layers of W-doped VO2 nanoparticles dispersed in SiO2 matrix. The coating exhibits a transition temperature of 33 °C with an integral luminous transmittance of 65.4% (low-temperature state) and 60.1% (high-temperature state), and a modulation of the solar energy transmittance of 15.3%. Such a combination of properties, together with the low temperature during preparation, fulfill the requirements for large-scale implementation on building glass and have not been reported yet.",
+      "published": "2025-10-31",
+      "link": "http://arxiv.org/abs/2510.27370v1",
+      "methods": [
+        "Sputtering",
+        "SEM / TEM"
+      ]
+    },
+    {
+      "title": "Beam shaping techniques for pulsed laser ablation in liquids: Unlocking tunable control of nanoparticle synthesis in liquids",
+      "summary": "Nanoparticle synthesis via pulsed laser ablation in liquids has gained prominence as a versatile and environmentally friendly approach for producing ligand-free colloids with controlled composition, size, and morphology. While pulsed laser ablation in liquids offers unparalleled advantages in terms of nanoparticle purity and material versatility, enhancing the size control and productivity require modifications of the standard pulsed laser ablation in liquid technique such as the incorporation of beam shaping techniques. Recent developments in spatial and temporal beam shaping have demonstrated their potential to revolutionize pulsed laser ablation in liquids by enabling more precise energy deposition and modified nanoparticle production dynamics. This review highlights the critical role of beam shaping, encompassing spatial shaping of the beam to influence laser-material interaction, and temporal modification to optimize pulse duration and energy delivery. The current advancements in beam shaping techniques, their impact on the nanoparticle characteristics, and their broader implications for scaling pulsed laser ablation in liquids to meet industrial demands are highlighted, offering a comprehensive perspective on the future of this dynamic field.",
+      "published": "2025-10-25",
+      "link": "http://arxiv.org/abs/2510.22281v1",
+      "methods": [
+        "Laser Ablation",
+        "SEM / TEM"
+      ]
+    },
+    {
+      "title": "Enhancing the Plasmonic Hotspot Density via Structural Engineering of Multi-layered MoO3-Ag-Au Systems Under Extreme Electronic Excitation Conditions for Ultra-Sensitive SERS Applications",
+      "summary": "We illustrate ion-beam engineering of MoO3 Ag Au multilayer plasmonic substrates to improve SERS performance, We illustrate ion-beam engineering of MoO3-Ag-Au multilayer plasmonic substrates to improve SERS performance. Orthorhombic α-MoO3 microflakes were produced via chemical vapour deposition (CVD) on Si-SiO2 substrates. Thin films of Ag (5 nm) and Au (5 nm) were thermally evaporated onto the MoO3 flakes, and the samples were subjected to 100 MeV Ag8+ swift heavy ion irradiation at fluences of 3e11 and 3e12 ions cm-2. Irradiation causes dewetting of metal films, prompting structural and morphological changes that result in the formation of dispersed Ag-Au nanoparticles, enhanced surface roughness, and defect generation within the MoO3 lattice. X-ray diffraction (XRD) verifies the α-MoO3 phase; field emission scanning electron microscopy (FESEM) elucidates nanoparticle formation and surface reorganisation; Raman spectroscopy and X-ray photoelectron spectroscopy (XPS) disclose vibrational alterations and binding-energy shifts in Mo 3d, indicative of oxygen vacancies (V_O) and partial reduction of Mo. SERS measurements of molecular probes demonstrate significantly increased Raman intensities following ion irradiation.",
+      "published": "2025-10-13",
+      "link": "http://arxiv.org/abs/2510.11470v1",
+      "methods": [
+        "CVD",
+        "XRD",
+        "SEM / TEM",
+        "XPS",
+        "Raman"
+      ]
+    },
+    {
+      "title": "Modular Reactor for In Situ X-ray Scattering, Spectroscopy, and ATR-IR Studies of Solvothermal Nanoparticle Synthesis",
+      "summary": "Understanding the chemical processes that occur during the solvothermal synthesis of functional nanomaterials is essential for their rational design and optimization for specific applications. However, these processes remain poorly understood, primarily due to the limitations of conventional ex situ characterization techniques and the technical challenges associated with in situ studies, particularly the design and implementation of suitable reactors. Here, we present a versatile cell suitable for in situ X-ray scattering, X-ray spectroscopy, and infrared spectroscopy studies performed during solvothermal synthesis under autoclave-like, inert conditions. The reactor enables precise control of the temperature between -20 C and 200 C, pressures up to 8 bar, magnetic stirring, and injection of gas or liquids. The reactor's capabilities are demonstrated by comprehensively studying the solvothermal synthesis of magnetite nanoparticles from iron acetylacetonate in benzyl alcohol through in situ X-ray scattering and spectroscopy, and ATR-IR spectroscopy.",
+      "published": "2025-10-08",
+      "link": "http://arxiv.org/abs/2510.06770v1",
+      "methods": [
+        "Solvothermal",
+        "SEM / TEM",
+        "BET"
+      ]
+    },
+    {
+      "title": "Electrochemical insights into manganese-cobalt doped $α-Fe_2O_3$ nanomaterial for cholesterol detection: A comparative approach",
+      "summary": "Herein, a self-assembled hierarchical structure of hematite ($α$-$Fe_2O_3$) was synthesized via a one-pot hydrothermal method. Subsequently, the nanomaterial was doped to get $M_{x}Fe_{2-x}O_3$ (M = Mn-Co; x = 0.01, 0.05, 0.1) at precise concentrations. The electrode was fabricated by coating the resulting nanocomposite onto a Nickel Foam (NF) substrate. The electrochemical characterization demonstrated the excellent performance of cobalt-doped $α$-$Fe_2O_3$, among which, $Co_0.05Fe_0.95O_3$ (CF5) exhibited superior performance, showing a two-fold increase in sensitivity of 1364.2 $μ$A.m$M^{-1}$.$cm^{-2}$ $(\\pm 0.03, n = 3)$ in 0.5 M KOH, a Limit of Detection (LOD) of $\\sim 0.17 mM$, and a Limit of Quantification (LOQ) of {\\sim}0.58 mM. Density Functional Theory (DFT) was performed to understand the doping prompting in the reduced bandgap. The fabricated electrode displayed a rapid response time of 2 s and demonstrated 95% stability, excellent reproducibility, and selectivity, as confirmed by tests with several interfering species. A comprehensive evaluation of the electrode's performance using human blood serum highlighted its robustness and reliability for cholesterol detection in clinical settings, making it a promising tool for clinical and pharmaceutical applications.",
+      "published": "2025-10-03",
+      "link": "http://arxiv.org/abs/2510.03114v1",
+      "methods": [
+        "Hydrothermal",
+        "SEM / TEM"
+      ]
+    },
+    {
+      "title": "Incorporating Si into Sb2Se3: Tailoring Optical Phase Change Materials via Nanocomposites",
+      "summary": "Chalcogenide-based optical phase change materials (OPCMs) exhibit a large contrast in refractive index when reversibly switched between their stable amorphous and crystalline states. OPCMs have rapidly gained attention due to their versatility as nonvolatile amplitude or phase modulators in various photonic devices. However, open challenges remain, such as achieving reliable response and transparency spanning into the visible spectrum, a combination of properties in which current broadband OPCMs (e.g., Ge2Sb2Se4Te1, Sb2Se3, or Sb2S3) fall short. Discovering novel materials or engineering existing ones is, therefore, crucial in extending the application scope of OPCMs. Here, we use magnetron co-sputtering to study the effects of Si doping into Sb2Se3. We employ ellipsometry, X-ray diffraction, Raman spectroscopy, and scanning and transmission electron microscopy to investigate the effects of Si doping on the optical properties and crystal structure and compare these results with those from first principles calculations. Moreover, we study the crystallization and melt-quenching of thin films via nano-differential scanning calorimetry (NanoDSC). Our experiments demonstrate that 20% Si doping increases the transparency window in both states, specifically to 800 nm (1.55 eV) in the amorphous phase, while reducing power consumption by lowering the melting temperature. However, this reduction comes at the cost of reducing the refractive index contrast between states and slowing the kinetics of the phase transition.",
+      "published": "2025-10-02",
+      "link": "http://arxiv.org/abs/2510.14990v1",
+      "methods": [
+        "Sputtering",
+        "XRD",
+        "SEM / TEM",
+        "Raman",
+        "BET"
+      ]
+    },
+    {
+      "title": "Scalable CVD Graphene Field-Effect Transistor Platform for Viral Detection: Application to COVID-19",
+      "summary": "The rapid and global spread of coronavirus disease 2019 (COVID-19), caused by the severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2), underscored the urgent need for fast, reliable, and adaptable diagnostic tools capable of responding to current and future viral threats. Early diagnosis is key to limiting transmission, and biosensors based on nanomaterials offer promising solutions for accurate and rapid bioanalyte detection. In this work, we present a scalable matrix of graphene-based field-effect transistors (GFETs) for the direct and rapid detection of the SARS-CoV-2 spike protein. High-quality graphene is functionalized in a single step with ACE2-His, enabling detection of the spike protein with a limit of detection as low as 1 fg/mL in phosphate-buffered saline (PBS). A robust statistical analysis, based on measurements from approximately 70 devices per analyte concentration, demonstrates the reproducibility and reliability of the platform. This label-free, scalable, and reproducible COVID-19 antigen sensor can be readily adapted to detect emerging SARS-CoV-2 variants or other viral pathogens, offering a flexible approach for future diagnostic applications.",
+      "published": "2025-09-19",
+      "link": "http://arxiv.org/abs/2509.15818v1",
+      "methods": [
+        "CVD"
+      ]
+    },
+    {
+      "title": "Investigation on Structural, Optical, Thermal, and Magnetic Properties of Bismuth Ferrite Nanoparticles Synthesized at Lower Annealing Temperature",
+      "summary": "Due to its multiferroic properties and narrow optical bandgap, Bismuth ferrite has been widely explored for spintronics, photovoltaics, and photocatalysis applications. Bismuth ferrite can be synthesized in various forms like bulk, thin films, and nanostructures using various synthesis techniques. It is challenging to synthesize the pure BiFeO3 phase due to the volatile nature of bismuth and the very narrow temperature range for forming this phase. So, this work aims to synthesize the pure BiFeO3 phase at lower annealing temperatures using an efficient sol-gel method. We have chosen the annealing temperature from 450 to 650 C, and a detailed analysis of structural and optical properties is performed here. X-ray diffraction is used to confirm the crystalline nature of the material. Single-phase Rietveld analysis of XRD patterns is carried out to study the effect of annealing temperature on structural parameters. All the samples are crystalized in pure rhombohedral BiFeO3 phase with the R3c space group symmetry, except those annealed at higher temperatures, 600 C and 650 C. Strain and dislocation densities were decreasing with an increase in the annealing temperature. From the UV-visible analysis, a strong response is observed below 600 nm in the visible region, and the band gap from the absorption behaviour is estimated in the range of 2.26 - 2.60 eV for these Bismuth ferrite nanoparticles. Fourier transform infrared analysis confirmed the existence of metal-oxygen bonds in Bismuth ferrite nanoparticles. These nanoparticles were found to be thermally stable from the thermal analysis performed using differential scanning calorimetry. Bismuth ferrite nanoparticles were weakly magnetic from the vibrating sample magnetometry analysis.",
+      "published": "2025-09-09",
+      "link": "http://arxiv.org/abs/2509.07626v1",
+      "methods": [
+        "Sol-Gel",
+        "XRD",
+        "SEM / TEM",
+        "UV-Vis"
+      ]
+    },
+    {
+      "title": "Effect of transient shell formation on Shock-induced atomization of an evaporating nanofluid droplet",
+      "summary": "This study investigates the shock-induced atomisation dynamics of an acoustically levitated TM-10 nanofluid droplet subjected to a coaxially propagating blast wave and subsequent compressible vortex ring, generated using a compact wire-explosion shock source. The blast wave imposes a sharp velocity discontinuity, followed by a decaying flow field and a vortex-dominated interaction that drives droplet disintegration. Laser-induced heating promotes evaporation, increasing nanoparticle concentration, viscosity, and agglomeration within the droplet. Progressive evaporation leads to interfacial nanoparticle accumulation, initiating a sol-gel transition when the local volume fraction exceeds the gelation threshold, and ultimately forming a solid outer shell as the maximum packing limit is approached. Shock interactions are systematically examined across three evaporation stages: (i) steady liquid phase, (ii) gel-shell phase, and (iii) solid-shell phase. Each regime exhibits distinct atomisation responses due to the evolving interfacial morphology. In the gel-shell regime, deformation is resisted by the viscous shell, producing a bag-on-sheet mode, followed by puncture, jetting, and eventual shell delamination. In the solid-shell regime, interactions intensify, resulting in brittle fragmentation and catastrophic fracture. The findings reveal how evaporation-driven interfacial transitions fundamentally alter breakup mechanisms under transient shock loading. By linking nanoparticle transport, shell formation, and flow droplet interaction across multiple timescales, this work establishes new physical insights into the atomisation of complex, multicomponent, multiphase, and transiently evolving droplets under extreme aerodynamic conditions",
+      "published": "2025-08-20",
+      "link": "http://arxiv.org/abs/2508.14733v1",
+      "methods": [
+        "Sol-Gel",
+        "SEM / TEM"
+      ]
+    },
+    {
+      "title": "Potassium polytungstate nanoparticles by combustion aerosol technology for benzene sensing",
+      "summary": "Polytungstates are oxygen-linked assemblies of highly oxidized tungsten polyhedra, valued for their tunability and stability in diverse applications. Traditional synthesis methods (hydrothermal, solvothermal, solid-state) offer material variety but are limited in scalability and their ability to yield nanostructured materials due to long reaction times and high temperatures. Here, we introduce flame aerosol synthesis as a single-step, rapid and dry method to prepare K$_2$W$_7$O$_{22}$ nanoparticulate powders and coatings. Thereby, monocrystalline and phase-pure K$_2$W$_7$O$_{22}$ with varying crystal-sizes were obtained by controlling flame temperature, residence time and metal ion concentration during particle formation by nucleation, coagulation and sintering. X-ray diffraction and electron microscopy identified the high potassium tolerance of the K$_2$W$_7$O$_{22}$ lattice (K/W ratio up to 0.6) and phase stability up to 400 $^\\circ$C, before other polytungstates and WO$_3$ polymorphs were formed, respectively. Porous films of such K$_2$W$_7$O$_{22}$ nanoparticles featured n-type semiconductor behavior that was utilized for the chemoresistive quantification of the air pollutant benzene down to 0.2 parts-per-million at 20% relative humidity. Such sensors were quite selective over other compounds (e.g. alcohols, aldehydes, ketones, CO, NH$_3$ or H$_2$), in particular to chemically similar toluene and xylene (>18).",
+      "published": "2025-08-08",
+      "link": "http://arxiv.org/abs/2508.06669v1",
+      "methods": [
+        "Hydrothermal",
+        "Solvothermal",
+        "ALD",
+        "XRD",
+        "SEM / TEM"
       ]
     }
   ]
