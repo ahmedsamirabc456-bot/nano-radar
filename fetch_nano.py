@@ -1,7 +1,10 @@
 import urllib.request
 import urllib.parse
+import urllib.error
 import xml.etree.ElementTree as ET
 import json
+import time
+import os
 from datetime import datetime, timezone
 
 # بحث مركز أكثر على طرق التحضير والتخليق الفعلية للمواد النانوية
@@ -13,11 +16,50 @@ query = (
     '"thermal decomposition" OR "pyrolysis" OR "detonation")'
 )
 encoded_query = urllib.parse.quote(query)
-url = f'http://export.arxiv.org/api/query?search_query={encoded_query}&sortBy=submittedDate&sortOrder=descending&max_results=20'
+url = (
+    f'https://export.arxiv.org/api/query?search_query={encoded_query}'
+    '&sortBy=submittedDate&sortOrder=descending&max_results=20'
+)
 
-req = urllib.request.Request(url, headers={'User-Agent': 'NanoRadar/1.0'})
-with urllib.request.urlopen(req) as response:
-    data = response.read()
+HEADERS = {
+    'User-Agent': 'AhmedSamirNanoRadar/1.0 (https://ahmedsamirabc456-bot.github.io/nano-radar/)'
+}
+
+def fetch_arxiv_data(target_url, max_retries=4):
+    wait_seconds = 15
+    for attempt in range(1, max_retries + 1):
+        try:
+            print(f"Attempt {attempt}/{max_retries}: Fetching data from arXiv...")
+            req = urllib.request.Request(target_url, headers=HEADERS)
+            with urllib.request.urlopen(req, timeout=30) as response:
+                return response.read()
+        except urllib.error.HTTPError as e:
+            if e.code == 429 or e.code >= 500:
+                print(f"HTTP Error {e.code} received. Waiting {wait_seconds}s before retrying...")
+                if attempt < max_retries:
+                    time.sleep(wait_seconds)
+                    wait_seconds *= 2
+                else:
+                    raise
+            else:
+                raise
+        except Exception as e:
+            print(f"Network error: {e}. Waiting {wait_seconds}s before retrying...")
+            if attempt < max_retries:
+                time.sleep(wait_seconds)
+                wait_seconds *= 2
+            else:
+                raise
+
+try:
+    data = fetch_arxiv_data(url)
+except Exception as final_error:
+    print(f"Failed after multiple retries: {final_error}")
+    if os.path.exists('papers.json'):
+        print("Keeping existing papers.json intact so the site stays online.")
+        exit(0)
+    else:
+        raise
 
 root = ET.fromstring(data)
 ns = {'atom': 'http://www.w3.org/2005/Atom'}
