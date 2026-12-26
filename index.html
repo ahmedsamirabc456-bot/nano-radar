@@ -89,7 +89,7 @@
     .dot.prep { background: var(--prep); }
     .dot.char { background: var(--char); }
 
-    /* Stats Dashboard - 4 cards in one row on desktop/tablet */
+    /* Stats Dashboard */
     .stats-grid {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
@@ -276,7 +276,12 @@
     }
     .btn.primary { background: var(--primary); color: #0f172a; border-color: var(--primary); font-weight: bold; }
     .btn:hover { opacity: 0.9; }
-    .date { color: var(--muted); font-size: 0.82rem; }
+    .date {
+      color: var(--muted);
+      font-size: 0.85rem;
+      direction: ltr;
+      font-variant-numeric: tabular-nums;
+    }
 
     footer {
       text-align: center;
@@ -379,6 +384,7 @@
     let allPapers = [];
     let currentFilter = 'ALL';
     let currentLang = 'ar';
+    let lastUpdatedStr = '';
     let bookmarks = JSON.parse(localStorage.getItem('nano_bookmarks') || '[]');
     let translationsCache = {};
 
@@ -397,6 +403,8 @@
         favBtn: 'المحفوظة',
         readBtn: 'اقرأ البحث ↗',
         translateBtn: 'ترجمة للعربي 🌐',
+        translating: 'جاري الترجمة...',
+        translateFailed: 'فشلت الترجمة ⚠️',
         originalBtn: 'عرض النص الأصلي',
         citeBtn: 'نسخ المرجع 📚',
         copied: 'تم النسخ! ✅',
@@ -419,6 +427,8 @@
         favBtn: 'Saved',
         readBtn: 'Read Paper ↗',
         translateBtn: 'Translate to Arabic 🌐',
+        translating: 'Translating...',
+        translateFailed: 'Translation failed ⚠️',
         originalBtn: 'Show Original',
         citeBtn: 'Copy Citation 📚',
         copied: 'Copied! ✅',
@@ -428,6 +438,20 @@
         footer: `© 2026 <strong>AhmedSamir Nano Radar</strong> — Under the supervision of <strong>AHMED SAMIR GHAZY ELMOWAFY ABDELRHIM</strong>`
       }
     };
+
+    function formatPaperDate(paper) {
+      const raw = paper.date || paper.published || paper.updated || paper.pubDate || '';
+      if (!raw) return '';
+      // Extract YYYY-MM-DD cleanly if ISO string
+      const isoMatch = String(raw).match(/(\d{4}-\d{2}-\d{2})/);
+      if (isoMatch) return isoMatch[1];
+      // Otherwise try parsing
+      const parsed = new Date(raw);
+      if (!isNaN(parsed.getTime())) {
+        return parsed.toISOString().slice(0, 10);
+      }
+      return String(raw).trim();
+    }
 
     function detectTags(paper) {
       if (paper.tags && paper.tags.length > 0) return paper.tags;
@@ -470,9 +494,13 @@
         const res = await fetch('papers.json?t=' + Date.now());
         const data = await res.json();
         const rawPapers = data.papers || data || [];
-        allPapers = rawPapers.map(p => ({ ...p, tags: detectTags(p) }));
-        const updated = data.last_updated || new Date().toISOString().slice(0, 16).replace('T', ' ') + ' UTC';
-        document.getElementById('metaInfo').textContent = i18n[currentLang].lastUpdate(updated, allPapers.length);
+        allPapers = rawPapers.map(p => ({
+          ...p,
+          tags: detectTags(p),
+          displayDate: formatPaperDate(p)
+        }));
+        lastUpdatedStr = data.last_updated || new Date().toISOString().slice(0, 16).replace('T', ' ') + ' UTC';
+        document.getElementById('metaInfo').textContent = i18n[currentLang].lastUpdate(lastUpdatedStr, allPapers.length);
         updateStats();
         renderFilters();
         renderPapers();
@@ -544,7 +572,7 @@
 
     function copyCitation(idx, btn) {
       const p = allPapers[idx];
-      const year = (p.date || '').slice(0, 4) || '2026';
+      const year = (p.displayDate || '').slice(0, 4) || '2026';
       const cite = `${p.title}. (${year}). arXiv. Retrieved from ${p.link}`;
       navigator.clipboard.writeText(cite).then(() => {
         const old = btn.textContent;
@@ -572,18 +600,33 @@
         return;
       }
 
-      btn.textContent = '...';
+      btn.textContent = t.translating;
       try {
         const url = `https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=ar&dt=t&q=${encodeURIComponent(text)}`;
         const res = await fetch(url);
+        if (!res.ok) throw new Error('Google failed');
         const data = await res.json();
         const translated = data[0].map(item => item[0]).join('');
+        if (!translated) throw new Error('Empty translation');
         translationsCache[id] = translated;
         summaryEl.textContent = translated;
         summaryEl.classList.add('translated');
         btn.textContent = t.originalBtn;
-      } catch (e) {
-        btn.textContent = t.translateBtn;
+      } catch (e1) {
+        try {
+          const shortText = text.length > 480 ? text.slice(0, 480) + '...' : text;
+          const res2 = await fetch(`https://api.mymemory.translated.net/get?q=${encodeURIComponent(shortText)}&langpair=en|ar`);
+          const data2 = await res2.json();
+          const translated2 = data2?.responseData?.translatedText;
+          if (!translated2) throw new Error('MyMemory failed');
+          translationsCache[id] = translated2;
+          summaryEl.textContent = translated2;
+          summaryEl.classList.add('translated');
+          btn.textContent = t.originalBtn;
+        } catch (e2) {
+          btn.textContent = t.translateFailed;
+          setTimeout(() => { btn.textContent = t.translateBtn; }, 2000);
+        }
       }
     }
 
@@ -634,7 +677,7 @@
                 <button class="btn" onclick="translatePaper(${idx}, ${JSON.stringify(p.summary)}, this)">${t.translateBtn}</button>
                 <button class="btn" onclick="copyCitation(${idx}, this)">${t.citeBtn}</button>
               </div>
-              <div class="date">${p.date || ''} 📅</div>
+              <div class="date">${p.displayDate}</div>
             </div>
           </div>
         `;
@@ -652,6 +695,9 @@
       const t = i18n[currentLang];
       document.getElementById('langToggle').textContent = t.langBtn;
       document.getElementById('subtitle').textContent = t.subtitle;
+      if (lastUpdatedStr) {
+        document.getElementById('metaInfo').textContent = t.lastUpdate(lastUpdatedStr, allPapers.length);
+      }
       document.getElementById('legendPrep').textContent = t.legendPrep;
       document.getElementById('legendChar').textContent = t.legendChar;
       document.getElementById('lblTotal').textContent = t.lblTotal;
