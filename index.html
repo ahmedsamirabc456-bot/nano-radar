@@ -304,7 +304,7 @@
   <div class="container">
     <header>
       <button class="lang-btn" id="langToggle" onclick="toggleLanguage()">English</button>
-      <h1>AhmedSamir Nano Radar 🔬</h1>
+      <h1>AhmedSamir Nano Radar</h1>
       <p class="subtitle" id="subtitle">منصة رصد وتحليل أبحاث النانو تكنولوجي تلقائياً</p>
       <p class="meta-info" id="metaInfo">جاري تحميل البيانات...</p>
       <div class="legend">
@@ -401,13 +401,13 @@
         searchPlaceholder: 'ابحث عن مادة، رمز كيميائي (Ag, TiO2)، أو طريقة تحضير...',
         allBtn: 'كل الأبحاث',
         favBtn: 'المحفوظة',
-        readBtn: 'اقرأ البحث ↗',
-        translateBtn: 'ترجمة للعربي 🌐',
+        readBtn: 'اقرأ البحث',
+        translateBtn: 'ترجمة للعربي',
         translating: 'جاري الترجمة...',
-        translateFailed: 'فشلت الترجمة ⚠️',
+        translateFailed: 'فشلت الترجمة',
         originalBtn: 'عرض النص الأصلي',
-        citeBtn: 'نسخ المرجع 📚',
-        copied: 'تم النسخ! ✅',
+        citeBtn: 'نسخ المرجع',
+        copied: 'تم النسخ',
         noResults: 'لا توجد أبحاث مطابقة لبحثك.',
         found: (n) => `تم العثور على ${n} بحث مطابق`,
         lastUpdate: (d, n) => `آخر تحديث تلقائي: ${d} | عدد الأبحاث: ${n}`,
@@ -425,13 +425,13 @@
         searchPlaceholder: 'Search by material, symbol (Ag, TiO2), or method...',
         allBtn: 'All Papers',
         favBtn: 'Saved',
-        readBtn: 'Read Paper ↗',
-        translateBtn: 'Translate to Arabic 🌐',
+        readBtn: 'Read Paper',
+        translateBtn: 'Translate to Arabic',
         translating: 'Translating...',
-        translateFailed: 'Translation failed ⚠️',
+        translateFailed: 'Translation failed',
         originalBtn: 'Show Original',
-        citeBtn: 'Copy Citation 📚',
-        copied: 'Copied! ✅',
+        citeBtn: 'Copy Citation',
+        copied: 'Copied',
         noResults: 'No matching papers found.',
         found: (n) => `Found ${n} matching papers`,
         lastUpdate: (d, n) => `Last Auto-Update: ${d} | Total Papers: ${n}`,
@@ -532,8 +532,7 @@
       html += `<button class="chip fav-chip ${currentFilter === 'FAV' ? 'active' : ''}" onclick="setFilter('FAV')">★ ${t.favBtn} (${bookmarks.length})</button>`;
 
       [...allTags].sort().forEach(tag => {
-        const icon = PREP_METHODS.includes(tag) ? ' 🧪' : (CHAR_METHODS.includes(tag) ? ' 🔬' : '');
-        html += `<button class="chip ${currentFilter === tag ? 'active' : ''}" onclick="setFilter('${tag}')">${tag}${icon}</button>`;
+        html += `<button class="chip ${currentFilter === tag ? 'active' : ''}" onclick="setFilter('${tag}')">${tag}</button>`;
       });
       container.innerHTML = html;
     }
@@ -658,8 +657,7 @@
         const isFav = bookmarks.includes(p.link);
         const tagsHtml = (p.tags || []).map(tag => {
           const cls = PREP_METHODS.includes(tag) ? 'prep' : 'char';
-          const icon = PREP_METHODS.includes(tag) ? ' 🧪' : ' 🔬';
-          return `<span class="tag ${cls}">${tag}${icon}</span>`;
+          return `<span class="tag ${cls}">${tag}</span>`;
         }).join('');
 
         return `
