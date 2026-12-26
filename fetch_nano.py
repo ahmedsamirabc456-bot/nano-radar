@@ -4,8 +4,14 @@ import xml.etree.ElementTree as ET
 import json
 from datetime import datetime, timezone
 
-# البحث مركز على تحضير وتصنيع المواد النانوية
-query = 'all:("nanoparticles" OR "nanomaterials" OR "nanotechnology") AND all:("synthesis" OR "preparation" OR "fabrication" OR "sol-gel" OR "hydrothermal" OR "green synthesis")'
+# بحث مركز أكثر على طرق التحضير والتخليق الفعلية للمواد النانوية
+query = (
+    'all:("nanoparticles" OR "nanomaterials" OR "nanocomposites" OR "quantum dots") '
+    'AND all:("sol-gel" OR "hydrothermal" OR "solvothermal" OR "green synthesis" OR '
+    '"co-precipitation" OR "electrospinning" OR "cvd" OR "ball milling" OR '
+    '"laser ablation" OR "sputtering" OR "microwave-assisted" OR "sonochemical" OR '
+    '"thermal decomposition" OR "pyrolysis" OR "detonation")'
+)
 encoded_query = urllib.parse.quote(query)
 url = f'http://export.arxiv.org/api/query?search_query={encoded_query}&sortBy=submittedDate&sortOrder=descending&max_results=20'
 
@@ -16,31 +22,47 @@ with urllib.request.urlopen(req) as response:
 root = ET.fromstring(data)
 ns = {'atom': 'http://www.w3.org/2005/Atom'}
 
-# قاموس طرق التحضير والتوصيف
+# قاموس موسّع لطرق التحضير والتوصيف
 METHODS_KEYWORDS = {
+    # طرق التحضير (Synthesis Methods)
     'Sol-Gel': ['sol-gel', 'sol gel'],
     'Hydrothermal': ['hydrothermal'],
     'Solvothermal': ['solvothermal'],
-    'Green Synthesis': ['green synthesis', 'biosynthesis', 'plant extract', 'eco-friendly synthesis'],
+    'Green Synthesis': ['green synthesis', 'biosynthesis', 'plant extract', 'eco-friendly synthesis', 'biogenic'],
     'Co-precipitation': ['co-precipitation', 'coprecipitation'],
     'CVD': ['cvd', 'chemical vapor deposition'],
+    'PVD': ['pvd', 'physical vapor deposition'],
+    'ALD': ['ald', 'atomic layer deposition'],
     'Electrospinning': ['electrospinning', 'electrospun'],
-    'Ball Milling': ['ball milling', 'mechanical milling'],
-    'Laser Ablation': ['laser ablation'],
+    'Ball Milling': ['ball milling', 'mechanical milling', 'mechanochemical'],
+    'Laser Ablation': ['laser ablation', 'pulsed laser'],
     'Sputtering': ['sputtering', 'magnetron'],
     'Electrodeposition': ['electrodeposition', 'electrochemical deposition'],
     'Microwave-assisted': ['microwave-assisted', 'microwave synthesis'],
     'Sonochemical': ['sonochemical', 'ultrasonic'],
+    'Microemulsion': ['microemulsion'],
+    'Thermal Decomposition': ['thermal decomposition'],
+    'Pyrolysis': ['pyrolysis', 'spray pyrolysis'],
+    'Detonation Synthesis': ['detonation', 'detonation-driven'],
+    'Wet Chemical': ['wet chemical', 'chemical reduction', 'polyol'],
     'Template-assisted': ['template-assisted', 'template method'],
+    'Photochemical': ['photochemical', 'photoreduction'],
+    # طرق التوصيف (Characterization)
     'FTIR': ['ftir', 'fourier-transform infrared'],
     'XRD': ['xrd', 'x-ray diffraction'],
-    'SEM / TEM': ['sem', 'tem', 'scanning electron', 'transmission electron'],
+    'SEM / TEM': ['sem', 'tem', 'hrtem', 'fesem', 'scanning electron', 'transmission electron'],
+    'UV-Vis': ['uv-vis', 'uv-visible', 'absorbance', 'photoluminescence'],
+    'XPS': ['xps', 'x-ray photoelectron'],
+    'Raman': ['raman'],
+    'DLS': ['dls', 'dynamic light scattering'],
+    'TGA': ['tga', 'thermogravimetric'],
+    'AFM': ['afm', 'atomic force microscopy'],
+    'BET': ['bet', 'surface area'],
 }
 
 papers = []
 for entry in root.findall('atom:entry', ns):
     title = ' '.join(entry.find('atom:title', ns).text.split())
-    # الملخص بالكامل بدون أي قص
     summary = ' '.join(entry.find('atom:summary', ns).text.split())
     published = entry.find('atom:published', ns).text[:10]
     link = entry.find('atom:id', ns).text
