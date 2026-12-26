@@ -442,10 +442,8 @@
     function formatPaperDate(paper) {
       const raw = paper.date || paper.published || paper.updated || paper.pubDate || '';
       if (!raw) return '';
-      // Extract YYYY-MM-DD cleanly if ISO string
       const isoMatch = String(raw).match(/(\d{4}-\d{2}-\d{2})/);
       if (isoMatch) return isoMatch[1];
-      // Otherwise try parsing
       const parsed = new Date(raw);
       if (!isNaN(parsed.getTime())) {
         return parsed.toISOString().slice(0, 10);
@@ -581,7 +579,8 @@
       });
     }
 
-    async function translatePaper(id, text, btn) {
+    async function translatePaper(id, btn) {
+      const text = allPapers[id].summary;
       const summaryEl = document.getElementById(`summary-${id}`);
       const t = i18n[currentLang];
 
@@ -674,7 +673,7 @@
             <div class="card-footer">
               <div class="actions">
                 <a class="btn primary" href="${p.link}" target="_blank">${t.readBtn}</a>
-                <button class="btn" onclick="translatePaper(${idx}, ${JSON.stringify(p.summary)}, this)">${t.translateBtn}</button>
+                <button class="btn" onclick="translatePaper(${idx}, this)">${t.translateBtn}</button>
                 <button class="btn" onclick="copyCitation(${idx}, this)">${t.citeBtn}</button>
               </div>
               <div class="date">${p.displayDate}</div>
