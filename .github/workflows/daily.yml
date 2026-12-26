@@ -29,4 +29,5 @@ jobs:
           git config --global user.email "bot@github.com"
           git add papers.json
           git commit -m "Auto-update: Latest Nanotechnology papers" || exit 0
+          git pull --rebase origin main
           git push
