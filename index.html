@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
+<html lang="en" dir="ltr" data-theme="light">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -37,26 +37,6 @@
 
   <style>
     :root {
-      --bg: #0f172a;
-      --card: #1e293b;
-      --card-hover: #243248;
-      --border: #334155;
-      --text: #f1f5f9;
-      --text-strong: #ffffff;
-      --muted: #94a3b8;
-      --primary: #38bdf8;
-      --prep: #10b981;
-      --char: #3b82f6;
-      --mat: #8b5cf6;
-      --app: #ec4899;
-      --fav: #f59e0b;
-      --pdf: #ef4444;
-      --btn-bg: #0f172a;
-      --summary-text: #cbd5e1;
-      --translated-bg: rgba(56, 189, 248, 0.08);
-    }
-
-    [data-theme="light"] {
       --bg: #f8fafc;
       --card: #ffffff;
       --card-hover: #f1f5f9;
@@ -65,9 +45,29 @@
       --text-strong: #0f172a;
       --muted: #64748b;
       --primary: #0284c7;
+      --prep: #10b981;
+      --char: #3b82f6;
+      --mat: #8b5cf6;
+      --app: #ec4899;
+      --fav: #f59e0b;
+      --pdf: #ef4444;
       --btn-bg: #f1f5f9;
       --summary-text: #334155;
       --translated-bg: rgba(2, 132, 199, 0.08);
+    }
+
+    [data-theme="dark"] {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --card-hover: #243248;
+      --border: #334155;
+      --text: #f1f5f9;
+      --text-strong: #ffffff;
+      --muted: #94a3b8;
+      --primary: #38bdf8;
+      --btn-bg: #0f172a;
+      --summary-text: #cbd5e1;
+      --translated-bg: rgba(56, 189, 248, 0.08);
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -488,7 +488,7 @@
   <div class="container">
     <header>
       <div class="top-controls">
-        <button class="ctrl-btn" id="themeToggle" onclick="toggleTheme()">☀️</button>
+        <button class="ctrl-btn" id="themeToggle" onclick="toggleTheme()">🌙</button>
         <button class="ctrl-btn" id="langToggle" onclick="toggleLanguage()">العربية</button>
       </div>
       <h1>AhmedSamir Nano Radar</h1>
@@ -525,7 +525,7 @@
     <!-- Action Toolbar -->
     <div class="toolbar">
       <div class="toolbar-group">
-        <button class="btn" id="toggleChartsBtn" onclick="toggleCharts()">📊 Show Analytics Charts</button>
+        <button class="btn" id="toggleChartsBtn" onclick="toggleCharts()">📊 Hide Analytics Charts</button>
       </div>
       <div class="toolbar-group">
         <button class="btn" id="exportCsvBtn" onclick="exportBookmarksCSV()">⬇ Export Saved (CSV)</button>
@@ -533,8 +533,8 @@
       </div>
     </div>
 
-    <!-- Interactive Charts Panel -->
-    <div class="charts-panel" id="chartsPanel">
+    <!-- Interactive Charts Panel (Visible by Default) -->
+    <div class="charts-panel show" id="chartsPanel">
       <div class="chart-card">
         <h3 id="chartTitleMethods">Top Synthesis & Characterization Methods</h3>
         <div class="chart-wrapper"><canvas id="methodsChart"></canvas></div>
@@ -667,7 +667,8 @@
     let allPapers = [];
     let currentFilter = 'ALL';
     let currentLang = 'en';
-    let currentTheme = localStorage.getItem('nano_theme') || 'dark';
+    // الوضع الفاتح هو الافتراضي لأول زيارة
+    let currentTheme = localStorage.getItem('nano_theme') || 'light';
     let lastUpdatedStr = '';
     let bookmarks = JSON.parse(localStorage.getItem('nano_bookmarks') || '[]');
     let compareList = [];
@@ -703,9 +704,6 @@
         translating: 'Translating...',
         translateFailed: 'Translation failed',
         originalBtn: 'Show Original',
-        citeBtn: 'Cite',
-        bibBtn: 'BibTeX',
-        copied: 'Copied ✓',
         noResults: 'No matching papers found.',
         found: (n) => `Found ${n} matching papers`,
         loadMore: (rem) => `Load More Papers (${rem} remaining)`,
@@ -743,9 +741,6 @@
         translating: 'جاري الترجمة...',
         translateFailed: 'فشلت الترجمة',
         originalBtn: 'عرض النص الأصلي',
-        citeBtn: 'نسخ المرجع',
-        bibBtn: 'BibTeX',
-        copied: 'تم النسخ ✓',
         noResults: 'لا توجد أبحاث مطابقة لبحثك.',
         found: (n) => `تم العثور على ${n} بحث مطابق`,
         loadMore: (rem) => `عرض المزيد من الأبحاث (متبقي ${rem})`,
@@ -856,22 +851,28 @@
         const res = await fetch('papers.json?t=' + Date.now());
         const data = await res.json();
         const rawPapers = data.papers || data || [];
-        allPapers = rawPapers.map(p => {
-          const text = `${p.title || ''} ${p.summary || ''}`;
-          return {
-            ...p,
-            tags: detectTags(p),
-            materials: p.materials && p.materials.length ? p.materials : detectFromRules(text, MATERIAL_RULES),
-            applications: p.applications && p.applications.length ? p.applications : detectFromRules(text, APP_RULES),
-            displayDate: formatPaperDate(p),
-            pdfLink: p.pdf_link || getPdfLink(p.link)
-          };
-        });
+        allPapers = rawPapers
+          .filter(p => (p.summary || '').trim().length >= 300) // إخفاء الملخصات القصيرة جداً في العرض أيضاً
+          .map(p => {
+            const text = `${p.title || ''} ${p.summary || ''}`;
+            return {
+              ...p,
+              tags: detectTags(p),
+              materials: p.materials && p.materials.length ? p.materials : detectFromRules(text, MATERIAL_RULES),
+              applications: p.applications && p.applications.length ? p.applications : detectFromRules(text, APP_RULES),
+              displayDate: formatPaperDate(p),
+              pdfLink: p.pdf_link || getPdfLink(p.link)
+            };
+          });
         lastUpdatedStr = data.last_updated || new Date().toISOString().slice(0, 16).replace('T', ' ') + ' UTC';
         document.getElementById('metaInfo').textContent = i18n[currentLang].lastUpdate(lastUpdatedStr, allPapers.length);
         updateStats();
         renderFilters();
         renderPapers();
+        // رسم الرسوم البيانية تلقائياً عند فتح الصفحة
+        if (document.getElementById('chartsPanel').classList.contains('show')) {
+          renderCharts();
+        }
       } catch (e) {
         document.getElementById('metaInfo').textContent = 'Failed to load papers.json';
       }
@@ -1078,29 +1079,6 @@
       document.getElementById('compareModal').classList.remove('show');
     }
 
-    function copyCitation(idx, btn) {
-      const p = allPapers[idx];
-      const year = (p.displayDate || '').slice(0, 4) || '2026';
-      const cite = `${p.title}. (${year}). arXiv. Retrieved from ${p.link}`;
-      navigator.clipboard.writeText(cite).then(() => {
-        const old = btn.textContent;
-        btn.textContent = i18n[currentLang].copied;
-        setTimeout(() => btn.textContent = old, 1800);
-      });
-    }
-
-    function copyBibTeX(idx, btn) {
-      const p = allPapers[idx];
-      const year = (p.displayDate || '').slice(0, 4) || '2026';
-      const key = 'nano' + year + '_' + idx;
-      const bib = `@article{${key},\n  title={${p.title}},\n  year={${year}},\n  journal={arXiv preprint},\n  url={${p.link}}\n}`;
-      navigator.clipboard.writeText(bib).then(() => {
-        const old = btn.textContent;
-        btn.textContent = i18n[currentLang].copied;
-        setTimeout(() => btn.textContent = old, 1800);
-      });
-    }
-
     function exportBookmarksCSV() {
       const saved = allPapers.filter(p => bookmarks.includes(p.link));
       if (!saved.length) return alert(i18n[currentLang].noSavedExport);
@@ -1226,9 +1204,6 @@
           ...(p.applications || []).map(a => `<span class="tag app">${a}</span>`)
         ].join('');
 
-        const waShare = `https://wa.me/?text=${encodeURIComponent(p.title + ' - ' + p.link)}`;
-        const liShare = `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(p.link)}`;
-
         return `
           <div class="paper-card">
             <div class="card-header">
@@ -1245,10 +1220,6 @@
                 <a class="btn primary" href="${p.link}" target="_blank">${t.readBtn}</a>
                 <a class="btn pdf" href="${p.pdfLink}" target="_blank">${t.pdfBtn}</a>
                 <button class="btn" onclick="translatePaper(${idx}, this)">${t.translateBtn}</button>
-                <button class="btn" onclick="copyCitation(${idx}, this)">${t.citeBtn}</button>
-                <button class="btn" onclick="copyBibTeX(${idx}, this)">${t.bibBtn}</button>
-                <a class="btn" href="${waShare}" target="_blank" title="Share on WhatsApp">WA</a>
-                <a class="btn" href="${liShare}" target="_blank" title="Share on LinkedIn">in</a>
               </div>
               <div class="date">${p.displayDate}</div>
             </div>
