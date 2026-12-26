@@ -1,22 +1,7 @@
 {
-  "last_updated": "2026-12-26 17:40 UTC",
-  "total_papers": 100,
+  "last_updated": "2026-12-26 17:56 UTC",
+  "total_papers": 61,
   "papers": [
-    {
-      "title": "Effect of Annealing Time on Spin-Coated ZnO Thin Film Properties",
-      "summary": "Published in OpenAlex (Progress in Physics of Applied Materials). Click 'Read Paper' to view the full abstract and details.",
-      "published": "2027-05-01",
-      "link": "https://doi.org/10.22075/ppam.2026.41142.1224",
-      "pdf_link": "https://ppam.semnan.ac.ir/article_10934_ac90e5f00f7542d99231f63fb0dfeecf.pdf",
-      "source": "OpenAlex (Progress in Physics of Applied Materials)",
-      "methods": [
-        "Nanomaterials Synthesis"
-      ],
-      "materials": [
-        "ZnO"
-      ],
-      "applications": []
-    },
     {
       "title": "A comprehensive review of nanomaterials: Their synthesis, properties and applications",
       "summary": "Nanotechnology operates at the intersection of chemistry, physics, biology, and engineering, exploiting unique chemical and physical properties that emerge when materials are restricted to the nanoscale ( ). This review presents an integrative framework unifying the dimensional classification, synthetic strategies, characterization workflows, and application domains of nanostructures. We categorize nanomaterials by spatial confinement into zero-dimensional (0D), one-dimensional (1D), two-dimensional (2D), and three-dimensional (3D) architectures, alongside their chemical groupings across carbon-based, metallic, metal-oxide, semiconductor, and hybrid systems. Synthetic methodologies are critically evaluated across top-down physical breakdown, bottom-up chemical assembly, radiation-induced processing, biological/green routes, sonochemical/photochemical methods, and hybrid processing, emphasizing reaction mechanics, yield, and scale-up constraints. Furthermore, we establish a multi-technique characterization workflow mapping techniques directly to structural, electronic, optical, vibrational, and thermal properties. Finally, we discuss key performance parameters across biomedical, electronic, energy, environmental, and industrial sectors while addressing safety protocols, environmental fate, ecotoxicity, and industrial commercialization bottlenecks.",
@@ -32,22 +17,6 @@
       "materials": [],
       "applications": [
         "Drug Delivery",
-        "Catalysis"
-      ]
-    },
-    {
-      "title": "Photocatalytic activity of UV-assisted hierarchical CuBi 2 O 4 nanorod clusters synthesized via a facile hydrothermal approach",
-      "summary": "Hierarchical CuBi 2 O 4 nanorod clusters made by a simple hydrothermal method efficiently degraded the antibiotic metronidazole under UV light, mainly through holes and hydroxyl radicals, and stayed stable on reuse.",
-      "published": "2027-01-01",
-      "link": "https://doi.org/10.1039/d6ma01448h",
-      "pdf_link": "https://pubs.rsc.org/ma/article-pdf/doi/10.1039/D6MA01448H/15174936/d6ma01448h.pdf",
-      "source": "OpenAlex (Materials Advances)",
-      "methods": [
-        "Hydrothermal"
-      ],
-      "materials": [],
-      "applications": [
-        "Photocatalysis",
         "Catalysis"
       ]
     },
@@ -100,24 +69,6 @@
       ]
     },
     {
-      "title": "Evaluation of photocatalytic properties of Bi 0.5 Na 0.5 Ca(TiO 3) 2 perovskites by a mechanochemical method",
-      "summary": "Bi 0. 5 Na 0. 5 Ca(TiO 3) 2 (BNCT) perovskites were prepared by high-energy ball milling for 2 h followed by heat treatment at 400, 500, 600, and 700 °C for 1 h, yielding the BNCT4, BNCT5, BNCT6, and BNCT7 samples, respectively.",
-      "published": "2027-01-01",
-      "link": "https://doi.org/10.1039/d6mr00051g",
-      "pdf_link": "https://pubs.rsc.org/mr/article-pdf/doi/10.1039/d6mr00051g/14985763/d6mr00051g.pdf",
-      "source": "OpenAlex (RSC Mechanochemistry)",
-      "methods": [
-        "Ball Milling"
-      ],
-      "materials": [
-        "Perovskite"
-      ],
-      "applications": [
-        "Photocatalysis",
-        "Catalysis"
-      ]
-    },
-    {
       "title": "Surface chemistry of zirconia and hafnia colloidal nanocrystals: from fundamentals to applications",
       "summary": "Zirconia (ZrO2) and hafnia (HfO2) colloidal nanocrystals (NCs) have attracted interest in various areas from medicine to electronics and catalysis. For each application, the ligand shell needs to be carefully engineered since the interactions of NCs with each other and their environment are dictated by their complex surface. This starts with understanding what is present on the surface of as-synthesized NCs depending on the synthesis method. In this review, we provide a detailed overview of ligand binding and exchange on the surface of ZrO2 and HfO2 NCs. We draw a contrast between nonaqueous and aqueous media due to solvent-dependent differences in ligand binding. Moreover, we demonstrate how fundamental insights into the surface chemistry impact the design and performance of these NCs as radioenhancers, X-ray computed tomography contrast agents, fluorescence bioimaging probes, electronic/optical components, inorganic fillers for dental materials, or catalysts.",
       "published": "2027-01-01",
@@ -151,102 +102,6 @@
       ]
     },
     {
-      "title": "Green-synthesized hierarchical α-MoO 3 nanorods: visible-light-associated photocytotoxicity toward melanoma cells",
-      "summary": "Morus nigra -assisted hydrothermal synthesis yields α-MoO 3 nanorods with characterized mesoporosity; comparative A375 vs. HaCaT testing reveals a light-associated enhancement in apparent cytotoxicity (PI = 1.49).",
-      "published": "2027-01-01",
-      "link": "https://doi.org/10.1039/d6ma01115b",
-      "pdf_link": "https://pubs.rsc.org/ma/article-pdf/doi/10.1039/D6MA01115B/15133952/d6ma01115b.pdf",
-      "source": "OpenAlex (Materials Advances)",
-      "methods": [
-        "Hydrothermal"
-      ],
-      "materials": [],
-      "applications": [
-        "Catalysis"
-      ]
-    },
-    {
-      "title": "Sustainable synthesis of a Co-MOF–ZrO 2 composite for corrosion protection of mild steel in an aggressive acidic environment",
-      "summary": "The Co-HOBt-ZrO 2 composite demonstrates potential application as an effective corrosion inhibitor for mild steel in acidic environments, particularly in sulfuric acid (H 2 SO 4) solutions.",
-      "published": "2027-01-01",
-      "link": "https://doi.org/10.1039/d6su00536e",
-      "pdf_link": "https://pubs.rsc.org/su/article-pdf/doi/10.1039/d6su00536e/15143436/d6su00536e.pdf",
-      "source": "OpenAlex (RSC Sustainability)",
-      "methods": [
-        "Nanomaterials Synthesis"
-      ],
-      "materials": [
-        "MOF"
-      ],
-      "applications": []
-    },
-    {
-      "title": "Al-rich serrated edges of coffin-shaped ZSM-5 zeolites for C 4 olefin catalytic cracking",
-      "summary": "Epitaxial growth of Al-rich serrated edges on coffin-shaped ZSM-5 enhances the spatial accessibility of acid sites and facilitates molecular diffusion, thereby improving the stability and propylene yield retention during C 4 olefin cracking.",
-      "published": "2027-01-01",
-      "link": "https://doi.org/10.1039/d6ma01393g",
-      "pdf_link": "https://pubs.rsc.org/ma/article-pdf/doi/10.1039/d6ma01393g/15155628/d6ma01393g.pdf",
-      "source": "OpenAlex (Materials Advances)",
-      "methods": [
-        "Nanomaterials Synthesis"
-      ],
-      "materials": [],
-      "applications": [
-        "Catalysis"
-      ]
-    },
-    {
-      "title": "ZSM-5 assembled on rice husk-derived bio-silica for rapid cracking of polyolefin waste to liquid fuels",
-      "summary": "Advancing the circular economy: A ZSM-5/bio-SiO 2 catalyst derived from rice husks-a waste biomass-has been developed, which empowered the selective upcycling of polyolefin plastic waste into valuable liquid products.",
-      "published": "2027-01-01",
-      "link": "https://doi.org/10.1039/d6gc04822f",
-      "pdf_link": "https://pubs.rsc.org/gc/article-pdf/doi/10.1039/D6GC04822F/15162454/d6gc04822f.pdf",
-      "source": "OpenAlex (Green Chemistry)",
-      "methods": [
-        "Wet Chemical",
-        "SEM / TEM"
-      ],
-      "materials": [],
-      "applications": [
-        "Catalysis"
-      ]
-    },
-    {
-      "title": "Temperature-driven phase evolution of CuO–Fe 2 O 3 nanocomposites via solvent-free synthesis: structural characterization and electrochemical energy storage performance",
-      "summary": "External solvent-free thermal decomposition gives temperature-controlled CuO–Fe 2 O 3 phase evolution; defect-rich, mixed-phase CF-700 delivers 652 F g −1 at 1 A g −1, outperforming predominantly CuFe 2 O 4 CF-900 (245 F g −1).",
-      "published": "2027-01-01",
-      "link": "https://doi.org/10.1039/d6ma01280a",
-      "pdf_link": "https://pubs.rsc.org/ma/article-pdf/doi/10.1039/D6MA01280A/15171003/d6ma01280a.pdf",
-      "source": "OpenAlex (Materials Advances)",
-      "methods": [
-        "Thermal Decomposition",
-        "SEM / TEM"
-      ],
-      "materials": [
-        "CuO"
-      ],
-      "applications": [
-        "Batteries / Energy",
-        "Catalysis"
-      ]
-    },
-    {
-      "title": "Photocatalytic valorization and upcycling of plastic waste",
-      "summary": "Photocatalytic plastic upcycling converts polymeric waste into valuable chemicals and fuels. This review connects pretreatment, reaction mechanisms and catalyst design with product selectivity across diverse polymers and mixed waste streams.",
-      "published": "2027-01-01",
-      "link": "https://doi.org/10.1039/d6gc04434d",
-      "pdf_link": "https://pubs.rsc.org/gc/article-pdf/doi/10.1039/d6gc04434d/15180403/d6gc04434d.pdf",
-      "source": "OpenAlex (Green Chemistry)",
-      "methods": [
-        "Nanomaterials Synthesis"
-      ],
-      "materials": [],
-      "applications": [
-        "Photocatalysis",
-        "Catalysis"
-      ]
-    },
-    {
       "title": "Controlled continuous-flow non-aqueous synthesis of ZnO nanostructures",
       "summary": "Continuous-flow synthesis offers the possibility of high throughput and precise control of reaction parameters, but has not been deeply explored for non-aqueous methods yet. The present study investigates the continuous laminar flow synthesis of zinc oxide (ZnO) nanostructures via the benzyl alcohol route in a simple millifluidic setup. The reaction conditions can be varied through the choice of process parameters such as flow rate, temperature, and precursor concentration. The continuous approach enables controlled residence times and provides insights into the formation mechanism of ZnO nanostructures in the benzyl alcohol route. It is possible to stop the synthesis at different stages by adjusting the flow rate, thus enabling the observation of the temporal evolution of the product. A peculiar reaction sequence was observed from nucleation on precursor fragments to aggregated star-shaped nanorods and their subsequent breakup into individual rods. In comparison to batch synthesis, the continuous process offers accelerated reaction kinetics, improved heat transfer, shorter reaction times, and allows for a more pronounced nanorod growth with higher aspect ratios. Despite mechanistic similarities, differences in aggregate morphology were observed: continuous synthesis yielded star-shaped intermediates, while batch synthesis mainly produced bouquet-like structures. These findings highlight the potential of simple millifluidic systems for rapid screening and controlled investigation of nanoparticle synthesis. The ability to adjust parameters efficiently and monitor the temporal evolution of structures underscores their value for mechanistic studies and for tailoring nanomaterials' properties beyond what conventional batch methods can achieve.",
       "published": "2027-01-01",
@@ -260,50 +115,6 @@
         "ZnO"
       ],
       "applications": [
-        "Catalysis"
-      ]
-    },
-    {
-      "title": "Advances in reinforcers for biopolymer-based packaging – a critical review",
-      "summary": "Strategically selected, well-dispersed reinforcers enhance the functional performance of biopolymer packaging. Safe, low-loading and scalable solutions are essential for sustainable circular packaging.",
-      "published": "2027-01-01",
-      "link": "https://doi.org/10.1039/d6fb00440g",
-      "pdf_link": "https://pubs.rsc.org/fb/article-pdf/doi/10.1039/d6fb00440g/15223478/d6fb00440g.pdf",
-      "source": "OpenAlex (Sustainable Food Technology)",
-      "methods": [
-        "Nanomaterials Synthesis"
-      ],
-      "materials": [],
-      "applications": []
-    },
-    {
-      "title": "Green Synthesis of Perovskite-Type LaMnO3 Nanoparticle: Morphological and Zeta-Potential Characterization",
-      "summary": "Published in OpenAlex (Advanced Journal of Chemistry-Section A). Click 'Read Paper' to view the full abstract and details.",
-      "published": "2027-01-01",
-      "link": "https://doi.org/10.48309/ajca.2027.582626.2141",
-      "pdf_link": "https://www.ajchem-a.com/article_245120_70c5a169f2dd6cba6e48c930f637620f.pdf",
-      "source": "OpenAlex (Advanced Journal of Chemistry-Section A)",
-      "methods": [
-        "Green Synthesis"
-      ],
-      "materials": [
-        "Perovskite"
-      ],
-      "applications": []
-    },
-    {
-      "title": "Factors controlling charge separation in a rhodium–lanthanum co-doped SrTiO 3 hydrogen evolution photocatalyst",
-      "summary": "The dominant factors controlling photo-chemical charge separation in Rh,La:SrTiO 3 were investigated. The typically loaded Ru cocatalyst and La/Rh-ratio sensitively affect the function as a H 2 evolution photocatalyst.",
-      "published": "2027-01-01",
-      "link": "https://doi.org/10.1039/d6el00138f",
-      "pdf_link": "https://pubs.rsc.org/el/article-pdf/doi/10.1039/d6el00138f/15226943/d6el00138f.pdf",
-      "source": "OpenAlex (EES Solar)",
-      "methods": [
-        "Nanomaterials Synthesis"
-      ],
-      "materials": [],
-      "applications": [
-        "Photocatalysis",
         "Catalysis"
       ]
     },
@@ -325,21 +136,6 @@
       "applications": [
         "Water Treatment",
         "Catalysis"
-      ]
-    },
-    {
-      "title": "Biosensor Application of Nickel Oxide (NiO) Nanoparticles Synthesis by Green Method Using Oat Seed Extra",
-      "summary": "Published in OpenAlex (Journal of Nanostructures). Click 'Read Paper' to view the full abstract and details.",
-      "published": "2027-01-01",
-      "link": "https://doi.org/10.22052/jns.2027.01.001",
-      "pdf_link": "https://jns.kashanu.ac.ir/article_115852_a2b22b2af30b809f4ab71006809f21b2.pdf",
-      "source": "OpenAlex (Journal of Nanostructures)",
-      "methods": [
-        "Nanomaterials Synthesis"
-      ],
-      "materials": [],
-      "applications": [
-        "Gas Sensors"
       ]
     },
     {
@@ -386,21 +182,6 @@
       ]
     },
     {
-      "title": "Hf-based double perovskite half-metallic oxides: a new frontier for high-temperature spintronics",
-      "summary": "This review summarizes recent advances in Hf-based double perovskite oxides both from theoretical and experimental aspects.",
-      "published": "2027-01-01",
-      "link": "https://doi.org/10.1039/d6ma01324d",
-      "pdf_link": "https://pubs.rsc.org/ma/article-pdf/doi/10.1039/D6MA01324D/15244173/d6ma01324d.pdf",
-      "source": "OpenAlex (Materials Advances)",
-      "methods": [
-        "SEM / TEM"
-      ],
-      "materials": [
-        "Perovskite"
-      ],
-      "applications": []
-    },
-    {
       "title": "Thermal reconstruction of spent Mn-rich NMC cathodes for peroxymonosulfate activation: structure–performance evolution and multimetal redox behavior",
       "summary": "The direct catalytic upcycling of spent lithium-ion battery cathodes offers a sustainable route to simultaneously mitigate battery waste and generate functional materials for advanced water treatment; however, the structure-activity relationship governing thermally reconstructed Mn-rich cathodes remains poorly understood. Herein, a spent Mn-rich layered nickel-manganese-cobalt (NMC) cathode was directly converted into a peroxymonosulfate (PMS) activator through thermal treatment without acid leaching, chemical modification, or external active components. Temperature screening from 400 to 900 °C for 2 h revealed a non-monotonic relationship between XRD-derived structural evolution and PMS activation, with 800 °C providing the highest catalytic activity. Subsequent holding-time optimization established 1 h as sufficient for maximum performance. Detailed characterization of the selected C-800-1h catalyst revealed removal of binder-derived surface species, reorganization of the mixed-metal oxide surface, and changes in the local electronic environments of Mn-, Ni-, and Co-containing sites. Despite a decrease in BET surface area from 16.02 to 0.82 m2 g-1 after calcination, catalytic activity increased markedly, indicating that surface area alone did not govern PMS activation. During temperature screening, C-800 exhibited an apparent rate constant of 0.3242 min-1, 6.3 times that of the raw cathode and more than 30 times that of PMS alone. Under optimized conditions, 99.70% methylene blue removal was achieved using 0.5 mM PMS, with high activity maintained over pH 3-11 and an apparent activation energy of 13.31 kJ mol-1. Reactive-species quenching, hot-filtration, time-resolved ICP-MS, dissolved-metal controls, and post-reaction XPS supported coupled heterogeneous-homogeneous PMS activation involving Mn-, Ni-, and Co-containing redox centers. Dissolved transition-metal species contributed appreciably, although the complete C-800-1h/PMS system remained substantially more active than dissolved-metal controls, indicating an essential contribution from surface-associated catalytic sites. Scavenger experiments indicated a predominant contribution from 1O2, with SO4˙- acting as an important complementary oxidant. Liquid chromatography-mass spectrometry and total organic carbon analyses further evidenced sequential N-demethylation, chromophore cleavage, and 56.36 ± 4.13% mineralization. The catalyst retained 87.75% degradation efficiency after five cycles while preserving its layered framework. These findings establish thermal reconstruction as a structure-guided strategy for directly upcycling spent Mn-rich cathodes into effective PMS catalysts.",
       "published": "2027-01-01",
@@ -437,82 +218,6 @@
       ]
     },
     {
-      "title": "Natural bioactive compounds as antivirals against chikungunya virus: global research trends and current insights (2006-2025).",
-      "summary": "Published in PubMed (Future Sci OA). Click 'Read Paper' to view the full abstract and details.",
-      "published": "2026-12-17",
-      "link": "https://doi.org/10.1080/20565623.2026.2780116",
-      "pdf_link": "https://doi.org/10.1080/20565623.2026.2780116",
-      "source": "PubMed (Future Sci OA)",
-      "methods": [
-        "Nanomaterials Synthesis"
-      ],
-      "materials": [],
-      "applications": []
-    },
-    {
-      "title": "Silver nanoparticles anchored binary and ternary nanocomposites of ZnO and TiO&lt;sub&gt;2&lt;/sub&gt; with enhanced antibacterial and antibiofilm potential against drug-resistant bacterial pathogens.",
-      "summary": "Published in PubMed (Artif Cells Nanomed Biotechnol). Click 'Read Paper' to view the full abstract and details.",
-      "published": "2026-12-17",
-      "link": "https://doi.org/10.1080/21691401.2026.2772295",
-      "pdf_link": "https://doi.org/10.1080/21691401.2026.2772295",
-      "source": "PubMed (Artif Cells Nanomed Biotechnol)",
-      "methods": [
-        "Nanomaterials Synthesis"
-      ],
-      "materials": [
-        "ZnO",
-        "Silver NPs (Ag)"
-      ],
-      "applications": [
-        "Antibacterial"
-      ]
-    },
-    {
-      "title": "Green synthesis of copper oxide nanoparticles using &lt;i&gt;Hibiscus rosa-sinensis&lt;/i&gt; flower powder extract: structural characterization and antioxidant, antimicrobial and in-vitro cytotoxicity evaluation.",
-      "summary": "Published in PubMed (In Vitro Model). Click 'Read Paper' to view the full abstract and details.",
-      "published": "2026-12-15",
-      "link": "https://doi.org/10.1007/s44164-026-00157-3",
-      "pdf_link": "https://doi.org/10.1007/s44164-026-00157-3",
-      "source": "PubMed (In Vitro Model)",
-      "methods": [
-        "Green Synthesis"
-      ],
-      "materials": [
-        "CuO"
-      ],
-      "applications": [
-        "Antibacterial"
-      ]
-    },
-    {
-      "title": "Engineering herbicide tolerance through genome editing: molecular mechanisms, technological generations, and prospects for canola improvement.",
-      "summary": "Published in PubMed (GM Crops Food). Click 'Read Paper' to view the full abstract and details.",
-      "published": "2026-12-10",
-      "link": "https://doi.org/10.1080/21645698.2026.2773187",
-      "pdf_link": "https://doi.org/10.1080/21645698.2026.2773187",
-      "source": "PubMed (GM Crops Food)",
-      "methods": [
-        "Nanomaterials Synthesis"
-      ],
-      "materials": [],
-      "applications": [
-        "Catalysis"
-      ]
-    },
-    {
-      "title": "Curcumin-loaded ZIF-8/dECM hydrogel promotes chondrogenic differentiation of BMSCs in vitro.",
-      "summary": "Published in PubMed (Biochem Biophys Rep). Click 'Read Paper' to view the full abstract and details.",
-      "published": "2026-12-09",
-      "link": "https://doi.org/10.1016/j.bbrep.2026.102936",
-      "pdf_link": "https://doi.org/10.1016/j.bbrep.2026.102936",
-      "source": "PubMed (Biochem Biophys Rep)",
-      "methods": [
-        "Nanomaterials Synthesis"
-      ],
-      "materials": [],
-      "applications": []
-    },
-    {
       "title": "Microwave-Induced Formation of Gold Nanoparticles on CVD-Grown Graphene for Flexible Transparent Electrodes",
       "summary": "Graphene grown by chemical vapor deposition combines high optical transmittance with mechanical flexibility, but its relatively high sheet resistance after transfer limits its use in flexible transparent electrodes. In our previous work, we formed gold nanoparticles (Au-NPs) on graphene by dipping the films in an AuCl$_3$ solution and exposing them to MeV electron irradiation without a separate annealing step. Here, we used brief microwave irradiation to form Au-NPs on AuCl$_3$-treated graphene without an electron accelerator and examined how irradiation time affected electrode performance. Scanning electron microscopy revealed Au-NPs on graphene after 30 s of microwave irradiation. AuCl$_3$ treatment alone reduced the monolayer sheet resistance from approximately 430 to 280 $Ω$ sq$^{-1}$. Among the exposure times tested, 30 s yielded the lowest monolayer sheet resistance (approximately 170 $Ω$ sq$^{-1}$), with an optical transmittance of approximately 95.5 % at 550 nm. At 60 and 90 s, the Raman D band strengthened relative to the G band. The mean sheet resistance returned to approximately the level of the unirradiated AuCl$_3$-treated film at 60 s and exceeded that of pristine graphene at 90 s, consistent with increased defect scattering. Au-NP-decorated trilayer graphene on polyethylene terephthalate exhibited a sheet resistance of approximately 85 $Ω$ sq$^{-1}$ at approximately 90 % transmittance. Near the end of 200 bending cycles, resistance had increased by approximately 12 % when measured at a bending radius of 5 mm and by 6 % when measured flat.",
       "published": "2026-12-07",
@@ -531,34 +236,6 @@
       "applications": [
         "Catalysis"
       ]
-    },
-    {
-      "title": "Ionic-alkaline microenvironment sensitizes bacteria to programmable temperature-tunable magnetic hyperthermia for sequential regeneration of infected bone.",
-      "summary": "Published in PubMed (Bioact Mater). Click 'Read Paper' to view the full abstract and details.",
-      "published": "2026-12-04",
-      "link": "https://doi.org/10.1016/j.bioactmat.2026.11.030",
-      "pdf_link": "https://doi.org/10.1016/j.bioactmat.2026.11.030",
-      "source": "PubMed (Bioact Mater)",
-      "methods": [
-        "SEM / TEM"
-      ],
-      "materials": [],
-      "applications": [
-        "Catalysis"
-      ]
-    },
-    {
-      "title": "Fe-Cu co-doped electron pump coating amplifies bacteria starvation for infected bone repair of implants.",
-      "summary": "Published in PubMed (Bioact Mater). Click 'Read Paper' to view the full abstract and details.",
-      "published": "2026-12-03",
-      "link": "https://doi.org/10.1016/j.bioactmat.2026.11.024",
-      "pdf_link": "https://doi.org/10.1016/j.bioactmat.2026.11.024",
-      "source": "PubMed (Bioact Mater)",
-      "methods": [
-        "Nanomaterials Synthesis"
-      ],
-      "materials": [],
-      "applications": []
     },
     {
       "title": "Enhancement of Photoluminescence and Low Phytotoxicity of Carbon Dots Synthesized from Industrial Orange By-product and Functionalized with Citric Acid and Ascorbic Acid",
@@ -582,32 +259,6 @@
       ]
     },
     {
-      "title": "Mechanobiological co-design of hydrogel carriers for organoid transplantation and functional restoration.",
-      "summary": "Published in PubMed (Bioact Mater). Click 'Read Paper' to view the full abstract and details.",
-      "published": "2026-11-28",
-      "link": "https://doi.org/10.1016/j.bioactmat.2026.11.017",
-      "pdf_link": "https://doi.org/10.1016/j.bioactmat.2026.11.017",
-      "source": "PubMed (Bioact Mater)",
-      "methods": [
-        "Nanomaterials Synthesis"
-      ],
-      "materials": [],
-      "applications": []
-    },
-    {
-      "title": "A mitochondria-targeted peptide nanomedicine rejuvenates aged bone regeneration by restoring mitochondrial homeostasis and reversing cellular senescence.",
-      "summary": "Published in PubMed (Bioact Mater). Click 'Read Paper' to view the full abstract and details.",
-      "published": "2026-11-27",
-      "link": "https://doi.org/10.1016/j.bioactmat.2026.11.023",
-      "pdf_link": "https://doi.org/10.1016/j.bioactmat.2026.11.023",
-      "source": "PubMed (Bioact Mater)",
-      "methods": [
-        "Nanomaterials Synthesis"
-      ],
-      "materials": [],
-      "applications": []
-    },
-    {
       "title": "Nanoparticles with a BANG: Detonation-Driven Synthesis of Metals and Metal Oxides",
       "summary": "Bristol Accelerated Nanoparticle Generation (BANG) method is a solvent- and capping-agent-free nanoparticle synthesis. Previous work was limited mostly to gold, silver and copper particles. Here, the method is extended to ten further elements, including Pb, Bi, Tl, Mn, Fe, Zn, Pt, Ni, Cd and Pd. Detonation in air favoured metal formation for less oxophilic metals, whereas detonation of silver azide under nitrogen suppressed detectable silver oxide formation while retaining locally identified hexagonal close-packed (HCP) Ag alongside face-centred cubic (FCC) Ag. The outcome of the synthesis can be modified by changing the detonation environment, while the highly non-equilibrium conditions provide access to phases that are difficult to obtain using conventional synthetic routes. BANG is a broadly applicable, highly non-equilibrium nanoparticle synthesis method whose products are governed by precursor chemistry and atmosphere, with potential access to kinetically trapped phases and direct supported-particle deposition.",
       "published": "2026-11-24",
@@ -619,228 +270,6 @@
       ],
       "materials": [],
       "applications": [
-        "Catalysis"
-      ]
-    },
-    {
-      "title": "Hydrogen sulfide in colorectal cancer: mechanisms, roles, and therapeutic potential.",
-      "summary": "Published in PubMed (Med Gas Res). Click 'Read Paper' to view the full abstract and details.",
-      "published": "2026-11-20",
-      "link": "https://doi.org/10.4103/mgr.medgasres-d-26-00117",
-      "pdf_link": "https://doi.org/10.4103/mgr.medgasres-d-26-00117",
-      "source": "PubMed (Med Gas Res)",
-      "methods": [
-        "Nanomaterials Synthesis"
-      ],
-      "materials": [],
-      "applications": [
-        "Drug Delivery",
-        "Catalysis"
-      ]
-    },
-    {
-      "title": "Bioactive gas-eluting biomaterial platforms: gaseous medicine strategy for peripheral nerve injury.",
-      "summary": "Published in PubMed (Med Gas Res). Click 'Read Paper' to view the full abstract and details.",
-      "published": "2026-11-20",
-      "link": "https://doi.org/10.4103/mgr.medgasres-d-26-00156",
-      "pdf_link": "https://doi.org/10.4103/mgr.medgasres-d-26-00156",
-      "source": "PubMed (Med Gas Res)",
-      "methods": [
-        "Nanomaterials Synthesis"
-      ],
-      "materials": [],
-      "applications": [
-        "Catalysis"
-      ]
-    },
-    {
-      "title": "A copper(II) complex-based cuproptosis-inducing system regulating metabolism and homeostasis for antitumor therapy.",
-      "summary": "Published in PubMed (Bioact Mater). Click 'Read Paper' to view the full abstract and details.",
-      "published": "2026-11-19",
-      "link": "https://doi.org/10.1016/j.bioactmat.2026.07.007",
-      "pdf_link": "https://doi.org/10.1016/j.bioactmat.2026.07.007",
-      "source": "PubMed (Bioact Mater)",
-      "methods": [
-        "SEM / TEM"
-      ],
-      "materials": [],
-      "applications": [
-        "Catalysis"
-      ]
-    },
-    {
-      "title": "An injectable multifunctional hydrogel for targeted microenvironment regulation in diabetic meibomian gland dysfunction.",
-      "summary": "Published in PubMed (Bioact Mater). Click 'Read Paper' to view the full abstract and details.",
-      "published": "2026-11-19",
-      "link": "https://doi.org/10.1016/j.bioactmat.2026.11.015",
-      "pdf_link": "https://doi.org/10.1016/j.bioactmat.2026.11.015",
-      "source": "PubMed (Bioact Mater)",
-      "methods": [
-        "BET"
-      ],
-      "materials": [],
-      "applications": []
-    },
-    {
-      "title": "A prostate-specific membrane antigen-targeted nanoplatform for synergistic prostate cancer therapy through androgen receptor transcriptional repression and self-reinforcing chemodynamic pathway.",
-      "summary": "Published in PubMed (Bioact Mater). Click 'Read Paper' to view the full abstract and details.",
-      "published": "2026-11-19",
-      "link": "https://doi.org/10.1016/j.bioactmat.2026.10.036",
-      "pdf_link": "https://doi.org/10.1016/j.bioactmat.2026.10.036",
-      "source": "PubMed (Bioact Mater)",
-      "methods": [
-        "Nanomaterials Synthesis"
-      ],
-      "materials": [],
-      "applications": [
-        "Drug Delivery",
-        "Catalysis"
-      ]
-    },
-    {
-      "title": "Sequential delivery of eosinophil cationic protein and interleukin-4 enhances their therapeutic efficacy for myocardial infarction.",
-      "summary": "Published in PubMed (Bioact Mater). Click 'Read Paper' to view the full abstract and details.",
-      "published": "2026-11-18",
-      "link": "https://doi.org/10.1016/j.bioactmat.2026.08.054",
-      "pdf_link": "https://doi.org/10.1016/j.bioactmat.2026.08.054",
-      "source": "PubMed (Bioact Mater)",
-      "methods": [
-        "Nanomaterials Synthesis"
-      ],
-      "materials": [],
-      "applications": [
-        "Drug Delivery",
-        "Catalysis"
-      ]
-    },
-    {
-      "title": "Dual-synergistic engineered MXene sonosensitizer with stabilized semiquinone radicals enables biofilm eradication and immunomodulatory bone regeneration in osteomyelitis.",
-      "summary": "Published in PubMed (Bioact Mater). Click 'Read Paper' to view the full abstract and details.",
-      "published": "2026-11-13",
-      "link": "https://doi.org/10.1016/j.bioactmat.2026.11.001",
-      "pdf_link": "https://doi.org/10.1016/j.bioactmat.2026.11.001",
-      "source": "PubMed (Bioact Mater)",
-      "methods": [
-        "SEM / TEM"
-      ],
-      "materials": [
-        "MXene"
-      ],
-      "applications": []
-    },
-    {
-      "title": "Atomically dispersed nanoactivators drive innate mitochondrial biogenesis for active neuroprotection in ischemic stroke.",
-      "summary": "Published in PubMed (Bioact Mater). Click 'Read Paper' to view the full abstract and details.",
-      "published": "2026-11-11",
-      "link": "https://doi.org/10.1016/j.bioactmat.2026.10.037",
-      "pdf_link": "https://doi.org/10.1016/j.bioactmat.2026.10.037",
-      "source": "PubMed (Bioact Mater)",
-      "methods": [
-        "Nanomaterials Synthesis"
-      ],
-      "materials": [],
-      "applications": []
-    },
-    {
-      "title": "Constructing functionalized cartilage organoids by preserving mitochondrial homeostasis to accelerate cartilage repair.",
-      "summary": "Published in PubMed (Bioact Mater). Click 'Read Paper' to view the full abstract and details.",
-      "published": "2026-11-11",
-      "link": "https://doi.org/10.1016/j.bioactmat.2026.11.007",
-      "pdf_link": "https://doi.org/10.1016/j.bioactmat.2026.11.007",
-      "source": "PubMed (Bioact Mater)",
-      "methods": [
-        "Nanomaterials Synthesis"
-      ],
-      "materials": [],
-      "applications": []
-    },
-    {
-      "title": "Staged photothermal hydrogel containing manganese-doped bioactive glass nanoparticles promotes infected bone regeneration by engaging Schwann cell PI3K/AKT signaling and neuro-osteogenic coupling.",
-      "summary": "Published in PubMed (Bioact Mater). Click 'Read Paper' to view the full abstract and details.",
-      "published": "2026-11-06",
-      "link": "https://doi.org/10.1016/j.bioactmat.2026.10.039",
-      "pdf_link": "https://doi.org/10.1016/j.bioactmat.2026.10.039",
-      "source": "PubMed (Bioact Mater)",
-      "methods": [
-        "Nanomaterials Synthesis"
-      ],
-      "materials": [],
-      "applications": [
-        "Catalysis"
-      ]
-    },
-    {
-      "title": "Green-synthesized carbon-rich CuO nanoparticles integrated with an IoT platform for smart nitrite monitoring in complex food and water samples.",
-      "summary": "Published in PubMed (Talanta). Click 'Read Paper' to view the full abstract and details.",
-      "published": "2026-10-29",
-      "link": "https://doi.org/10.1016/j.talanta.2026.130864",
-      "pdf_link": "https://doi.org/10.1016/j.talanta.2026.130864",
-      "source": "PubMed (Talanta)",
-      "methods": [
-        "Nanomaterials Synthesis"
-      ],
-      "materials": [
-        "CuO"
-      ],
-      "applications": []
-    },
-    {
-      "title": "Mapping engineered-bacteria research identifies drug delivery and cancer therapy as emerging translational frontiers.",
-      "summary": "Published in PubMed (Eng Microbiol). Click 'Read Paper' to view the full abstract and details.",
-      "published": "2026-10-29",
-      "link": "https://doi.org/10.1016/j.engmic.2026.100311",
-      "pdf_link": "https://doi.org/10.1016/j.engmic.2026.100311",
-      "source": "PubMed (Eng Microbiol)",
-      "methods": [
-        "Nanomaterials Synthesis"
-      ],
-      "materials": [],
-      "applications": [
-        "Drug Delivery",
-        "Catalysis"
-      ]
-    },
-    {
-      "title": "Disrupting the cholesterol-mechanics axis enables ferroptosis and deep drug delivery in hepatocellular carcinoma.",
-      "summary": "Published in PubMed (Bioact Mater). Click 'Read Paper' to view the full abstract and details.",
-      "published": "2026-10-27",
-      "link": "https://doi.org/10.1016/j.bioactmat.2026.09.025",
-      "pdf_link": "https://doi.org/10.1016/j.bioactmat.2026.09.025",
-      "source": "PubMed (Bioact Mater)",
-      "methods": [
-        "Nanomaterials Synthesis"
-      ],
-      "materials": [],
-      "applications": [
-        "Drug Delivery"
-      ]
-    },
-    {
-      "title": "Breaking the degenerative triad: Microenvironment reprogramming biomaterials for intervertebral disc regeneration.",
-      "summary": "Published in PubMed (Bioact Mater). Click 'Read Paper' to view the full abstract and details.",
-      "published": "2026-10-23",
-      "link": "https://doi.org/10.1016/j.bioactmat.2026.10.026",
-      "pdf_link": "https://doi.org/10.1016/j.bioactmat.2026.10.026",
-      "source": "PubMed (Bioact Mater)",
-      "methods": [
-        "Nanomaterials Synthesis"
-      ],
-      "materials": [],
-      "applications": []
-    },
-    {
-      "title": "Ultraviolet light induced photocatalytic behavior of hydrothermally synthesized tetragonal zircon type bismuth vanadate nanoparticles.",
-      "summary": "Published in PubMed (Talanta). Click 'Read Paper' to view the full abstract and details.",
-      "published": "2026-10-20",
-      "link": "https://doi.org/10.1016/j.talanta.2026.130807",
-      "pdf_link": "https://doi.org/10.1016/j.talanta.2026.130807",
-      "source": "PubMed (Talanta)",
-      "methods": [
-        "Hydrothermal"
-      ],
-      "materials": [],
-      "applications": [
-        "Photocatalysis",
         "Catalysis"
       ]
     },
@@ -964,21 +393,6 @@
       ],
       "applications": [
         "Catalysis"
-      ]
-    },
-    {
-      "title": "Cancer-associated fibroblast programs across cancers: Functional axes and double-edged roles in pancreatic ductal adenocarcinoma.",
-      "summary": "Published in PubMed (Genes Dis). Click 'Read Paper' to view the full abstract and details.",
-      "published": "2026-06-09",
-      "link": "https://doi.org/10.1016/j.gendis.2026.102275",
-      "pdf_link": "https://doi.org/10.1016/j.gendis.2026.102275",
-      "source": "PubMed (Genes Dis)",
-      "methods": [
-        "Nanomaterials Synthesis"
-      ],
-      "materials": [],
-      "applications": [
-        "Drug Delivery"
       ]
     },
     {
