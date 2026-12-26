@@ -89,10 +89,10 @@
     .dot.prep { background: var(--prep); }
     .dot.char { background: var(--char); }
 
-    /* Stats Dashboard */
+    /* Stats Dashboard - 4 cards in one row on desktop/tablet */
     .stats-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      grid-template-columns: repeat(4, 1fr);
       gap: 14px;
       margin: 22px 0;
     }
@@ -288,7 +288,8 @@
     }
     footer strong { color: var(--primary); }
 
-    @media (max-width: 600px) {
+    @media (max-width: 700px) {
+      .stats-grid { grid-template-columns: repeat(2, 1fr); }
       h1 { font-size: 1.5rem; margin-top: 32px; }
       .lang-btn { top: 0; }
     }
@@ -356,6 +357,25 @@
     ];
     const CHAR_METHODS = ['SEM / TEM', 'XRD', 'FTIR', 'UV-Vis', 'Raman', 'BET'];
 
+    const TAG_RULES = {
+      'Hydrothermal': ['hydrothermal'],
+      'Solvothermal': ['solvothermal'],
+      'Sol-Gel': ['sol-gel', 'sol gel'],
+      'CVD': ['cvd', 'chemical vapor deposition'],
+      'ALD': ['ald', 'atomic layer deposition'],
+      'Green Synthesis': ['green synthesis', 'biosynthesis', 'plant extract'],
+      'Electrospinning': ['electrospinning', 'electrospun'],
+      'Laser Ablation': ['laser ablation'],
+      'Sputtering': ['sputtering', 'sputtered'],
+      'Detonation Synthesis': ['detonation synthesis'],
+      'SEM / TEM': ['sem', 'tem', 'scanning electron microscopy', 'transmission electron microscopy'],
+      'XRD': ['xrd', 'x-ray diffraction'],
+      'FTIR': ['ftir', 'fourier transform infrared'],
+      'UV-Vis': ['uv-vis', 'uv/vis'],
+      'Raman': ['raman'],
+      'BET': ['bet', 'brunauer']
+    };
+
     let allPapers = [];
     let currentFilter = 'ALL';
     let currentLang = 'ar';
@@ -409,6 +429,18 @@
       }
     };
 
+    function detectTags(paper) {
+      if (paper.tags && paper.tags.length > 0) return paper.tags;
+      const text = `${paper.title || ''} ${paper.summary || ''}`.toLowerCase();
+      const found = [];
+      for (const [tag, keywords] of Object.entries(TAG_RULES)) {
+        if (keywords.some(k => new RegExp(`\\b${k}\\b`, 'i').test(text))) {
+          found.push(tag);
+        }
+      }
+      return found;
+    }
+
     function escapeRegExp(str) {
       return str.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
     }
@@ -437,7 +469,8 @@
       try {
         const res = await fetch('papers.json?t=' + Date.now());
         const data = await res.json();
-        allPapers = data.papers || data || [];
+        const rawPapers = data.papers || data || [];
+        allPapers = rawPapers.map(p => ({ ...p, tags: detectTags(p) }));
         const updated = data.last_updated || new Date().toISOString().slice(0, 16).replace('T', ' ') + ' UTC';
         document.getElementById('metaInfo').textContent = i18n[currentLang].lastUpdate(updated, allPapers.length);
         updateStats();
@@ -466,7 +499,7 @@
     function renderFilters() {
       const container = document.getElementById('filtersContainer');
       const t = i18n[currentLang];
-      const allTags = new Set();
+      const allTags = new Set([...PREP_METHODS, ...CHAR_METHODS]);
       allPapers.forEach(p => (p.tags || []).forEach(tag => allTags.add(tag)));
 
       let html = `<button class="chip ${currentFilter === 'ALL' ? 'active' : ''}" onclick="setFilter('ALL')">${t.allBtn}</button>`;
