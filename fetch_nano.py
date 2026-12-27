@@ -13,10 +13,10 @@ HEADERS = {
 }
 
 # الحد الأقصى للأرشيف التراكمي عشان ملف الموقع يفضل سريع (تقدر ترفعه براحتك)
-MAX_ARCHIVE_SIZE = 2000
+MAX_ARCHIVE_SIZE = 3000
 
 # الحد الأدنى لطول الملخص (لاستبعاد الملخصات القصيرة جداً)
-MIN_SUMMARY_LENGTH = 300
+MIN_SUMMARY_LENGTH = 250
 
 # قواميس التصنيف التلقائي
 METHODS_KEYWORDS = {
@@ -157,11 +157,12 @@ def build_paper(title, summary, published, link, source, pdf_link=''):
         'applications': applications,
     }
 
-# 1. المصدر الأول: arXiv
+# 1. المصدر الأول: arXiv (50 بحث)
 def fetch_arxiv():
     print("Fetching from arXiv...")
     query = (
-        'all:("nanoparticles" OR "nanomaterials" OR "nanocomposites" OR "quantum dots") '
+        'all:("nanoparticles" OR "nanomaterials" OR "nanocomposites" OR "quantum dots" OR '
+        '"nanofibers" OR "nanocrystals" OR "nanotubes" OR "nanostructures" OR "graphene" OR "MXene" OR "MOF") '
         'AND all:("sol-gel" OR "hydrothermal" OR "solvothermal" OR "green synthesis" OR '
         '"co-precipitation" OR "electrospinning" OR "cvd" OR "ball milling" OR '
         '"laser ablation" OR "sputtering" OR "microwave-assisted" OR "sonochemical" OR '
@@ -169,7 +170,7 @@ def fetch_arxiv():
     )
     url = (
         f'https://export.arxiv.org/api/query?search_query={urllib.parse.quote(query)}'
-        '&sortBy=submittedDate&sortOrder=descending&max_results=30'
+        '&sortBy=submittedDate&sortOrder=descending&max_results=50'
     )
     data = fetch_url(url)
     if not data:
@@ -192,13 +193,16 @@ def fetch_arxiv():
     print(f"  -> Got {len(papers)} papers from arXiv")
     return papers
 
-# 2. المصدر الثاني: Europe PMC (PubMed)
+# 2. المصدر الثاني: Europe PMC (PubMed) (50 بحث)
 def fetch_europe_pmc():
     print("Fetching from Europe PMC (PubMed)...")
-    query = '("nanoparticles" OR "nanomaterials" OR "nanocomposites") AND ("green synthesis" OR "hydrothermal" OR "sol-gel" OR "biosynthesis")'
+    query = (
+        '("nanoparticles" OR "nanomaterials" OR "nanocomposites" OR "nanofibers" OR "nanocrystals" OR "nanotubes") '
+        'AND ("green synthesis" OR "hydrothermal" OR "sol-gel" OR "biosynthesis" OR "co-precipitation" OR "electrospinning")'
+    )
     url = (
         f'https://www.ebi.ac.uk/europepmc/webservices/rest/search?query={urllib.parse.quote(query)}'
-        '&format=json&pageSize=25&sort=P_PDATE_D%20desc'
+        '&format=json&pageSize=50&sort=P_PDATE_D%20desc'
     )
     data = fetch_url(url)
     if not data:
@@ -228,13 +232,13 @@ def fetch_europe_pmc():
     print(f"  -> Got {len(papers)} papers from Europe PMC")
     return papers
 
-# 3. المصدر الثالث: OpenAlex (Nature, ACS, Elsevier, Springer, إلخ)
+# 3. المصدر الثالث: OpenAlex (50 بحث)
 def fetch_openalex():
     print("Fetching from OpenAlex...")
-    search = 'nanoparticles synthesis hydrothermal sol-gel green synthesis'
+    search = 'nanoparticles nanomaterials nanocomposites nanofibers nanotubes synthesis'
     url = (
         f'https://api.openalex.org/works?search={urllib.parse.quote(search)}'
-        '&sort=publication_date:desc&per-page=25'
+        '&sort=publication_date:desc&per-page=50'
     )
     data = fetch_url(url)
     if not data:
