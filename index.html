@@ -852,7 +852,7 @@
         const data = await res.json();
         const rawPapers = data.papers || data || [];
         allPapers = rawPapers
-          .filter(p => (p.summary || '').trim().length >= 300) // إخفاء الملخصات القصيرة جداً في العرض أيضاً
+          .filter(p => (p.summary || '').trim().length >= 250) // إخفاء الملخصات القصيرة جداً في العرض أيضاً
           .map(p => {
             const text = `${p.title || ''} ${p.summary || ''}`;
             return {
