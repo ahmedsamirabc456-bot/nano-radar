@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-27 00:50 UTC",
-  "total_papers": 61,
+  "last_updated": "2026-12-27 01:10 UTC",
+  "total_papers": 136,
   "papers": [
+    {
+      "title": "Graphene-Derived Nanomaterials for Wastewater Treatment: Bridging Laboratory Performance and Practical Feasibility",
+      "summary": "Rapid industrialization and urbanization have increased the discharge of complex pollutants into aquatic systems, posing significant environmental and public health challenges. Conventional wastewater treatment technologies often fail to remove trace contaminants such as pharmaceuticals, heavy metals, and emerging organic compounds. Graphene-based materials, including graphene oxide, reduced graphene oxide, and graphene quantum dots, have emerged as promising candidates due to their high surface area, tunable surface chemistry, mechanical robustness, and unique electronic properties, enabling diverse removal mechanisms such as adsorption, catalysis, and membrane filtration. Laboratory studies have shown that these materials can achieve superior pollutant removal efficiencies; however, their large-scale implementation remains limited, highlighting the gap between laboratory performance and industrial feasibility. This review provides a structured assessment of graphene-based materials for wastewater treatment. Following PRISMA guidelines, a systematic literature review covering 2010–2024 was conducted, with emphasis on the latest 2025 studies addressing techno-economic and industrial feasibility. The review examines the types of graphene materials, their physicochemical properties, and functionalization strategies, followed by critical evaluation of their applications in removing various contaminants. Key research gaps, including aggregation, fouling, regeneration loss, toxicity, and lack of standardized protocols, are discussed. The techno-economic and industrial feasibility section analyzes production costs, scalability, energy requirements, and lifecycle considerations. Finally, future perspectives on AI-guided material design, smart membranes, and regulatory frameworks are outlined to bridge the gap between laboratory innovation and practical development.",
+      "published": "2027-06-30",
+      "link": "https://doi.org/10.52293/wes.1206.1114",
+      "pdf_link": "https://www.journalwes.com/article_240742_f734e755f3a5aa0203085be6a0b85163.pdf",
+      "source": "OpenAlex (Water and Environmental Sustainability)",
+      "methods": [
+        "SEM / TEM",
+        "BET"
+      ],
+      "materials": [
+        "Graphene",
+        "Quantum Dots"
+      ],
+      "applications": [
+        "Water Treatment"
+      ]
+    },
     {
       "title": "A comprehensive review of nanomaterials: Their synthesis, properties and applications",
       "summary": "Nanotechnology operates at the intersection of chemistry, physics, biology, and engineering, exploiting unique chemical and physical properties that emerge when materials are restricted to the nanoscale ( ). This review presents an integrative framework unifying the dimensional classification, synthetic strategies, characterization workflows, and application domains of nanostructures. We categorize nanomaterials by spatial confinement into zero-dimensional (0D), one-dimensional (1D), two-dimensional (2D), and three-dimensional (3D) architectures, alongside their chemical groupings across carbon-based, metallic, metal-oxide, semiconductor, and hybrid systems. Synthetic methodologies are critically evaluated across top-down physical breakdown, bottom-up chemical assembly, radiation-induced processing, biological/green routes, sonochemical/photochemical methods, and hybrid processing, emphasizing reaction mechanics, yield, and scale-up constraints. Furthermore, we establish a multi-technique characterization workflow mapping techniques directly to structural, electronic, optical, vibrational, and thermal properties. Finally, we discuss key performance parameters across biomedical, electronic, energy, environmental, and industrial sectors while addressing safety protocols, environmental fate, ecotoxicity, and industrial commercialization bottlenecks.",
@@ -18,6 +37,206 @@
       "applications": [
         "Drug Delivery",
         "Catalysis"
+      ]
+    },
+    {
+      "title": "VAR fabric chemically anchored onto covalently multi-modified carbon nanotubes with improved ultraviolet-shielding and antibacterial properties",
+      "summary": "In this study, we functionalized multi-walled carbon nanotubes (MWCNTs) using diazonium salts with three different components, each terminating in distinct amine-protected groups. This approach allows for selective deprotection and subsequent functionalization with target molecules. Specifically, after the first and second deprotection steps, the amines were coupled with benzotriazole and employed as nucleation centers for the growth of silver nanoparticles, respectively. The subsequent deprotected sites on multi-modified MWCNTs were able to react with VAR fabrics, specifically with the cellulose component. The resulting material is a hybrid in which all the target species are covalently bound, coating and interconnecting the VAR fibers. IR and Raman spectroscopy proved to be essential for understanding the chemical nature, while TEM and EDX revealed the morphology of the material. The resulting functionalized VAR fabric exhibits remarkable properties, including movement tracking, hydrophobicity, and preservation of the mechanical strength as well as thermal stability due to the presence of MWCNTs, UV shielding provided by benzotriazole, and antibacterial activity enhanced by silver nanoparticles. The ultimate strength and IR spectroscopy, employed as representative evaluation techniques, confirm the stability of the material for three years and after a washing cycle of 6 hours at 80 °C, while the retention of Ag nanoparticles was confirmed by SEM imaging. This modified VAR fabric is of great interest for the fabrication of textiles designed for harsh conditions, such as sports apparel, as it helps preserve the textile integrity and contributes to the protection of users through its multifunctional properties.",
+      "published": "2027-01-01",
+      "link": "https://doi.org/10.1039/d6nr03364d",
+      "pdf_link": "https://pubs.rsc.org/nr/article-pdf/doi/10.1039/D6NR03364D/15211214/d6nr03364d.pdf",
+      "source": "OpenAlex (Nanoscale)",
+      "methods": [
+        "SEM / TEM",
+        "Raman"
+      ],
+      "materials": [
+        "Silver NPs (Ag)",
+        "CNTs"
+      ],
+      "applications": [
+        "Antibacterial",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Immunological Interactions of Carbon Nanomaterials: Translational Perspectives in Oncology Drug Development",
+      "summary": "Immunotherapy has revolutionized cancer treatment by enabling the immune system to target malignant cells. However, many patients show limited responses due to tumour heterogeneity, immune evasion, and the immunosuppressive tumour microenvironment. To address these challenges, nanotechnology has emerged as a promising strategy to enhance immunotherapeutic efficacy. Among nanomaterials, carbon nanomaterials (CNMs), including carbon nanotubes, graphene oxide, and fullerenes, have gained attention because of their unique physicochemical properties, such as high surface area, structural versatility, and ease of functionalization. These materials can modulate immune responses by influencing antigen presentation, cytokine production, and immune cell activation, while also serving as effective carriers for immunomodulatory agents. This review examines the role of CNMs in cancer immunotherapy, focusing on their immunomodulatory mechanisms, therapeutic applications, and delivery strategies. Particular emphasis is placed on preclinical evidence supporting their ability to enhance antitumour immune responses. The review also discusses key challenges related to safety, toxicity, and regulatory approval that may affect clinical translation. Finally, emerging approaches, including surface functionalization and combination therapies, are highlighted as potential strategies to improve targeting, reduce adverse effects, and facilitate integration with current immunotherapy regimens.",
+      "published": "2027-01-01",
+      "link": "https://doi.org/10.32604/or.2026.082542",
+      "pdf_link": "https://www.techscience.com/or/online/detail/28163/pdf",
+      "source": "OpenAlex (Oncology Research Featuring Preclinical and Clinical Cancer Therapeutics)",
+      "methods": [
+        "SEM / TEM",
+        "BET"
+      ],
+      "materials": [
+        "Graphene",
+        "CNTs"
+      ],
+      "applications": [
+        "Drug Delivery",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "MnO2/Co3O4 COMPOSITE ELECTRODES FOR POTENTIAL SUPERCAPACITOR APPLICATIONS",
+      "summary": "As the global energy landscape shifts toward more sustainable and high-performance storage solutions, the development of next-generation supercapacitor electrodes has become increasingly critical. Addressing this demand, we developed a straightforward chemical co-precipitation method to synthesize manganese dioxide (MnO2) and cobalt oxide (Co3O4), incorporating a conductive carbon framework as a potential electrode material for supercapacitors. The resulting mixture was further combined with poly(3,4-ethylenedioxythiophene) (PEDOT) and deposited onto a nickel foam/graphene monolayer substrate to fabricate test electrodes. This method bypasses the complexity of multi-step fabrication and post-processing, offering a streamlined, scalable approach to building multifunctional hybrid electrodes. The resulting composite exhibits rapid ion transport and enhanced charge storage, while Energy-Dispersive X-ray spectroscopy (EDS) confirmed the successful incorporation of Mn and Co elements. Furthermore, X-ray diffraction (XRD) patterns indicated that the composite possesses an amorphous structure. Cyclic Voltammetry (CV) and Galvanic Charge/Discharge (GCD) measurements revealed excellent long-term cycling stability, indicating the viability of the fabricated composite for potential supercapacitor applications. Electrochemical Impedance Spectroscopy (EIS) was also performed to evaluate the internal resistance and charge-transfer properties, providing complementary insight into the electrode’s electrochemical behavior.",
+      "published": "2027-01-01",
+      "link": "https://doi.org/10.65382/2221-8688-2027-1-78-89",
+      "pdf_link": "https://chemprob.org/wp-content/uploads/2026/04/78-89.pdf",
+      "source": "OpenAlex (Chemical Problems)",
+      "methods": [
+        "Co-precipitation",
+        "XRD"
+      ],
+      "materials": [
+        "Graphene"
+      ],
+      "applications": [
+        "Batteries / Energy",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Analysis the Characteristics and Performance of Polyethersulfone-Carbon Nanotube Membranes Fabricated Using Electric Field Method for Water Filtration Applications",
+      "summary": "This study aims to address the effect of Carbon Nanotube (CNT) addition on the characteristics and performance of polyethersulfone (PES) membranes fabricated using the Electric Field method. Four PES membranes were fabricated with addition of CNT and denoted as SM0 (0% CNT), SM1 (0.5% CNT), SM2 (1% CNT), and SM3 (1.5% CNT). SEM observations showed average pore sizes of 0.62±0.12 μm to 0.82±0.18 μm, and AFM images showed the ability of CNTs to increase topographical complexity. The tensile test results indicated that addition of CNT increased the tensile strength of the membrane. The TGA and DTG test graphs showed that addition of CNT can increase the thermal resistance of the membrane. FTIR spectra were in agreement with characteristic PES functional groups. The XRD data showed that the amorphous nature remains dominant, indicating that this composite membrane successfully combines the mechanical strength and functional properties of CNTs without sacrificing the intrinsic pore structure of the PES polymer. Addition of CNT to the membrane increased its hydrophilicity, as evidenced by decrease in water contact angle on the membrane. Addition of CNT can also increase the membrane permeability, as indicated by an increase in the membrane permeability values in the range of 1 to 6 bar. In terms of durability, adding CNT to the membrane can increase its durability, meaning that membranes with added CNT can last longer than pure PES membranes.",
+      "published": "2027-01-01",
+      "link": "https://doi.org/10.5829/ije.2027.40.04a.12",
+      "pdf_link": "https://www.ije.ir/article_244201_723339f6d038eed47f07927db6f46a9d.pdf",
+      "source": "OpenAlex (International Journal of Engineering)",
+      "methods": [
+        "FTIR",
+        "XRD",
+        "SEM / TEM",
+        "TGA",
+        "AFM"
+      ],
+      "materials": [
+        "CNTs"
+      ],
+      "applications": [
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Diffusion driven charge storage in a defect engineered NiO/CoS 2 heterostructure",
+      "summary": "Developing rationally designed transition-metal heterostructures that simultaneously deliver high energy density, fast kinetics, and long-term cycling stability remains a major challenge for high-performance supercapacitors. Herein, NiO-modified CoS2 nanocomposites were constructed via a facile hydrothermal strategy to elucidate the role of NiO-induced defects and morphological enhancement in electrochemical charge storage. The incorporation of NiO nanoclusters not only effectively fragments the CoS2 spheroids into smaller subunits, increasing the accessible surface area and exposing abundant electroactive sites, but also creates a defect-introduced heterostructure that enhances conductivity and long-term stability. Electrochemical investigations demonstrate that the CoS2/NiO nanostructured electrode delivers a twofold improvement in specific capacitance, increasing from 218.6 to 537.4 F g-1 compared to CoS2 spheroids. In a symmetric two-electrode configuration, the device achieves an energy density of 33.8 Wh kg-1 at a power density of 450 W kg-1, retaining 95.34% of its initial capacitance after 5000 cycles and demonstrating its practical applicability by illuminating a red LED. The superior performance originates from the synergistic coupling between defect-rich CoS2 and NiO, which collectively promotes rapid interfacial charge transfer and structural stability. These findings highlight the CoS2/NiO heterostructure as a scalable and cost-effective electrode material with strong potential for high-performance energy-storage applications.",
+      "published": "2027-01-01",
+      "link": "https://doi.org/10.1039/d6na00334f",
+      "pdf_link": "https://pubs.rsc.org/na/article-pdf/doi/10.1039/D6NA00334F/15019131/d6na00334f.pdf",
+      "source": "OpenAlex (Nanoscale Advances)",
+      "methods": [
+        "Hydrothermal",
+        "BET"
+      ],
+      "materials": [],
+      "applications": [
+        "Batteries / Energy",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Translational nanotechnology for precision gene therapy delivery systems",
+      "summary": "Gene therapy is one of the breakthrough strategies for treating genetically acquired and complicated disorders owing to its potential in regulating the expression of genes precisely. Nevertheless, the success of any gene therapy will depend upon the development of a safe and efficient system for gene delivery. Nanotechnology has brought about great changes in the field of non-viral gene delivery systems by providing carriers that increase stability, facilitate cellular uptake, allow endosomal escape, and have tissue specificity without causing systemic toxicity. This review examines the basic concepts underlying the design of nanocarriers for the delivery of plasmid DNA, mRNA, siRNA, and the CRISPR-Cas genome editing system. The current review provides an overview of different viral and non-viral delivery platforms for plasmid DNA, mRNA, siRNA, and CRISPR-Cas genome editing systems. The discussion focuses on adenoviral, adeno-associated viral, lentiviral, retroviral, herpes simplex viral and virus-like particle delivery platforms, as well as non-viral nanocarriers. The review further highlights clinically validated examples, such as liposomal nanoparticles used for the delivery of RNA-based therapies and discusses some of the translational challenges that still exist in terms of transfection efficiency, long-term safety issues, manufacturability at a large scale, and regulatory acceptance. Finally, some of the latest trends in gene delivery, such as artificial intelligence-assisted nanoparticle design, smart multi-responsive nanoparticles, and personalized nanomedicine, have been outlined as the most important driving forces in developing the next generation of gene delivery technologies.",
+      "published": "2027-01-01",
+      "link": "https://doi.org/10.1039/d6na00727a",
+      "pdf_link": "https://pubs.rsc.org/na/article-pdf/doi/10.1039/D6NA00727A/15046385/d6na00727a.pdf",
+      "source": "OpenAlex (Nanoscale Advances)",
+      "methods": [
+        "SEM / TEM"
+      ],
+      "materials": [],
+      "applications": [
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "MXene-based composites: synthesis strategies, structure–properties relationship and emerging applications",
+      "summary": "MXenes have been developed as a versatile family of 2D transition metal carbides and nitrides, since their discovery in 2011, that possess metallic conductivity, a large specific surface area, tunable surface terminations, and strong M-C/M-N bonding. However, the utilization of them in the pristine state is limited due to restacking, poor flexibility and oxidative deterioration. The combination of MXenes with a second phase overcomes these constraints and leads to composites with significantly superior characteristics. This review explores the synthesis of MXenes, and fabrication, characteristics and applications of MXene/polymer, MXene/carbon and MXene/metal composites. First, the top-down etching approaches used to synthesize MXenes from MAX phases have been studied in terms of their merits and limitations. Then the principal fabrication techniques for each composite family have been covered and the resulting mechanical, thermal, electrical, and electrochemical properties of the fabricated composites. Additionally, the article emphasizes the performance of composites in energy storage, sensing, EMI shielding, water purification, and catalysis applications. Challenges specific to each composite family are discussed, followed by future directions covering the compositional space beyond Ti3C2T x , green and scalable synthesis, intrinsic oxidation resistance, and safety, end-of-life, and techno-economic assessment. With ongoing advancement, MXene composites possess considerable promise for transition from experimental research to real-world implementation.",
+      "published": "2027-01-01",
+      "link": "https://doi.org/10.1039/d6ra08782e",
+      "pdf_link": "https://doi.org/10.1039/d6ra08782e",
+      "source": "OpenAlex (RSC Advances)",
+      "methods": [
+        "BET"
+      ],
+      "materials": [
+        "MXene"
+      ],
+      "applications": [
+        "Gas Sensors",
+        "Batteries / Energy",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Graphitic carbon nitride-based biohybrids for semi-artificial photosynthesis: Interfacial engineering and applications",
+      "summary": "Semi-artificial photosynthetic systems (SAPSs), integrating semiconductor photocatalysts with biological components, have emerged as promising platforms for sustainable solar-to-chemical conversion by coupling efficient light harvesting with biological catalytic specificity. Among various photocatalysts, graphitic carbon nitride (g-C3N4) has attracted increasing attention owing to its visible-light responsiveness, tunable electronic structure, metal-free nature, and excellent biocompatibility, making it an ideal platform for constructing abiotic-biotic hybrid systems. Despite rapid advances in g-C3N4-based SAPSs, a unified understanding of how abiotic-biotic interfaces govern electron transfer, biological coupling, and system stability remains lacking. This review provides an interface-centered perspective on the development of g-C3N4-based SAPSs. Particular emphasis is placed on electronic-structure modulation, surface-site engineering, abiotic-biotic interface construction, and interfacial electron-transfer regulation, together with their interactions with biomolecules, enzymes, microorganisms, and photoelectrode architectures. We further summarize emerging applications in solar fuel production, environmental remediation, and selective chemical synthesis under a unified electron-transfer framework. Finally, we critically evaluate current bottlenecks, including instability, inefficient electron delivery, and limited scalability, while outlining future directions that encompass intelligent materials design, AI-assisted optimization, synthetic biology, and reactor engineering. Altogether, this review offers useful guidance on next-generation g-C3N4-based SAPSs for addressing global energy and environmental challenges in the future.",
+      "published": "2027-01-01",
+      "link": "https://doi.org/10.59717/j.tims.2027.100256",
+      "pdf_link": "https://www.the-innovation.org/data/article/materials/preview/pdf/TIMS-2026-0045.pdf",
+      "source": "OpenAlex (The Innovation Materials)",
+      "methods": [
+        "SEM / TEM"
+      ],
+      "materials": [],
+      "applications": [
+        "Photocatalysis",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Recent advances in nanomaterial-based flexible sensors for sports health monitoring",
+      "summary": "With the rapid development of smart wearable devices and personalized health management technologies, continuous and noninvasive monitoring of human movement and physiological health status has become an important research focus. Owing to their excellent stretchability, conformal contact with the skin, and sensitive signal transduction capabilities, flexible sensors have shown considerable potential for sports health monitoring. In particular, the unique electrical, mechanical, and interfacial properties of nanomaterials provide new opportunities to enhance the sensitivity, stability, and multifunctional integration of flexible sensing systems. This review systematically summarizes recent advances in nanomaterial-based flexible sensors for sports health monitoring. First, the roles of carbon-based nanomaterials, two-dimensional nanomaterials, and nanocomposites in the design and construction of flexible sensors are discussed. Subsequently, recent applications are reviewed with emphasis on three major categories of sports health information: kinematic and mechanical signals, physiological and electrophysiological signals, and biochemical and metabolic signals. Representative monitoring targets include body movement, joint motion, electrocardiography, electromyography, heart rate, respiration, body temperature, and sweat metabolites. In addition, the key challenges associated with long-term stability, multimodal data integration, intelligent signal analysis, biosafety assessment, and scalable manufacturing are critically discussed, together with future research directions. With the continued convergence of advanced nanomaterial design, flexible electronics manufacturing, artificial intelligence, and wireless self-powered technologies, nanomaterial-based flexible sensors are expected to enable more continuous, intelligent, and personalized sports health monitoring, providing important technological support for smart sports equipment, rehabilitation medicine, and digital health management.",
+      "published": "2027-01-01",
+      "link": "https://doi.org/10.1039/d6na00943c",
+      "pdf_link": "https://pubs.rsc.org/na/article-pdf/doi/10.1039/D6NA00943C/15180545/d6na00943c.pdf",
+      "source": "OpenAlex (Nanoscale Advances)",
+      "methods": [
+        "SEM / TEM"
+      ],
+      "materials": [],
+      "applications": [
+        "Gas Sensors",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "A multifunctional biomimetic scaffold Co-loaded with MXene–MgO and a thermostable fibroblast growth factor for photothermal-assisted healing of infected skin wounds",
+      "summary": "Due to the emergence of drug-resistant bacteria and the persistent inflammatory imbalance, the clinical treatment of infected skin wounds remains a formidable challenge. To solve this problem, we constructed a multifunctional biomimetic scaffold, which consists of a nanofiber/hydrogel (FH) composite loaded with Ti3C2-magnesium oxide (MXene-MgO) nanocomposite materials and a thermally stable fibroblast growth factor variant (MUT-2). In this well-designed system, the electrospun nanofibers replicate the fibrous topological structure of the natural extracellular matrix. Meanwhile, the hydrogel matrix maintains a moist microenvironment and functions as a sustained-release reservoir for MUT-2. MXene-MgO can endow the scaffold material with strong photothermal conversion capability. Meanwhile, the released Mg ions can promote angiogenesis and participate in immune regulation. The thermally stable MUT-2 can maintain its biological activity throughout the near-infrared-triggered photothermal therapy process, thereby achieving a synergistic effect between the photothermal antibacterial therapy and growth factor-driven tissue regeneration. In vitro evaluations have shown that this biomimetic scaffold (FH/M-MgO/MUT-2) produces obvious temperature elevation under near-infrared irradiation and exhibits strong broad-spectrum bactericidal activity and good cell compatibility. The FH/M-MgO/MUT-2 scaffold can significantly enhance cell activity and promote the transformation of macrophages into the reparative M2 phenotype. In an infected rat wound model, compared with the control groups, the FH/M-MgO/MUT-2 biomimetic scaffold combined with photothermal therapy significantly promoted the rate of wound closure, reduced the inflammatory response of the tissue, and accelerated tissue regeneration and angiogenesis. Overall, this work presents a transformable multi-modal strategy that simultaneously addresses issues such as bacterial eradication, inflammation resolution, angiogenesis, and structural regeneration, thereby constituting a highly promising clinical solution for infected skin wound management.",
+      "published": "2027-01-01",
+      "link": "https://doi.org/10.1039/d6ra08472a",
+      "pdf_link": "https://doi.org/10.1039/d6ra08472a",
+      "source": "OpenAlex (RSC Advances)",
+      "methods": [
+        "Electrospinning",
+        "SEM / TEM",
+        "BET"
+      ],
+      "materials": [
+        "MXene"
+      ],
+      "applications": [
+        "Antibacterial",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "From Molecular Recognition to Antibacterial Function: Unraveling the Structure-Interfacial Property Relationships in Electrospun Poly(vinyl alcohol)-Graphene Oxide Nanofibers",
+      "summary": "Understanding how interfacial interactions govern the performance of graphene-based polymer nanocomposites remains a critical challenge for rationally designing antimicrobial materials. In this work, electrospun poly(vinyl alcohol) (PVOH)graphene oxide (GO) nanofibers...",
+      "published": "2027-01-01",
+      "link": "https://doi.org/10.1039/d6ma01515h",
+      "pdf_link": "https://pubs.rsc.org/ma/article-pdf/doi/10.1039/D6MA01515H/15267397/d6ma01515h.pdf",
+      "source": "OpenAlex (Materials Advances)",
+      "methods": [
+        "Electrospinning"
+      ],
+      "materials": [
+        "Graphene"
+      ],
+      "applications": [
+        "Antibacterial"
       ]
     },
     {
@@ -202,6 +421,140 @@
       ]
     },
     {
+      "title": "Predictive Modeling of Material Properties Using Nanotechnology and Artificial Intelligence Techniques",
+      "summary": "Accurate prediction of material properties is essential for accelerating the development of advancedengineering materials, particularly those incorporating nanoscale features. Traditional experimentaland physics-based modeling approaches, while reliable, are often limited by high computational costand the complexity of capturing nonlinear nanoscale interactions. This study presents an integratedpredictive modeling framework that combines nanotechnology-derived material descriptors withartificial intelligence techniques to estimate key material properties. Nanoscale parameters such asparticle size, volume fraction, and structural characteristics are used as inputs to train machine learningmodels capable of learning complex structure–property relationships. The performance of AI-basedmodels is evaluated and compared with conventional empirical and physics-based approaches. Resultsdemonstrate that the artificial intelligence–driven framework achieves higher prediction accuracy andsignificantly reduced computational effort while maintaining consistency with experimental observations. The proposed approach highlights the potential of combining nanotechnology and artificial intelligenceto support efficient material design and optimization in advanced engineering applications.",
+      "published": "2026-12-30",
+      "link": "https://doi.org/10.33425/3066-1226.1194",
+      "pdf_link": "https://sciencexcel.com/articles/VriKckDziSByRjmwS5RcK8qvYuSql1zKQtPrhBuu.pdf",
+      "source": "OpenAlex (Global Journal of Engineering Innovations and Interdisciplinary Research)",
+      "methods": [
+        "Nanomaterials Synthesis"
+      ],
+      "materials": [],
+      "applications": [
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Novel approaches to enhance electrical conductivity of nanoscale PEDOT: PSS layers",
+      "summary": "This investigation expands on our earlier work to increase PEDOT:PSS (P-S) electrical conductivity. We explore a variety of methods, such as the use of mono- and multi-atomic layer graphene, the deposition of multiple P-S layers, doping with metal nanoparticles (Ag and Cu), and acid treatment. According to our research, P-S multilayers can be optimally deposited and treated with nitric acid to get better outcomes than those obtained using graphene and metal nanoparticles. When compared to the employment of graphene layers and metal nanoparticles, this optimized method not only improves the electrical conductivity of P-S but also has benefits in terms of cost-effectiveness, greater stability, and decreased mistakes. To achieve these results, optimization parameters including etching time, etchant concentration, and spin speed are essential. In comparison to single-layer P-S of the same thickness, the optimized multilaminar P-S treated with nitric acid results in a significant drop in sheet resistance from over 1 MΩ/sq to 6.85 Ω/sq, which translates to electrical conductivity of 0.17 S/cm to 15,701 S/cm, respectively. In order to reduce dependability problems brought on by environmental factors, we also manage lamina aging.",
+      "published": "2026-12-25",
+      "link": "https://doi.org/10.62184/in.jin010420261",
+      "pdf_link": "https://www.sciparkpub.com/articles/80469_1768477899.pdf",
+      "source": "OpenAlex (Integrated Nano)",
+      "methods": [
+        "BET"
+      ],
+      "materials": [
+        "Graphene"
+      ],
+      "applications": []
+    },
+    {
+      "title": "Recent advances in nanomaterials: Synthesis, properties, and applications",
+      "summary": "Nanomaterials, defined by at least one dimension below 100 nanometres, have emerged as a transformative class of materials due to their unique size-dependent properties. From medicine and energy to electronics and environmental remediation, nanomaterials are enabling breakthroughs across disciplines. This review highlights recent developments in nanomaterial synthesis, examines their distinctive properties, and explores diverse applications. Challenges related to toxicity, scalability, and regulatory frameworks are also discussed, with a forward-looking view on future directions.",
+      "published": "2026-12-25",
+      "link": "https://doi.org/10.62184/in.jin010420262",
+      "pdf_link": "https://www.sciparkpub.com/articles/40165_1769087904.pdf",
+      "source": "OpenAlex (Integrated Nano)",
+      "methods": [
+        "Nanomaterials Synthesis"
+      ],
+      "materials": [],
+      "applications": []
+    },
+    {
+      "title": "Mechanistic insights into magnetic hydrogel-mediated osteogenesis: A systematic review",
+      "summary": "Background Bone regeneration remains a major clinical challenge in the context of aging, trauma, and orthopedic disorders. Although hydrogels are widely used in bone tissue engineering because of their high-water content and excellent biocompatibility, conventional hydrogels mainly provide static biochemical and mechanical cues, limiting dynamic regulation of the osteogenic microenvironment during bone healing. The incorporation of magnetic nanoparticles into hydrogel systems has enabled the development of magnetic hydrogels with remote responsiveness and controllability, making them promising smart biomaterials for bone regeneration. However, the mechanistic principles underlying how magnetic hydrogels regulate osteogenesis remain insufficiently defined. Objective This systematic review aims to establish a mechanistic framework for understanding magnetic hydrogel-mediated osteogenic regulation by integrating advances in material design, magnetic responsiveness, and biological mechanisms. Methods A systematic literature search was conducted in PubMed, Embase, and Web of Science from inception to Mar 25, 2026. Studies written in English, available in full text, and investigated the effects of the material system on osteogenesis with hydrogel-based primary material system incorporated magnetic components were included. Two independent reviewers screened and selected the eligible studies. Results A total of 22 studies were included from an initial pool of 338 articles identified across PubMed (97), Embase (157), and Web of Science (84). Among them, the osteogenic regulatory effects of magnetic hydrogels were mainly categorized into four mechanistic pathways: magnetic targeting and localization, magnetic component- or field-mediated stiffness, magneto-mechanical stimulation, and magnetothermal regulation. These mechanisms collectively demonstrate that magnetic hydrogels extend beyond conventional scaffold functions by enabling dynamic regulation of the osteogenic niche through remotely controlled physical cues. Conclusion This review systematically summarizes the significant potential of magnetic hydrogels in osteogenic regulation. Compared with conventional hydrogel systems, the incorporation of magnetic particles endows magnetic hydrogels with magnetic responsiveness, tunable mechanical properties, and remote dynamic controllability, thereby substantially expanding their application boundaries in bone regeneration. Future studies should prioritize the optimization of magnetic field parameters to achieve the most effective intervention strategies for different stages of bone repair.",
+      "published": "2026-12-25",
+      "link": "https://doi.org/10.1016/j.reth.2026.101239",
+      "pdf_link": "https://www.sciencedirect.com/science/article/pii/S235232042600180X/pdf",
+      "source": "OpenAlex (Regenerative Therapy)",
+      "methods": [
+        "SEM / TEM"
+      ],
+      "materials": [],
+      "applications": [
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Waste-derived supercapacitor electrode materials: carbonaceous materials and transition metal compounds",
+      "summary": "As the world develops, energy demand is constantly increasing, and energy production from various sources, including renewable energy, is also rising to meet this demand. Additionally, another important issue is the ability to transfer the energy produced by these energy sources globally and to use it as an energy source in portable systems. At this point, energy storage systems play a significant role. Amongst energy storage systems, supercapacitors (SCs) hold significant potential, and continuous research facilitates in improving their performance. Additionally, the efficient and sustainable use of the world's resources is another important issue. Sustainable resource management is one of the fundamental issues that need to be addressed for the future in terms of the economy, the environment, and the ecosystem through the recycling of solid wastes. In this context, the use of products obtained from recycling of industrial, battery, and bio-wastes in innovative energy storage systems such as SCs is a very valuable approach. This study critically summarizes and discusses recent advances in the utilization of recycled waste-derived materials, including industrial, battery, and bio-wastes, as sustainable and high-performance electrode materials for supercapacitor applications.",
+      "published": "2026-12-24",
+      "link": "https://doi.org/10.1088/1361-6528/aece04",
+      "pdf_link": "https://iopscience.iop.org/article/10.1088/1361-6528/aece04/pdf",
+      "source": "OpenAlex (Nanotechnology)",
+      "methods": [
+        "SEM / TEM"
+      ],
+      "materials": [],
+      "applications": [
+        "Batteries / Energy",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Cement-matrix composite electrodes integrated with graphite and polyaniline for enhanced supercapacitor performance",
+      "summary": "This study reports the fabrication of a supercapacitor electrode based on a cement-graphite-polyaniline (CGP) composite coated onto stainless steel substrates. The composite integrates the chemical stability of cement, the electrical conductivity of graphite, and the reversible redox activity of polyaniline to establish an interconnected charge-transport network within a cementitious matrix. Structural and physicochemical analyses confirm the successful integration of all components: XRD revealed the presence of crystalline cement clinker phases coexisting with graphite domains, while Fourier-transform infrared spectroscopy (FTIR) confirmed characteristic vibrational features of polyaniline alongside inherent cement oxide and carbonate functionalities, and thermogravimetric analysis (TGA) demonstrated thermal stability up to 700°C. Scanning electron microscopy (SEM) and Brunauer-Emmett-Teller (BET) analysis revealed a porous, interconnected microstructure with an enhanced surface area, thereby facilitating ion diffusion and electron transport. X-ray photoelectron spectroscopy (XPS) confirmed the progressive surface modification within the composite. The appearance of nitrogen functionality, together with the progressive intensification of carbon and sulfur signals, validated the chemical integration of the conductive PANI-graphite network, establishing strong interfacial interactions essential for enhanced charge storage. Electrochemical characterisation was carried out in a three-electrode configuration using 0.1 M Na₂SO₄ and a two-electrode configuration using 1 M Na₂SO₄. The assembled symmetric supercapacitor delivered a specific capacitance of 33 F g⁻¹ from galvanostatic charge-discharge (GCD), corresponding to an energy density of 1.43 W h kg⁻¹ and a power density of 31.7 W kg⁻¹ at 0.2 mA g⁻¹. These results demonstrate the potential of cement-based composites as cost-effective and scalable electrode materials, opening new avenues for energy-storing construction components in smart and sustainable infrastructure.",
+      "published": "2026-12-24",
+      "link": "https://doi.org/10.1088/2053-1591/aed332",
+      "pdf_link": "https://iopscience.iop.org/article/10.1088/2053-1591/aed332/pdf",
+      "source": "OpenAlex (Materials Research Express)",
+      "methods": [
+        "FTIR",
+        "XRD",
+        "SEM / TEM",
+        "XPS",
+        "TGA",
+        "BET"
+      ],
+      "materials": [],
+      "applications": [
+        "Batteries / Energy",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Femtosecond Laser-Induced Fluorescence Detection of Cancer Antigen 15-3 in Standard Solutions: A Proof-of-Concept Study Using Four-Parameter Logistic Calibration",
+      "summary": "The carbohydrate antigen 15 − 3 (CA 15 − 3) serves as a serum biomarker extensively utilized in breast cancer, primarily for tracking disease advancement, evaluating therapeutic response, and identifying recurrence or metastasis. Fluorescence techniques, like laser-induced fluorescence (LIF), have high sensitivity and are appealing for point-of-care diagnostics, with specificity in intricate samples attainable through the integration of recognition components. LIF, a technique, is being explored for its potential in detecting tumor biomarkers, with potential for future application to clinical samples.. In the current study, LIF spectra of CA15-3 tumor biomarker were recorded using a femtosecond laser light over an excitation range of 360–420 nm. The highest fluorescence intensity was observed at 360 nm, yielding an emission peak centered at 489 nm. At this optimal excitation wavelength, a series of CA15-3 concentrations were analyzed, revealing a concentration-dependent variation in fluorescence peak intensity. A nonlinear four-parameter logistic (4PL) model, together with the limit of detection (LOD), was applied to fluorescence peak intensity data at various concentrations to determine the analytical sensitivity of fluorescence-based CA15-3 detection. The results showed that the lowest concentration was around 12.75 U/mL, this is beneath the often employed threshold of 30 U/mL for CA15-3. The technique demonstrated a quantifiable, concentration-dependent reaction within the therapeutically pertinent spectrum of 0–120 U/mL. These results establish a foundation for more research on selectivity and serum samples, which will elucidate the approach's potential for clinical use.",
+      "published": "2026-12-24",
+      "link": "https://doi.org/10.21203/rs.3.rs-11986580/v1",
+      "pdf_link": "https://www.researchsquare.com/article/rs-11986580/v1.pdf?c=1798127991000",
+      "source": "OpenAlex (Research Square)",
+      "methods": [
+        "Nanomaterials Synthesis"
+      ],
+      "materials": [],
+      "applications": [
+        "Drug Delivery",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Novel Sustainable Al2O3/TiO2/ZnO Nanocomposite Synthesized via Adansonia digitata L. (Baobab) Fruit Pulp Extract Assisted by Microwave Hydrothermal Method as an Efficient Adsorbent for Antibiotic Removal",
+      "summary": "In this research, the adsorption of ciprofloxacin (CIP) and metronidazole (MNZ) was explored using a novel Al2O3/TiO2/ZnO nanocomposite synthesized using baobab fruit pulp extract aided by the microwave hydrothermal method. The nanocomposite was characterized by nitrogen adsorption–desorption, field-emission scanning electron microscopy (FESEM), X-ray diffraction (XRD), Fourier transform infrared spectroscopy (FT-IR), energy-dispersive X-ray spectroscopy (EDS), and thermogravimetric analysis (TGA). XRD results confirmed the crystallinity and purity of the nanocomposite. FESEM images exhibited a mixture of different particle shapes, namely spherical, rod, and cluster particles. Under the optimized conditions (catalyst = 0.08 g, initial concentration = 10 mg/L, pH = 5.0 and 7.0, and t = 24 h), the Al2O3/TiO2/ZnO nanocomposite catalyst exhibited significant adsorption efficiency, achieving 97% and 93% removal efficiency for ciprofloxacin (CIP) and metronidazole (MNZ), respectively. Additionally, the adsorption kinetics were studied experimentally. The adsorption process results confirmed a good fit to the pseudo-second-order kinetic model. Moreover, the stability and reusability of the Al2O3/TiO2/ZnO nanocomposite adsorbent were examined, and it still possessed good removal efficiency (89%) for CIP and (82%) for MNZ even after five cycles. Finally, the as-synthesized Al2O3/TiO2/ZnO nanocomposite might be an effective adsorbent for the removal of antibiotics from contaminated solutions.",
+      "published": "2026-12-24",
+      "link": "https://doi.org/10.3390/ijms0004745155",
+      "pdf_link": "https://www.mdpi.com/1422-0067/28/1/122/pdf",
+      "source": "OpenAlex (International Journal of Molecular Sciences)",
+      "methods": [
+        "Hydrothermal",
+        "FTIR",
+        "XRD",
+        "SEM / TEM",
+        "TGA"
+      ],
+      "materials": [
+        "ZnO",
+        "TiO2"
+      ],
+      "applications": [
+        "Water Treatment",
+        "Catalysis"
+      ]
+    },
+    {
       "title": "Preparation and sintering behavior of ultra-low temperature sinterable Ag nanoparticles",
       "summary": "Low temperature sintering technology is becoming a key enabler for materials processing and advanced packaging, and its multiple low temperature densification mechanisms are delivering significant performance improvements and process innovations in the metallurgy, ceramics, and semiconductor industries. In this study, we employed the hydrothermal reduction method to reduce the silver carboxylate precursors with alkanolamine. Ag nanoparticles were synthesized with in-situ encapsulation of carboxylic acids, and a series of Ag nanoparticles with an average particle size ranging from 34.25 to 56.70 nm were obtained. The results showed that as the chain length of the carboxyl groups increased, the growth of Ag nanoparticles was inhibited, resulting in a gradual decrease in particle size. Subsequently, an ultra-low-temperature sintering printing paste was prepared, and conductive thin films with a volume resistivity as low as 7.14 micro-ohm-cm were achieved at 140 degrees Celsius. Moreover, the sintering behaviors and evolution process of Ag nanoparticles were studied. On the basis of scanning electron microscopy (SEM), simultaneous thermal analysis (STA), thickness and resistance measurement methods, we further revealed that the evolution of the microstructure was strongly correlated with variations in macroscopic physical properties, including mass, heat flow, thickness and volume resistivity.",
       "published": "2026-12-23",
@@ -213,6 +566,451 @@
         "SEM / TEM"
       ],
       "materials": [],
+      "applications": [
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Enhancing UV Photodetection and UV-Assisted CO2 Sensing Using Au Nanoparticle Polymorphic TiO2 Heterostructure",
+      "summary": "The detection of ultraviolet (UV) radiation and greenhouse gases such as carbon dioxide (CO2) has attracted increasing research interest in recent years due to climate change and industrial development. The increasing concentration of CO2 in the atmosphere is a major driver of global climate change and may indirectly contribute to increased exposure of the Earth’s surface to harmful UV radiation. In this context, this study proposes a novel approach to sensor development based on hydrothermally synthesized titanium dioxide (TiO2) nanoparticles. A high-performance UV photodetector and a UV-assisted CO2 gas sensor were fabricated using a cost-effective spin-coating method on gold interdigitated electrodes on ceramic substrates. A heterostructure based on TiO2-Au nanoparticles (TiO2-AuNPs) significantly enhances UV sensitivity, responsivity, and detectivity while reducing response and recovery times. The UV-assisted CO2 sensing results further confirm the beneficial role of AuNPs. The TiO2/AuNP junction significantly enhanced the photoelectric and sensing performance of TiO2, with UV photodetection sensitivity exceeding 170 at 1 V under optical power density of 28 mW cm−2 at 365 nm and UV-assisted CO2 sensitivity increasing more than twofold at 1 V, while also providing faster response and recovery kinetics. Moreover, this study highlights both the advantages and challenges associated with polymorphic TiO2/Au junction-based materials, contributing to a better understanding of sensing mechanisms and opening new perspectives in sensor development.",
+      "published": "2026-12-23",
+      "link": "https://doi.org/10.3390/app0004744934",
+      "pdf_link": "https://www.mdpi.com/2076-3417/17/1/59/pdf",
+      "source": "OpenAlex (Applied Sciences)",
+      "methods": [
+        "Hydrothermal",
+        "BET"
+      ],
+      "materials": [
+        "TiO2",
+        "Gold NPs (Au)"
+      ],
+      "applications": [
+        "Gas Sensors",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Radiation-enhanced quartz crystal microbalance for real-time heavy metal recovery and in situ monitoring of living cell alterations",
+      "summary": "A gold-coated quartz crystal microbalance (QCM) sensor was used for real-time monitoring of aqueous lead chloride (PbCl 2 ) and epithelial-cell suspensions under gamma irradiation. A cesium-137 (Cs-137) source was used to investigate the possible radiolytic reduction of Pb 2+ and deposition of reduced lead species on the sensor surface. At the end of irradiation, the frequency shift of the PbCl 2 solution was −50.795 Hz and reached −163.432 Hz after a further 30 min. Deionized water showed both positive and negative frequency shifts. Ultraviolet–visible (UV–Vis) spectra showed an increase in short-wavelength absorbance after irradiation. X-ray photoelectron spectroscopy (XPS) revealed shifts of the Pb 4f peaks toward lower binding energies, while X-ray diffraction (XRD) showed changes in peak intensity. These results are consistent with a possible change in lead speciation but do not establish the formation or quantity of metallic Pb. The epithelial-cell suspension also exhibited negative frequency shifts, which may arise from changes in cell adhesion, viscoelastic coupling and liquid loading. The QCM measurements provide a means of examining the interfacial response of these samples during irradiation.",
+      "published": "2026-12-23",
+      "link": "https://doi.org/10.1016/j.jrras.2026.102885",
+      "pdf_link": "https://www.sciencedirect.com/science/article/pii/S1687850726007284/pdf",
+      "source": "OpenAlex (Journal of Radiation Research and Applied Sciences)",
+      "methods": [
+        "XRD",
+        "UV-Vis",
+        "XPS"
+      ],
+      "materials": [],
+      "applications": [
+        "Water Treatment",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Sn-based lead-free solders: alloy selection and property-targeted modification methods",
+      "summary": "Sn-based lead-free solders must balance assembly temperature, wetting, mechanical compliance, interfacial stability and service reliability. This review compares Sn-Cu, Sn-Ag, Sn-Bi, Sn-In, Sn-Zn and Sn-Ag-Cu alloys and examines the mechanisms and trade-offs of modification strategies targeting specific properties. An application-based selection framework connects thermal-budget constraints and dominant failure modes to candidate alloy families, modification priorities and validation requirements. Low-cost Sn-Cu and established Sn-Ag-Cu formulations provide starting points for conventional assembly. Sn-Bi and Sn-In accommodate lower thermal budgets but face different constraints in brittleness, creep and cost. Sn-Zn alloys require coordinated control of oxidation, flux chemistry and interfacial reactions. The discussion of cross-scale reliability covers Cu 3 Sn-associated voiding, β-Sn crystallographic anisotropy, electromigration, thermomigration, whisker formation and mixed-alloy joints. The framework distinguishes bulk-alloy screening from joint-level evidence and laboratory improvements from manufacturing qualification. It offers conditional selection pathways rather than a universal ranking, because substrate finish, joint geometry, reflow history and test conditions can change the preferred composition.",
+      "published": "2026-12-23",
+      "link": "https://doi.org/10.1016/j.jmrt.2026.12.208",
+      "pdf_link": "https://www.sciencedirect.com/science/article/pii/S2238785426034812/pdf",
+      "source": "OpenAlex (Journal of Materials Research and Technology)",
+      "methods": [
+        "SEM / TEM"
+      ],
+      "materials": [],
+      "applications": [
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Chitosan-functionalized zerovalent iron/zinc oxide as a carrier for cellulase immobilization and application in cellulosic biomass conversion",
+      "summary": "Introduction Enzyme immobilization has been suggested as a desirable strategy to offset the limits of single-use and rapid loss of activity as a sustainable and ecologically friendly alternative to standard chemical catalysis. The present study presents the investigation of a chitosan-functionalized zerovalent iron/zinc oxide (CS/nZVI/ZnO) magnetic nanocomposite for cellulase immobilization, a crucial enzyme for biomass valorization. Methods The nanocomposite was synthesized via a green synthetic route employing Melia azedarach leaf extract as a stabilizing and reducing agent, and cellulase (Cellic CTec2) was covalently immobilized on the chitosan-functionalized nanocomposite surface by glutaraldehyde cross-linking. Free and immobilized cellulase were compared for activity, optimum pH and temperature, storage stability, reusability over five cycles of carboxymethyl cellulose (CMC) hydrolysis, and saccharification of alkali-pretreated rice straw. Results The protein binding efficiency was 75.92% ± 1.05%, corresponding to a loading of 0.85 mg protein g -1 support. The immobilized enzyme retained 53.2%, 40.3% and 31.5% of the filter paper, β-glucosidase and carboxymethyl cellulase (CMCase) activities of the free enzyme, respectively. Immobilization raised the optimum temperature from 50 °C to 60 °C. At 80 °C, the immobilized cellulase retained 65.3% of its activity, compared with 30.4% for the free enzyme. Both forms had an optimum pH of 5.0, and the immobilized enzyme kept more of its activity at pH values on either side of the optimum. The immobilized preparation retained 64.1% of its initial activity after 30 days of storage at 4 °C, and 37.1% after five consecutive CMC hydrolysis cycles with magnetic recovery between cycles. In 24 h it released 0.17 g reducing sugar (as glucose equivalents) g -1 CMC. On 3% NaOH-pretreated rice straw at a low enzyme loading (1.5 filter paper units (FPU) g⁻¹), the immobilized cellulase achieved 51.0% saccharification in 48 h , compared with 54.4% for the free enzyme. The immobilized cellulase produced 311.34 mg reducing sugar g⁻¹ pretreated straw, 93.7% of the yield of the free cellulase. Discussion These results show that CS/nZVI/ZnO is a magnetically recoverable carrier that improves the thermal stability and reusability of cellulase for the conversion of lignocellulosic biomass.",
+      "published": "2026-12-23",
+      "link": "https://doi.org/10.3389/fenvc.2026.2050400",
+      "pdf_link": "https://www.frontiersin.org/journals/environmental-chemistry/articles/10.3389/fenvc.2026.2050400/pdf",
+      "source": "OpenAlex (Frontiers in Environmental Chemistry)",
+      "methods": [
+        "ALD",
+        "SEM / TEM",
+        "BET"
+      ],
+      "materials": [
+        "ZnO"
+      ],
+      "applications": [
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Biomass‐Derived Carbons for Supercapacitors: Progress and Perspectives",
+      "summary": "Owing to their abundance and low cost, biomass‐derived carbon has become a promising candidate for supercapacitor electrodes. This review presents a composition‐processing‐structure‐performance framework that connects precursor characteristics with electrochemical behavior, device integration, and manufacturing requirements. First, the source characteristics and structural advantages of three types of biomass precursors (plant‐, animal‐, and microorganism‐based) are classified and elaborated, and how feedstock composition governs carbon formation is then discussed. The preparation mechanisms, process parameters, merits, and drawbacks of carbonization, activation methods, and emerging carbonization technologies are subsequently introduced. Key strategies for enhancing the electrochemical performance are highlighted, including precise pore structure regulation, heteroatom doping modification, and synergistic optimization of composite materials, with particular attention given to flexible and solid‐state electrode integration. Finally, current challenges are analyzed in terms of large‐scale production, green preparation, energy storage mechanism exploration, and performance consistency, and future research directions are discussed, including dynamic pore accessibility, electrochemical‐mechanical integration, reliable discovery across feedstock batches, and sustainable manufacturing. This review aims to provide theoretical support and technical references for the research, development, and industrial application of high‐performance biomass‐derived carbon‐based supercapacitors.",
+      "published": "2026-12-23",
+      "link": "https://doi.org/10.1002/cnl2.70234",
+      "pdf_link": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/cnl2.70234",
+      "source": "OpenAlex (Carbon Neutralization)",
+      "methods": [
+        "Nanomaterials Synthesis"
+      ],
+      "materials": [],
+      "applications": [
+        "Batteries / Energy"
+      ]
+    },
+    {
+      "title": "Defect- and Phase-Modulation-Enabled Dual-Functional Li–B Co-Doped TiO 2 Semiconductor Nanoparticles for Enhanced Photocatalytic Activity and Supercapacitor Electrode Performance",
+      "summary": "TiO 2 is an attractive material for both electrochemical energy storage and photocatalysis, yet its wide band gap, rapid charge-carrier recombination, and poor electrical conductivity limit its performance in each role. This work addresses these limitations together by co-doping TiO 2 with lithium and boron through a one-step hydrothermal route. Structural and spectroscopic analyses show that boron occupies interstitial Ti–O–B sites, whereas lithium is distributed between interstitial and Ti sites at 1 mol% and is incorporated mainly at interstitial sites at higher loadings. Interstitial B and Li donate electrons to the lattice, while Li on Ti sites is charge-compensated by oxygen vacancies, and these defects shift the balance between anatase and rutile. At 1 mol% of each dopant, the two phases coexist in nearly equal proportions, while the band gap narrows, and the agglomerated particles of pristine TiO 2 convert to fine, well-separated nanoparticles with an open morphology. The 1Li–1B–TiO 2 composition delivers specific capacitances of 409.78 F g −1 at 5 mV s −1 and 291.92 F g −1 at 1 A g −1 in 1 M KOH, the latter nearly three times that of the undoped material due to enhanced oxygen vacancies and donated electrons from interstitial Li and B, and retains 93.4% of its initial capacitance after 3000 cycles. In photocatalysis, the anatase–rutile S-scheme junction formed at this composition separates photogenerated charge carriers and retains those with the strongest redox potentials, while the defect states extend light absorption and the open structure improves access to the surface. As a result, 1Li–1B–TiO 2 degrades 96.4% of methylene blue within 120 min under light irradiation, about four times faster than pristine TiO 2, with stable performance over repeated use. Li–B codoping, therefore, offers a simple route to defect- and phase-engineered TiO 2 that serves as both a supercapacitor electrode and a photocatalyst for water remediation.",
+      "published": "2026-12-23",
+      "link": "https://doi.org/10.26434/chemrxiv.15014841/v1",
+      "pdf_link": "https://chemrxiv.org/doi/pdf/10.26434/chemrxiv.15014841/v1",
+      "source": "OpenAlex (ChemRxiv)",
+      "methods": [
+        "Hydrothermal",
+        "SEM / TEM",
+        "BET"
+      ],
+      "materials": [],
+      "applications": [
+        "Photocatalysis",
+        "Batteries / Energy",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "A critical review of process structure and performance relationships in electrospun nanofiber air filters",
+      "summary": "Electrospun nanofiber membranes can capture fine particulate matter (PM2.5) and submicron particles near the most penetrating size (e.g. PM0.3) with high efficiency at low basis weight. Two problems persist: the trade-off between efficiency and pressure drop, and the poor comparability of results from different laboratories. This review links process parameters to fiber structure through the physicochemical balances acting on the jet, and fiber structure to filtration performance through capture mechanisms and the quality factor (QF). A PRISMA 2020 search of Web of Science and Scopus identified 137 experimental studies among 1,133 records, each reporting η and QF in the abstract; these values were compiled for a descriptive quantitative synthesis. The median reported QF was 0.084 Pa- 1. In this dataset, multiscale and bimodal structures formed the largest group (46 studies; median 0.092 Pa- 1), and the electret and charge-enhancement group had the highest median (0.14 Pa- 1), although it comprises only 14 studies. The proportion of studies using bio-based or biodegradable polymers rose from 3 of 21 (14%) in 2016-2019 to 45 of 87 (52%) in 2023-2026, and the number of studies using functional fillers rose from 5 in 2016-2019 to 18 in 2025-2026, while the median QF stayed within 0.07-0.10 Pa- 1. Recent work thus adds sustainability and secondary functions rather than raising QF. Near Kn ≈ 1, classical correlations can under- or over-predict pressure drop by about 50% and 80%, respectively. If its layers act independently, the initial QF of a layered medium cannot exceed that of its best layer. Bimodal architectures do not stop electret charge decay; they only provide a charge-independent efficiency floor. Face velocity or flow rate was reported in only 21 abstracts, and this reporting gap is the main obstacle to cross-study comparison. On this basis, the review proposes seven research priorities: standardised testing with a minimum reporting set, model-guided design, durability testing under realistic conditions, scale-up that preserves fiber structure, sustainable materials and processes, multifunctional and smart systems, and application-specific design.",
+      "published": "2026-12-22",
+      "link": "https://doi.org/10.1186/s11671-026-05244-8",
+      "pdf_link": "https://link.springer.com/content/pdf/10.1186/s11671-026-05244-8.pdf",
+      "source": "OpenAlex (Discover Nano)",
+      "methods": [
+        "Electrospinning",
+        "SEM / TEM",
+        "BET"
+      ],
+      "materials": [],
+      "applications": [
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Tailoring functionalized Ti3C2Tx MXene-integrated high performance electronegative hybrid ultrafiltration membranes for NOM removal and seawater pretreatment",
+      "summary": "High-performance ultrafiltration membranes with antifouling capability are needed to mitigate a persistent challenge for membranes fouling by natural organic matter (NOM). This study focuses on tailoring electronegative antifouling ultrafiltration UF membranes using water-stable polydopamine-functionalized Ti 3 C 2 T x MXene (PMXene) and sulfonated polyphenyl sulfone (SPPSf) for efficient removal of NOM and seawater pre-treatment. PMXene was synthesized through mussel-inspired polymerization of dopamine with Ti 3 C 2 T x MXene in aqueous solution. PMXene nanofiller with varied concentrations (0.2–0.8 wt.%) was integrated into the SPPSf and poly (ether sulfone) (PES) blend membrane to manufacture hybrid UF membranes via the non-solvent-induced phase separation (NIPS) process. Multiple characterization tools were utilized to confirm the integration of PMXene with the hybrid membrane matrix. The integration of varied concentrations of PMXene nanofiller was advantageous for significant improvement in the hydrophilicity, surface charge, average pore size, surface textures, and mechanical strength of the membranes. The 0.4 wt.% PMXene-reinforced membrane MPM2 was proficient in removing more than 98% NOM at a pure water permeance of 355 L m -2 h −1 bar −1, and its performance was sustained in cyclic filtration of NOM solution. The antifouling efficiency of the membranes was enhanced upon integrating different concentrations of PMXene into the SPPSf/PES membrane. The membrane MPM2 was efficient in removing NOM from a complex matrix of real seawater during long-term crossflow filtration. High-performance hybrid membranes with improved antifouling efficiency were produced after PMXene integration into SPPSf/PES polymer through proper distribution of PMXene and its interfacial interactions with SPPSf/PES.",
+      "published": "2026-12-22",
+      "link": "https://doi.org/10.1038/s41545-026-00675-3",
+      "pdf_link": "https://www.nature.com/articles/s41545-026-00675-3_reference.pdf",
+      "source": "OpenAlex (npj Clean Water)",
+      "methods": [
+        "Nanomaterials Synthesis"
+      ],
+      "materials": [
+        "MXene"
+      ],
+      "applications": [
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Chitosan-Based Nanocomposites for Sustainable Wastewater Remediation: Synthesis Strategies, Advanced Classes, and Environmental Applications",
+      "summary": "Rapid industrialization and urbanization have exacerbated global water pollution due to the discharge of toxic organic dyes and heavy metal ions from the textile, paper, and leather industries. These pollutants pose serious environmental and health risks due to their toxicity, persistence, and bioaccumulation capabilities. Conventional treatment methods often suffer from high costs, secondary pollution, or limited efficiency, making adsorption using biopolymer-based materials an attractive alternative. Chitosan, a cationic polysaccharide derived from chitin, is characterized by an abundance of amine and hydroxyl groups, enabling efficient chelation and electrostatic interaction with anionic dyes and metal ions. This review systematically examines the process of chitosan synthesis from chitin and its structural modifications. It discusses in detail advanced classes of chitosan nanocomposites, including MXene/chitosan compounds, metal oxides, magnetite, clay, and carbon hybrids (graphene oxide and carbon nanotubes), focusing on their enhanced adsorption capacity, photocatalytic activity, and magnetic separation capabilities. Performance data for the removal of anionic and cationic dyes, heavy metals, and pharmaceuticals are evaluated. Photocatalytic degradation mechanisms involving reactive oxygen species are also highlighted. Finally, current challenges and future research directions are identified to guide the development of scalable, renewable, and environmentally friendly chitosan-based adsorbents for practical wastewater treatment.",
+      "published": "2026-12-22",
+      "link": "https://doi.org/10.57056/sjesc.v2i2.26",
+      "pdf_link": "https://sjescjournal.com/index.php/sjesc-journal/article/download/26/35",
+      "source": "OpenAlex (Souf Journal of Engineering and Sustainable Chemistry)",
+      "methods": [
+        "SEM / TEM"
+      ],
+      "materials": [
+        "Graphene",
+        "Fe3O4",
+        "MXene",
+        "CNTs"
+      ],
+      "applications": [
+        "Photocatalysis",
+        "Water Treatment",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Next-generation of bio-packaging: advances in biodegradability and functionality; a review",
+      "summary": "Postharvest and food packaging industries are confronted with three major challenges: (1) considerable storage losses; (2) the reliance on petroleum-based materials, when combined with various protective compounds contributing to the pollution (water, soil, and air), pose a threat to living systems, and disrupting ecosystems; and (3) producing enough food for the world populations which are growing continuously with the increase in standards of living and demand for the safe food for the next-generation. Thus, packaging represents a critical element in achieving consumer satisfaction through the extension of food product shelf life, while simultaneously ensuring food safety. Furthermore, packaging serves the interests of food manufacturers, major food distribution enterprises, retailers, and environmental advocates by mitigating the environmental consequences associated with packaging materials and food waste reduction. This investigation examines the integration of multiple technological domains—including nanotechnology (NAT), active packaging technology (APT), smart packaging technology (SPT) and digital packaging technology (DIT), —to revolutionize next-generation food packaging systems. These advancements enhance food protection against various forms of deterioration, maintain environmental safety, address consumer expectations, uphold quality of life standards for future generations, prolong shelf-life duration, ensure product safety, and facilitate operational efficiency. Use of each of technology (NAT, APT, SPT, or DIT) in food packaging result in positive impact on sustainability. This review provides the most current and rapidly advancing innovations in the integrated applications of contemporary technologies in packaging industries.",
+      "published": "2026-12-22",
+      "link": "https://doi.org/10.3389/fmats.2026.2034998",
+      "pdf_link": "https://www.frontiersin.org/journals/materials/articles/10.3389/fmats.2026.2034998/pdf",
+      "source": "OpenAlex (Frontiers in Materials)",
+      "methods": [
+        "SEM / TEM"
+      ],
+      "materials": [],
+      "applications": [
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Engineered nanozymes catalyze antitumor immunity in breast cancer",
+      "summary": "Breast cancer (BC) has a substantial percentage of cancer-related mortality. The advent of immunotherapy has fundamentally transformed the therapeutic landscape for this malignancy. The implementation of immunotherapies Immune Checkpoint Inhibitors (ICIs) has encountered significant obstacles, resulting in limited efficacy in the treatment of BC due to several challenges associated with these pharmacological agents. The predominant impediments include the prevalence of numerous immunosuppressive elements within the tumor microenvironment (TME) such as regulatory T cells (Tregs), myeloid-derived suppressor cells (MDSCs), and immunosuppressive cytokines, the inherent resistance of BC to ICIs, and the generally low clinical response rates (frequently less than 10%) observed among patients receiving these therapies. Nanozymes present a compelling avenue to address some of these challenges, owing to their capacity to generate catalytic activity within nanomaterials through the integration of various enzyme-mimicking functionalities (e.g., SOD, CAT, POD), in addition to their superior stability and the feasibility of large-scale production relative to conventional natural enzymes. By means of thoughtful design and engineering of nanozymes, it is possible to exploit these materials and their distinctive properties to effectively mitigate some of the complications posed by immunosuppression within the TME. Specifically, we highlight that the engineered nanozyme system adeptly harnesses endogenous glutathione (GSH), while concurrently augmenting the generation of reactive oxygen species (ROS) via redox modifications, ultimately leading to Immunogenic Cell Death (ICD) of tumor cells, beyond mere antigen presentation. This review highlights that engineered nanozymes act as catalytic immunomodulators, which remodel the breast TME through redox regulation, induction of ICD, and reprogramming of tumor-associated macrophages (TAMs) from the M2 to the antitumor M1 phenotype. It further discusses how these nanozyme-mediated effects promote CD8⁺ T-cell infiltration and synergize with current immunotherapies, focusing on their potential to enhance both innate and adaptive immune responses in BC treatment.",
+      "published": "2026-12-22",
+      "link": "https://doi.org/10.1186/s11671-026-05102-7",
+      "pdf_link": "https://link.springer.com/content/pdf/10.1186/s11671-026-05102-7.pdf",
+      "source": "OpenAlex (Discover Nano)",
+      "methods": [
+        "SEM / TEM"
+      ],
+      "materials": [],
+      "applications": [
+        "Drug Delivery",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Green Synthesis, Fundamental Properties, Multifunctional Biomedical Applications, and Toxicological Profile of Copper Oxide Nanoparticles (CuO NPs)",
+      "summary": "Copper oxide nanoparticles (CuO NPs) have emerged as a highly versatile transition metal oxide, reaping considerable interest across electronics, industrial catalysis, and nanotechnology. This comprehensive review synthesizes the collective scientific findings of three pioneering peer-reviewed publications to establish a detailed understanding of CuO NPs' crystallographic structure, synthesis pathways, multi-functional biomedical applications, and toxicological characteristics. Specifically, we examine: (1) the monoclinic crystallographic structure of CuO as a narrow band gap p-type semiconductor (1.2–2.0 eV), (2) the physical, chemical, and eco-friendly biogenic (green) synthesis methods utilizing plant extracts (rich in flavonoids, alkaloids, terpenoids, and phenols), microbes, and algae, (3) the key experimental parameters influencing synthesis, size distribution, morphology, and agglomeration (such as temperature, pH, solvents, precursors, and capping surfactants like CTAB, SDS, and PVP), (4) the biological and biomedical integration of CuO NPs as antimicrobial, anticancer, antiviral, and antidiabetic agents, as well as in electrochemical biosensing, targeted drug delivery, and bone and skin tissue engineering, and (5) a dual toxicological analysis compiling in vitro cellular safety (A549, HepG2, Hep-2, and renal cell lines) and in vivo bioaccumulation patterns across various mammalian, avian, and aquatic models. Key molecular signaling mechanisms are explored, including the generation of reactive oxygen species (ROS), caspase-3 and p53 upregulation, and BAX/BAK activation. This state-of-the-art review highlights current challenges, regulatory hurdles, and future perspectives for translating CuO NPs from laboratory studies into safe, standardized, and clinically viable commercial applications.",
+      "published": "2026-12-22",
+      "link": "https://doi.org/10.57056/sjesc.v2i2.30",
+      "pdf_link": "https://sjescjournal.com/index.php/sjesc-journal/article/download/30/37",
+      "source": "OpenAlex (Souf Journal of Engineering and Sustainable Chemistry)",
+      "methods": [
+        "Green Synthesis",
+        "SEM / TEM",
+        "BET"
+      ],
+      "materials": [
+        "CuO"
+      ],
+      "applications": [
+        "Drug Delivery",
+        "Gas Sensors",
+        "Antibacterial"
+      ]
+    },
+    {
+      "title": "Nanotechnology in Water Treatment",
+      "summary": "Due to rapid population growth projections of up to 9.1 billion people by 2050 and the negative impact of climate change on global freshwater resources, global water security faces overwhelming challenges. Traditional water treatment systems are frequently put under pressure by high levels of energy consumption, membrane fouling, and the production of carcinogenic disinfection by-products (DBPs) generated as waste when sanitizing drinking water. Nanotechnology offers advanced methods for treating water by employing nanoscale adsorbents, nanoscale metals, nanomembranes, and photocatalysts as innovative treatment options. Nano-sized materials achieve more efficient results than bulk materials because they possess unique size-dependent properties, such as a very high specific surface area, rapid reactivity rates, and the capacity to remove trace amounts of micropollutants and heavy metals. This review article summarizes recent advances in nanotechnology-based water purification solutions, including carbon nanotubes (CNTs), metal-oxide nanoparticles, and biomimetic aquaporin membranes, along with a discussion of key obstacles to their widespread adoption in both developed and developing countries. Ultimately, this review provides insight into emerging technologies that can meet growing public demand for water resources while emphasizing the need for robust legal frameworks to support their sustainable and safe implementation",
+      "published": "2026-12-22",
+      "link": "https://doi.org/10.57056/sjesc.v2i2.28",
+      "pdf_link": "https://sjescjournal.com/index.php/sjesc-journal/article/download/28/34",
+      "source": "OpenAlex (Souf Journal of Engineering and Sustainable Chemistry)",
+      "methods": [
+        "SEM / TEM",
+        "BET"
+      ],
+      "materials": [
+        "CNTs"
+      ],
+      "applications": [
+        "Photocatalysis",
+        "Water Treatment",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Defect-Rich MnO2 Nanofiber Nanozymes for Highly Sensitive Nonenzymatic Electrochemical Sensing of Hydrogen Peroxide",
+      "summary": "Hydrogen peroxide (H2O2) is an important reactive oxygen species involved in biological processes, environmental transformation, and industrial applications, while the development of sensitive, stable, and cost-effective sensing platforms for its accurate determination remains highly desirable. Herein, manganese dioxide nanofibers (MnO2 NFs) were synthesized by a hydrothermal method and integrated with carboxyl-functionalized multi-walled carbon nanotubes (cMWCNTs) to construct a highly efficient non-enzymatic electrochemical H2O2 sensor. The cMWCNTs network effectively enhances electrical conductivity and accelerates interfacial electron transfer, while the one-dimensional MnO2 nanofibers provide abundant exposed catalytic sites and interconnected diffusion channels for H2O2 and enhance electrochemical response toward H2O2. The resulting MnO2 NFs/cMWCNTs-based electrode combines the catalytic properties of MnO2 nanofibers with the conductive characteristics of the cMWCNT network, exhibiting an enhanced electrochemical response toward H2O2 reduction. The fabricated sensor demonstrates a wide linear response range of 0.2–1800 μM, a low detection limit of 0.063 μM, and a high sensitivity of 2213.4 μA·mM−1·cm−2. Moreover, the sensor exhibits excellent repeatability, fabrication reproducibility, long-term stability, and remarkable resistance toward common interfering substances. The sensor remained operationally stable, even after bending at various angles (15°, 30°, 60°, and 90°), with no noticeable loss of current signal. The practical applicability of the proposed sensing platform was further confirmed by the reliable determination of H2O2 in real samples with satisfactory recoveries. This work highlights the importance of constructing one-dimensional metal oxide/carbon nanotube hybrid interfaces for improving electron transport and catalytic activity, providing a promising strategy for the development of advanced non-enzymatic electrochemical sensing systems.",
+      "published": "2026-12-22",
+      "link": "https://doi.org/10.3390/bios0004705803",
+      "pdf_link": "https://www.mdpi.com/2079-6374/17/1/3/pdf",
+      "source": "OpenAlex (Biosensors)",
+      "methods": [
+        "Hydrothermal",
+        "SEM / TEM"
+      ],
+      "materials": [
+        "CNTs"
+      ],
+      "applications": [
+        "Gas Sensors",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Polyhedral oligomeric silsesquioxane (POSS) constructed stable cross-linking network in polyimide for enhanced flame retardant, mechanical and corona resistance properties",
+      "summary": "As electrical equipment is progressively advancing towards high-power and large-capacity integration, the electrical insulation components frequently experience severe structural damage and performance degradation when they are exposed to significant voltage impact. Modifying the insulating base materials through filling to enhance their corona resistance is a critical measure to ensure the safe operation of electrical equipment. This article proposes, for the first time, a distinct modification strategy of cage-like octa(aminopropyl) silsesquioxane (8NH2-POSS) particle toward the molecular structure of polyimide (PI). This particle can form covalent bonds with both the main chains and side chains of polyimide during polymerization, thereby enhancing the flame retardant, mechanical, and corona resistance properties of the polyimide matrix. Benefiting from the organic–inorganic hybrid structure, the polyhedral oligomeric silsesquioxane (POSS) with amino groups provides interfacial compensation for PI at the molecular structural level. The power frequency breakdown strength of the 8NH2-POSS main-chain grafted PI composite film (8NMP/PI) is increased by 31.5%, and the corona discharge inception voltage is enhanced from 1.93 to 2.13 kV. The average corona resistance time of 8NMP/PI is prolonged from 305 to 498 s, which is 63.3% higher than that of the pure PI film. Meanwhile, its excellent interface effect improves the flexibility of the composite film, with the average tensile strength increased by 17.6% and the elongation at break by 16.2%. All composite films have reached UL-94 V-0 rating. This work provides valuable reference for developing high-performance polymer composites for applications in large-scale electrical devices.",
+      "published": "2026-12-21",
+      "link": "https://doi.org/10.26599/nr.2026.94908433",
+      "pdf_link": "https://www.sciopen.com/local/article_pdf/10.26599/NR.2026.94908433.pdf",
+      "source": "OpenAlex (Nano Research)",
+      "methods": [
+        "Nanomaterials Synthesis"
+      ],
+      "materials": [],
+      "applications": [
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Coupled Ionic–Electronic Finite Element Modeling of Piezoresistivity in Carbon Nanotube-Reinforced Cement Composites",
+      "summary": "Carbon nanotube (CNT)-reinforced cement composites are promising self-sensing materials for monitoring buildings and civil infrastructure, but their piezoresistive response arises from ionic and electronic conduction, whose individual contributions are difficult to distinguish using empirical models alone. This study develops a three-dimensional electromechanical finite element framework in which porosity and CNT content vary spatially, ionic conduction through the pore solution and electronic conduction through the CNT network are combined, and the connectivity of both networks evolves with a signed principal-strain measure that distinguishes gap closure from gap opening. The framework was calibrated against cyclic uniaxial compression tests on mortar with 0.5% multi-walled CNTs by mass of cement in three moisture states. Because the four connectivity parameters cannot be identified individually from one curve, a single scale factor was fitted per state. The model reproduces the decrease in resistance during loading and its recovery on unloading (whole-cycle R2 = 0.84, 0.88 and 0.98) but overestimates the peak amplitude by about 22% in two states. Parametric simulations, not validated experimentally, indicate that reducing the porosity from 0.30 to 0.22 lowers the minimum normalized voltage from 0.934 to 0.820, and that triaxial compression gives a larger response than uniaxial compression (0.852 versus 0.918), by an amount that depends strongly on the assumed opening ratio; spatial heterogeneity changes the results by at most 0.003.",
+      "published": "2026-12-21",
+      "link": "https://doi.org/10.3390/buildings16245123",
+      "pdf_link": "https://www.mdpi.com/2075-5309/16/24/5123/pdf",
+      "source": "OpenAlex (Buildings)",
+      "methods": [
+        "Nanomaterials Synthesis"
+      ],
+      "materials": [
+        "CNTs"
+      ],
+      "applications": [
+        "Gas Sensors"
+      ]
+    },
+    {
+      "title": "Polymer binders for silicon-based anodes in lithium-ion batteries: interfacial mechanisms, structural design and multifunctional strategies",
+      "summary": "Silicon-based anodes are regarded as highly promising candidate anodes for next-generation lithium-ion batteries owing to their ultra-high theoretical specific capacity, low operating potential, abundant natural reserves, and favorable environmental compatibility. Nevertheless, their practical implementation is severely restricted by drastic volume variation during lithium insertion/extraction, low intrinsic electronic conductivity, unstable solid electrolyte interphase (SEI) films, particle pulverization, and progressive loss of electrical contact. Polymer binders play a critical role in preserving electrode integrity by providing interparticle cohesion, current collector adhesion, stress dissipation, and interfacial stabilization. This review summarizes the lithiation and delithiation via Li–Si alloying, major degradation pathways, and representative optimization strategies of silicon-based anodes, with a focus on the bonding mechanism and structural design of polymer binders. Interfacial interactions including van der Waals forces, hydrogen bonds, ionic bonds, covalent bonds, and mechanical interlocking are analyzed from the perspective of electrode stability. Traditional, synthetic, natural, and multifunctional binders are systematically reviewed, alongside molecular engineering strategies such as copolymerization, grafting, crosslinking, interpenetrating networks, and supramolecular assembly. Special attention is paid to self-healing, ion-conductive, electron-conductive, and interface-adaptive binder systems that can accommodate silicon volume expansion while maintaining continuous transport pathways. Comprehensive analysis demonstrates that the rational design of high-efficiency binders requires a balance among interfacial adhesion, mechanical strength, elasticity, stress relaxation, electrical conductivity, and electrolyte compatibility. These insights lay a foundation for the rational development of durable, multifunctional polymer binders for high-performance silicon-based anodes.",
+      "published": "2026-12-21",
+      "link": "https://doi.org/10.3389/fchem.2026.2052227",
+      "pdf_link": "https://www.frontiersin.org/journals/chemistry/articles/10.3389/fchem.2026.2052227/pdf",
+      "source": "OpenAlex (Frontiers in Chemistry)",
+      "methods": [
+        "SEM / TEM"
+      ],
+      "materials": [],
+      "applications": [
+        "Batteries / Energy"
+      ]
+    },
+    {
+      "title": "Magnetism‐Empowered Additive Manufacturing",
+      "summary": "Additive manufacturing enables the fabrication of complex architectures with control over morphology, multi-material composition and internal topology. These capabilities have catalysed the development of intelligent systems characterized by both programmable physical properties and real-time adaptability to dynamic environments. This Review examines recent advances in magnetism-assisted printing, specifically focusing on the integration of external magnetic fields and functional magnetic micro- and nanomaterials within printing processes and ink formulations. We analyse the functional interplay between material design, process parameters and emergent system functionalities. Critical physicochemical considerations, including magnetic filler selection, polymer matrix compatibility and rheological tailoring are evaluated in the context of ink printability and operational performance. We provide a comparative assessment of representative printing modalities with respect to spatial resolution, scalability and magnetic programmability. This review highlights emerging paradigms in multi-material, high-resolution and high-dimensional printing while outlining existing bottlenecks in achieving scalable, integrated system for frontier applications.",
+      "published": "2026-12-21",
+      "link": "https://doi.org/10.1002/smll.77214",
+      "pdf_link": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/smll.77214",
+      "source": "OpenAlex (Small)",
+      "methods": [
+        "SEM / TEM",
+        "BET"
+      ],
+      "materials": [],
+      "applications": []
+    },
+    {
+      "title": "An overview of functional two dimensional MXenes from synthesis to device applications",
+      "summary": "The discovery of MXenes (2D materials) in 2011 has opened new avenues in material research. MXenes are an emerging class of two-dimensional (2D) transition-metal carbides, nitrides, and carbonitrides produced from their parent MAX phases. MAX phases, represented by the general formula Mn+1AXn, where M is an early transition-metal such as Ti, Hf, V, etc., A is predominantly an IUPAC Group 13 or 14 element (e.g., Al, Si, Ga, or Ge) and X, which is carbon and/or nitrogen, exhibit a unique layered structure, enabling the selective etching of the A element to produce MXenes. Although some reviews have covered MXene synthesis, properties, or specific applications, there is limited understanding of the relationship between the synthesis strategy, properties, interlayer engineering, and application performance. This review intends to fill this gap by providing a unified structure-property-application perspective and a comparative analysis of top-down, bottom-up and hybrid synthesis approaches. It also provides a summary of MXenes' electrical, mechanical, thermal, and optical properties in defining application-specific performance. In order to enhance material stability and functionality, interlayer engineering techniques for preventing MXene restacking are also examined. The potential applications of MXenes in energy storage systems, such as batteries and supercapacitors, photocatalysis, energy conversion devices, sensors, biomedical platforms, and electromagnetic interference (EMI) shielding are investigated in this article. Lastly, a brief overview of the current challenges, potential future developments, and the growing contribution of computational methods to the acceleration of MXene research is provided.",
+      "published": "2026-12-21",
+      "link": "https://doi.org/10.1186/s11671-026-05196-z",
+      "pdf_link": "https://link.springer.com/content/pdf/10.1186/s11671-026-05196-z.pdf",
+      "source": "OpenAlex (Discover Nano)",
+      "methods": [
+        "SEM / TEM",
+        "BET"
+      ],
+      "materials": [
+        "MXene"
+      ],
+      "applications": [
+        "Photocatalysis",
+        "Drug Delivery",
+        "Batteries / Energy",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Applications of Nanotechnology in the Diagnosis and Treatment of Female Reproductive Related Disorders",
+      "summary": "Reproductive system disorders significantly affect the fertility and quality of life of both men and women worldwide, creating an urgent need for improved diagnostic and therapeutic strategies. Nanotechnology has emerged as a promising approach for the diagnosis, monitoring, and treatment of reproductive diseases through the use of nanomaterials, nano-imaging techniques, and advanced drug delivery systems. These technologies enhance diagnostic sensitivity and accuracy, enable targeted drug delivery, reduce adverse effects, and improve therapeutic outcomes. Nanotechnology also facilitates early disease detection through innovative tools such as nano-biosensors and advanced imaging platforms, while supporting the assessment of disease progression and treatment response. Recent applications have demonstrated potential in the management of reproductive cancers, hormonal disorders, contraception, fertility regulation, and gene-based therapies. Despite these advances, most nanotechnology-based interventions remain at the preclinical stage, and further studies are required to establish their long-term safety, efficacy, and clinical applicability. Continued research and clinical validation will be essential for the successful integration of nanotechnology into reproductive healthcare.",
+      "published": "2026-12-21",
+      "link": "https://doi.org/10.33003/fjs-2026-1023-6390",
+      "pdf_link": "https://fjs.fudutsinma.org.ng/index.php/fjs/article/download/6390/4533",
+      "source": "OpenAlex (FUDMA Journal of Sciences)",
+      "methods": [
+        "SEM / TEM"
+      ],
+      "materials": [],
+      "applications": [
+        "Drug Delivery",
+        "Gas Sensors",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Phyto-Mediated Synthesis and Characterization of Ternary ZnO/NiO/CuO Nanocomposites Using Azadirachta indica Leaf Extract for Enhanced Solar Photocatalytic Degradation",
+      "summary": "A set of ternary ZnO/NiO/CuO nanomaterials was prepared at four Zn: Ni: Cu molar ratios (1:1:1, 1:1:2, 1:2:1 and 2:1:1) through a plant-mediated route that used Azadirachta indica (neem) leaf extract simultaneously as the reducing and capping agent. Phase identification by X-ray diffraction confirmed the coexistence of hexagonal wurtzite ZnO, cubic NiO, and monoclinic CuO domains within nanoscale heterostructures. Infrared spectroscopy verified Zn–O, Ni–O, and Cu–O linkages alongside residual neem phytoconstituents that stabilize the particle surfaces. The optical band gaps of the four compositions were found to be between 2.50 and 2.56 eV by diffuse-reflectance UV–vis analysis, indicating a noticeable extent of light absorption into the visible spectrum. Electron microscopy (SEM and TEM) showed quasi-spherical nanoparticles self-organized into porous, cauliflower-like aggregates; among the four ratios, the 1:2:1 composition produced the smallest crystallites of 11.77 nm, the narrowest size distribution, and the least particle clumping, which together enlarge the accessible surface area and the number of catalytically active sites. X-ray photoelectron spectroscopy confirmed Zn2+, Ni2+, and Cu2+ oxidation states corresponding to the ZnO, NiO, and CuO phases, along with pronounced interfacial electronic coupling, heterojunction formation, and the highest oxygen-vacancy concentration in the 1:2:1 sample. Solar-light-driven photodegradation of methylene blue (MB) was used to benchmark the catalytic performance of the four nanocomposites; the 1:2:1 sample reached the greatest removal efficiency (99.54%) and the largest pseudo-first-order rate constant (0.175 min–1) under the optimized conditions of pH 11, 60 mg catalyst dose, 10 mg/L dye concentration, and 30 min of irradiation, surpassing the other three ratios. This superior behavior is linked to a combination of factors: reduced crystallite size, favorable particle dispersion, and efficient charge separation across the double heterojunction, a larger oxygen-vacancy population, and suppressed electron–hole recombination. Collectively, these findings indicate that A. indica leaf extract offers a straightforward, sustainable, and economical means of producing ternary ZnO/NiO/CuO nanocomposites with strong potential for photocatalytic wastewater treatment.",
+      "published": "2026-12-21",
+      "link": "https://doi.org/10.1021/acsomega.6c06937",
+      "pdf_link": "https://pubs.acs.org/acsodf/article-pdf/doi/10.1021/acsomega.6c06937/69577101/acsomega.6c06937.pdf",
+      "source": "OpenAlex (ACS Omega)",
+      "methods": [
+        "XRD",
+        "SEM / TEM",
+        "XPS",
+        "BET"
+      ],
+      "materials": [
+        "ZnO",
+        "CuO"
+      ],
+      "applications": [
+        "Photocatalysis",
+        "Water Treatment",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Preparation of Polythiophene Electrode Materials and Their Application in Supercapacitors",
+      "summary": "The transition of the energy system toward low-carbon development has been widely recognized. This transformation also involves energy storage issues that must be addressed. Sustainable and high-performance energy storage devices will inevitably become an important demand in the energy structure. Among various candidate technologies, supercapacitors deserve sufficient attention: they feature high power density and fast charge-discharge rates, which are exactly the characteristics required for new energy applications. Nevertheless, the electrode remains the primary factor affecting device performance. Improvements in energy density and cost reduction both depend on this component. Within the family of conductive polymers, polythiophene is a representative type. It has moderate pseudocapacitive activity, adjustable structure, uncomplicated synthesis routes, and relatively good thermal stability. Combined, these properties grant polythiophene great potential as an electrode material for supercapacitors. This paper discusses several aspects of polythiophene-based supercapacitors. It first introduces basic issues including device structure and composition. For the energy storage mechanism, two pathways are explained separately: electric double-layer capacitance and pseudocapacitance. Preparation processes occupy an important position. The process characteristics of three methods, namely chemical oxidative polymerization, electrochemical polymerization and template-assisted polymerization, are summarized. For material modification approaches, this article outlines three routes: morphology and structure regulation, hybrid composite modification, and doping as well as derivative modification. Following these three routes, the performance of different polythiophene-based electrodes in terms of specific capacitance, cycling stability and energy density is compared. Clear trends can be identified: morphology regulation and composite modification enhance specific capacitance and power performance. Doping and derivative modification mainly offer advantages in energy density and cycling lifespan. Shortcomings are also not overlooked. Poor cycling stability, the trade-off between energy density and power density, and high process costs remain obstacles. Without resolving these issues, large-scale application will continue to face certain difficulties. It is expected that this review of polythiophene-based energy storage materials can provide some references.",
+      "published": "2026-12-21",
+      "link": "https://doi.org/10.54254/2755-2721/2027.md40254",
+      "pdf_link": "https://ace.ewaoa.com/article/view/40254.pdf",
+      "source": "OpenAlex (Applied and Computational Engineering)",
+      "methods": [
+        "Template-assisted",
+        "SEM / TEM",
+        "BET"
+      ],
+      "materials": [],
+      "applications": [
+        "Batteries / Energy",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Design of nanocarbon-based polymer composites for thermal management applications: interfacial and microstructural engineering approaches to increase thermal conductivity",
+      "summary": "The rapid development of high-power electronics, electric vehicles, advanced batteries, artificial intelligence hardware, and flexible electronic systems has created an increasing demand for thermal management materials that combine high thermal conductivity with low density and mechanical compliance for efficient heat dissipation. Polymers are attractive candidates owing to their low density, flexibility, chemical tunability, corrosion resistance, and facile processing. However, their intrinsically low thermal conductivity remains a major limitation for practical thermal management applications. Incorporating nanocarbon materials, including graphene, carbon nanotubes (CNTs), and nanodiamond, provides an effective strategy for transforming polymers into high-performance thermal management materials because these fillers combine high intrinsic thermal conductivity, low density, and tunable nanoscale architectures. This review examines two complementary design strategies for developing high-performance nanocarbon-based polymer composites: interfacial engineering and microstructural engineering. Interfacial engineering strategies, including surface modification, interfacial bonding, interfacial welding, and surface morphology regulation, are discussed in terms of their effectiveness in reducing thermal resistance and improving filler–matrix and/or filler–filler coupling. Microstructural engineering strategies are focused on constructing three-dimensional interconnected nanocarbon networks, controlling filler orientation, and designing hybrid networks that combine nanocarbons of different dimensionalities. Representative key applications are summarized in thermal interface materials, phase-change thermal management, flexible and wearable electronics, and active thermal regulation. Finally, key remaining challenges and future opportunities are identified, including interface-level phonon engineering, selective junction welding, multiscale network design, coupled thermal–mechanical optimisation, electrically insulating high-thermal-conductivity composites, scalable manufacturing, and device-level reliability.",
+      "published": "2026-12-21",
+      "link": "https://doi.org/10.1007/s44562-026-00032-3",
+      "pdf_link": "https://link.springer.com/content/pdf/10.1007/s44562-026-00032-3.pdf",
+      "source": "OpenAlex (Thermal Functional Materials)",
+      "methods": [
+        "SEM / TEM"
+      ],
+      "materials": [
+        "Graphene",
+        "CNTs"
+      ],
+      "applications": [
+        "Batteries / Energy",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "NANOMATERIAL INNOVATION FOR MAXIMIZING SCALING AND ROOT PLANING PROCEDURES IN THE MANAGEMENT OF PERIODONTITIS: A NARRATIVE REVIEW",
+      "summary": "Background: Ranking among the two most prevalent oral pathologies worldwide, periodontal disease continues to be routinely managed through scaling and root planing (SRP), a standard nonsurgical therapeutic approach. However, SRP has several drawbacks, such as limited access to deep pockets. Chlorhexidine, an adjuvant used to optimize SRP procedures, is also known to have several side effects with long-term use. Therefore, there is a need for nanomaterial innovations that can be used as alternative adjuvant materials to maximize SRP procedures. Purpose: To determine the potential of various nanomaterials as SRP additives in maximizing periodontitis treatment. Method: Guided by the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) framework, a narrative review was carried out to examine this subject using literature retrieved from PubMed, ScienceDirect, Google Scholar, and ResearchGate. Result: A total of 218 literature were identified. After assessing the abstracts and titles, six clinical trial literature matched the topic. Several types of nanomaterials were found to be used to maximize periodontitis treatment procedures and have potential, including improving clinical parameters, increasing surface adhesion and wetting, reducing the number of microbes from inaccessible microenvironments, and decreasing lipocalin-2 levels. Conclusion: To optimize nonsurgical scaling and root planing in managing periodontitis, advances in nanomaterial applications offer highly encouraging potential and warrant continued clinical translation.",
+      "published": "2026-12-21",
+      "link": "https://doi.org/10.30574/gscbps.2026.37.3.0467",
+      "pdf_link": "https://gscbps.gsconlinepress.com/sites/default/files/fulltext_pdf/GSCBPS-2026-0467.pdf",
+      "source": "OpenAlex (GSC Biological and Pharmaceutical Sciences)",
+      "methods": [
+        "SEM / TEM"
+      ],
+      "materials": [],
+      "applications": [
+        "Drug Delivery",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "AI-Guided Discovery of Magnetism in a Trinuclear Fe2Ni Metal-Organic Framework",
+      "summary": "We report the synthesis and magnetic characterization of a mixed-metal Fe2Ni terephthalate metal-organic framework (MOF), Fe2NiH12(C8O5)3, that was proposed by the Doublet Labs AI materials-discovery platform as a magnetic candidate and selected by the Hohman group for experimental testing. The compound was prepared solvothermally from Fe(III) and Ni(II) salts and terephthalic acid in DMF, with and without HCl modulation. No magnetic data have previously been reported for this framework, and the measurements presented here are the first characterization of its magnetism. Magnetometry (1.8-400 K, $\\leq$ 5 T), corrected for a separately measured empty-holder background, shows a strongly reduced paramagnetic moment and no long-range order or intrinsic hysteresis above 1.8 K. A joint fit of the susceptibility and of magnetization isotherms at 1.8, 2 and 10 K with an exact 108-state model of isolated Fe(III)2Ni(II)($μ_3$-O) trimers gives antiferromagnetic $J_1$(Fe-Ni) = $-143 \\pm 15$ K and $J_2$(Fe-Fe) = $-72 \\pm 8$ K. The ratio $J_2/J_1 = 0.503$ places each cluster at a spin-frustration crossover: the ground state is a spin singlet with a triplet only $Δ\\approx 1.5$ K above it, instead of the $S = 4$ ferrimagnetic state expected from collinear moment counting. Symmetry-allowed Dzyaloshinskii-Moriya exchange, which would mix the singlet and triplet, does not improve the description and is bounded to $|D| < 0.12$ K. Following the classification of MOF magnets by Thorarinsdottir and Harris, we discuss why this framework is a gapped cluster paramagnet rather than an ordered magnet, predict a field-induced singlet-triplet crossing near 1.1 T, and identify near-degenerate, field-switchable trimer states as a new target for AI-guided screening.",
+      "published": "2026-12-09",
+      "link": "http://arxiv.org/abs/2612.14927v1",
+      "pdf_link": "http://arxiv.org/pdf/2612.14927v1.pdf",
+      "source": "arXiv",
+      "methods": [
+        "Solvothermal"
+      ],
+      "materials": [
+        "MOF"
+      ],
       "applications": [
         "Catalysis"
       ]
@@ -232,6 +1030,59 @@
       "materials": [
         "Graphene",
         "Gold NPs (Au)"
+      ],
+      "applications": [
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Ambient-Dried Carbon Xerogels with Reduced Graphene Oxide for Thermoelectric Thermal Insulation",
+      "summary": "Thermal insulation sustains a temperature difference across its thickness. A thermoelectric (TE) insulator could convert part of the heat that crosses it into electricity, for example to power wireless sensors, but it must conduct electricity while keeping a low thermal conductivity, $λ$. Porous resorcinol-formaldehyde (RF) xerogels dried at ambient pressure are low-cost insulators that pyrolysis makes conducting, but their TE figure of merit, ZT, remains low. Conductive fillers raise ZT in RF-derived aerogels, but only in small freeze-dried samples with $λ$ = 60-95 mW m$^{-1}$ K$^{-1}$. Here, RF xerogels catalysed by acid with poly(diallyldimethylammonium chloride) were dried by evaporation as 15 $\\times$ 15 cm plates, pyrolysed at 850$^{\\circ}$C and 1050$^{\\circ}$C, and doped during gelation with iron and copper acetates (low form factor) or reduced graphene oxide (rGO, high form factor). Pyrolysis at 1050$^{\\circ}$C raised the electrical conductivity, $σ$, from $10^{-10}$ to 67 S m$^{-1}$, while the porosity remained above 85% and $λ$ at 32 mW m$^{-1}$ K$^{-1}$, about a third of that of freeze-dried carbon RF aerogels. The acetates precipitated or agglomerated before reaching percolation, whereas monolithic plates were obtained up to 95 wt% rGO. Both $σ$ and the Seebeck coefficient, $α$, increased up to 60-70 wt% rGO, an effect attributed to energy filtering at the rGO/carbon interfaces, and then decreased as the sheets aggregated. With 60 wt% rGO, the xerogel pyrolysed at 1050$^{\\circ}$C reached $σ$ = 175 S m$^{-1}$, $α$ = 44 $μ$V K$^{-1}$ and ZT(300 K) = $2.4 \\times 10^{-3}$, about a quarter of the best values of the freeze-dried hybrids, but with $λ$ = 43 mW m$^{-1}$ K$^{-1}$, about 30-55% lower than theirs. The cost of rGO at such contents, however, calls for cheaper fillers that reproduce this effect at lower contents.",
+      "published": "2026-12-07",
+      "link": "http://arxiv.org/abs/2612.10744v1",
+      "pdf_link": "http://arxiv.org/pdf/2612.10744v1.pdf",
+      "source": "arXiv",
+      "methods": [
+        "ALD",
+        "Pyrolysis",
+        "SEM / TEM"
+      ],
+      "materials": [
+        "Graphene"
+      ],
+      "applications": [
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "The role of carbon layer nitriding in interface modification within Cr/C multilayer systems",
+      "summary": "A comparative analysis was performed on periodic multilayer structures deposited by magnetron sputtering in an inert Ar atmosphere and those formed via reactive deposition of nitrogen-doped carbon. The investigations were carried out for systems with various period thicknesses and across a wide range of nitrogen concentrations. This approach provides insight into how nitriding modifies the interfaces, yielding key data for optimizing highly reflective X-ray mirrors operating within the \"carbon window\" spectral range. It was established that the introduction of nitrogen during the magnetron sputtering of carbon layers in Cr/C multilayer nanostructures prevents the degradation of interface sharpness. Instead of interface-blurring chromium carbides, a protective barrier layer forms at the immediate interfaces, which consists of a thin chromium nitride (Cr$_2$N), coupled with an amorphous carbon nitride (a-C:N) matrix within the bulk of the carbon spacer. This barrier chemically passivates the interfaces and preserves their sharpness, which is of critical importance for soft X-ray optics.",
+      "published": "2026-12-03",
+      "link": "http://arxiv.org/abs/2612.05839v2",
+      "pdf_link": "http://arxiv.org/pdf/2612.05839v2.pdf",
+      "source": "arXiv",
+      "methods": [
+        "Sputtering",
+        "SEM / TEM"
+      ],
+      "materials": [],
+      "applications": [
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Electrical and optical properties of hydrothermally-reduced graphene oxide",
+      "summary": "Reducing graphene oxide (GO) without toxic chemicals is a goal for sustainable production of conductive carbon materials. We report a comparative study of hydrothermal reduction of GO in water and aqueous ammonia solution (GO-NH4OH). Reduction was examined at temperatures of 25-200 $^\\circ$C, yielding reduced GO with O/C ratios of 0.14 in water and 0.13 in aqueous ammonia. Electrical resistivities of GO reached 0.14 $Ω\\cdot$m in water and 0.11 $Ω\\cdot$m in aqueous ammonia, while optical band gaps were 1.60 eV in water and 0.64 eV in aqueous ammonia. Both water and aqueous ammonia effectively reduce GO, whereas ammonia dopes GO forming pyrrolic nitrogen at 1.20 $\\pm$ 0.23 at.% at 200 $^\\circ$C through nucleophilic attack. Hydrothermal reduction of GO with aqueous ammonia and water is important for understanding and developing electrically conducting graphene-based materials.",
+      "published": "2026-12-01",
+      "link": "http://arxiv.org/abs/2612.01972v1",
+      "pdf_link": "http://arxiv.org/pdf/2612.01972v1.pdf",
+      "source": "arXiv",
+      "methods": [
+        "Hydrothermal",
+        "SEM / TEM"
+      ],
+      "materials": [
+        "Graphene"
       ],
       "applications": [
         "Catalysis"
@@ -259,6 +1110,24 @@
       ]
     },
     {
+      "title": "Wafer-Scale Route to Quantum-Sensitive Graphene: Making Every CVD Graphene Surface an Ultrasensitive Quantum Sensor Without Cleaning or Nanostructuring",
+      "summary": "Structural imperfections and processing residues in graphene are conventionally treated as defects to be eliminated before fabrication. We show they instead constitute a scalable resource: residues from incomplete removal of transfer polymers and photoresists spontaneously dewet into discrete nanodomes upon mild annealing, converting contamination into tunable quantum islands on unpatterned, as-grown CVD graphene. This requires no lithographic patterning, catalytic metals, or elevated temperatures, so any CVD graphene surface carrying typical residue can host such islands. In hourglass-shaped devices, these islands show well-defined Coulomb blockade, pseudomagnetic confinement from strain-induced hopping asymmetry, quantized charge-relaxation resistance near $h/2e^2$, and discrete capacitance steps. Coherent transport persists to room temperature, with coherence times up to 50 $μ$s. We further demonstrate reversible, catalyst-free hydrogen detection to 20 $\\pm$ 4 ppb in dry air via RF resonance shifts, matching platinum-group-metal sensitivity with no catalyst, improving on prior catalyst-free graphene sensors by three orders of magnitude. Since the mechanism depends only on residue thickness and a mild anneal step common to graphene processing, we propose this as a route to quantum-sensitive graphene: contamination need not be removed but can serve as a built-in resource turning any CVD graphene surface into a room-temperature quantum sensor without added nanofabrication.",
+      "published": "2026-11-26",
+      "link": "http://arxiv.org/abs/2611.36273v1",
+      "pdf_link": "http://arxiv.org/pdf/2611.36273v1.pdf",
+      "source": "arXiv",
+      "methods": [
+        "CVD",
+        "SEM / TEM"
+      ],
+      "materials": [
+        "Graphene"
+      ],
+      "applications": [
+        "Catalysis"
+      ]
+    },
+    {
       "title": "Nanoparticles with a BANG: Detonation-Driven Synthesis of Metals and Metal Oxides",
       "summary": "Bristol Accelerated Nanoparticle Generation (BANG) method is a solvent- and capping-agent-free nanoparticle synthesis. Previous work was limited mostly to gold, silver and copper particles. Here, the method is extended to ten further elements, including Pb, Bi, Tl, Mn, Fe, Zn, Pt, Ni, Cd and Pd. Detonation in air favoured metal formation for less oxophilic metals, whereas detonation of silver azide under nitrogen suppressed detectable silver oxide formation while retaining locally identified hexagonal close-packed (HCP) Ag alongside face-centred cubic (FCC) Ag. The outcome of the synthesis can be modified by changing the detonation environment, while the highly non-equilibrium conditions provide access to phases that are difficult to obtain using conventional synthetic routes. BANG is a broadly applicable, highly non-equilibrium nanoparticle synthesis method whose products are governed by precursor chemistry and atmosphere, with potential access to kinetically trapped phases and direct supported-particle deposition.",
       "published": "2026-11-24",
@@ -270,6 +1139,153 @@
       ],
       "materials": [],
       "applications": [
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Nonlinear Optical Properties of MXenes for Photonic Applications",
+      "summary": "MXenes - a rapidly expanding family of two-dimensional transition-metal carbides, nitrides, and carbonitrides - have emerged as powerful nonlinear photonic materials owing to their metallic conductivity, ultrafast carrier dynamics, broadband optical response, and highly tunable surface chemistry. This Review provides the first comprehensive overview of the nonlinear optical (NLO) properties of MXenes and their growing impact on advanced photonic technologies. We discuss state-of-the-art synthesis strategies, from fluoride-based etching to molten-salt, electrochemical, and CVD-enabled routes, highlighting how structural quality and surface terminations govern optical behaviour. A detailed analysis of third-order nonlinearities including Kerr effects, two- and multi-photon absorption, saturable and reverse-saturable absorption, and harmonic generation is presented, supported by quantitative comparisons across MXene families. We further examine modelling approaches linking band structure to nonlinear response and survey application frontiers such as gas sensing, ultrafast lasers, all-optical limiters, and emerging photonic neural networks. Finally, we outline future research directions spanning material engineering, device integration, and quantum/nonlinear metasurface platforms. Together, these insights position MXenes as a transformative materials platform for next-generation nonlinear photonics and ultrafast all-optical information processing.",
+      "published": "2026-11-07",
+      "link": "http://arxiv.org/abs/2611.10686v1",
+      "pdf_link": "http://arxiv.org/pdf/2611.10686v1.pdf",
+      "source": "arXiv",
+      "methods": [
+        "CVD"
+      ],
+      "materials": [
+        "MXene"
+      ],
+      "applications": [
+        "Gas Sensors",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Electrically tunable moiré hybridization in scalable twist-with-a-spacer structures",
+      "summary": "Moiré superlattices emerge from the interplay between interlayer hybridization and long-wavelength periodicity, both set by the twist angle between layers in direct contact. Here we show that moiré minibands and pronounced Brown-Zak oscillations persist even when twisted graphene layers are separated by an atomically thin spacer, such as a misaligned graphene monolayer. This twist-with-a-spacer architecture reduces interlayer coupling, such that moiré hybridization can be tuned with a modest displacement field without changing moiré periodicity, allowing us to disentangle the roles of those parameters in miniband formation. Importantly, the spacer suppresses atomic relaxation, enabling highly uniform, rigid superlattices at twist angles down to ~0.1 degree. This robustness allows twist-with-a-spacer structures to be grown directly by scalable chemical vapour deposition (CVD): devices fabricated from CVD-grown structures exhibit the same moiré physics phenomena as those assembled manually. Our work provides insights into the physics of moiré bandstructure formation and opens a route towards scalable moiré systems.",
+      "published": "2026-11-02",
+      "link": "http://arxiv.org/abs/2611.02471v1",
+      "pdf_link": "http://arxiv.org/pdf/2611.02471v1.pdf",
+      "source": "arXiv",
+      "methods": [
+        "CVD",
+        "SEM / TEM",
+        "BET"
+      ],
+      "materials": [
+        "Graphene"
+      ],
+      "applications": [
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Beyond Synthesis Conditions: Linking In-situ Growth Dynamics to Carbon Nanotube Forest Properties through Multimodal Machine Learning",
+      "summary": "Machine learning for chemical vapor deposition (CVD) of carbon nanotubes (CNTs) has largely mapped static synthesis conditions to final properties, implicitly treating these conditions as a complete description of growth. Here, we test this assumption by integrating gas-flow conditions with in-situ time-resolve growth profiles (growth curves) of vertically aligned CNT forests. We introduce an observation-window analysis, in which prediction is evaluated as a function of observation time by providing models with the growth curve only up to progressively later times, to determine not only whether a property can be predicted, but when the necessary information becomes available during synthesis. Clustering of normalized growth curves revealed distinct growth patterns independent of final forest height. The gas conditions alone could predict the initial growth rate but not the growth lifetime and failed to capture the variation in yield (R^2<0). Adding the growth curve improved yield prediction (R^2~0.4-0.5), with the relevant information emerging during the intermediate and later stages of growth rather than at its onset. In contrast, density and G/D ratio, which forest height does not record, showed no consistent improvement. The maximum height and lifetime could be estimated with moderate accuracy midway through the 10-min growth. Permutation feature importance identified water vapor and H_2, both linked to catalyst activity, as the most informative gas variables. These results indicate that variation unexplained by synthesis conditions is not merely noise but reflects an evolving catalyst state, and they establish mid-growth decision points for autonomous synthesis, enabling early termination of unpromising batches and, ultimately, in-batch adjustment of growth conditions.",
+      "published": "2026-10-31",
+      "link": "http://arxiv.org/abs/2611.00739v1",
+      "pdf_link": "http://arxiv.org/pdf/2611.00739v1.pdf",
+      "source": "arXiv",
+      "methods": [
+        "CVD"
+      ],
+      "materials": [
+        "CNTs"
+      ],
+      "applications": [
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Ultrasound-Assisted Facile Nanoconfinement of Luminescent Guests in Zirconium Metal-Organic Frameworks",
+      "summary": "An accelerated sonochemical route for fabricating luminescent guest-MOF (LG@MOF) composites is demonstrated, for which light-emitting molecules are nanoconfined within porous zirconium-based hosts using probe ultrasonication rather than conventional bath sonication. Ultrasonication enables the rapid synthesis of crystalline UiO-66 and UiO-67 nanocrystals within 10 minutes, with material yields of up to 92%, and facile in situ guest encapsulation within 1 hour, hence notably faster than the traditional 24-hour solvothermal route. Using UiO-66 and the larger-pore UiO-67 as porous hosts, tuneable single- and dual-guest fluorescent host-guest systems incorporating Rhodamine B (RB) and Fluorescein (F) were achieved. Photophysical characterisation showed broadband emission, tuneable colours, high quantum yield and improved lifetime, highlighting the synergy between sonochemical conditions, structural defects, and photophysical behaviour. Additionally, the sonochemically prepared LG@UiO particles show well-defined crystal facets and potential as photoactive thin films for solid-state lighting, demonstrating their promise as a tuneable light source for optical sensing and nanophotonics.",
+      "published": "2026-10-29",
+      "link": "http://arxiv.org/abs/2610.39622v1",
+      "pdf_link": "http://arxiv.org/pdf/2610.39622v1.pdf",
+      "source": "arXiv",
+      "methods": [
+        "Solvothermal",
+        "Sonochemical",
+        "SEM / TEM",
+        "BET"
+      ],
+      "materials": [
+        "MOF"
+      ],
+      "applications": [
+        "Gas Sensors",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Nanoscale chemical engineering of Ti3C2Tx MXene multilayers through in situ electron beam irradiation in a TEM",
+      "summary": "Defect engineering in low-dimensional materials is a powerful approach to tailor their structure and chemistry at the atomic scale, with high relevance for tuning physical properties. Here, we apply this strategy to MXenes, one of the largest families of two-dimensional (2D) materials, and demonstrate the use of a highly focused scanning transmission electron microscope (STEM) beam for the structural and chemical nanoengineering of titanium carbide (Ti3C2Tx) multilayers. By adjusting the beam energy, electron dose, and scanning parameters, Ti3C2Tx multilayers were irradiated at 80 and 300 keV and characterized in situ using annular dark-field imaging and electron energy-loss spectroscopy (EELS). The irradiation induces gradual structural and chemical modifications, largely driven by the selective sputtering of atomic species and MXene layers. We identify irradiation conditions that selectively remove Cl or F surface terminations while largely preserving the Ti3C2 framework, whereas other conditions promote preferential carbon removal, in agreement with theoretical predictions. Most notably, electron irradiation drives the migration and accumulation of initially dilute nitrogen impurities within the irradiated regions, leading to the formation of nitrogen-rich titanium carbonitride (Ti3CyNzTx) nanodomains embedded in the Ti3C2Tx multilayers. These laterally patterned carbide/carbonitride architectures constitute in-plane MXene heterostructures with nanometer-scale spatial control. These results demonstrate that electron irradiation can be used to locally tailor MXene composition and create nanoscale architectures beyond those accessible through conventional chemical synthesis.",
+      "published": "2026-10-19",
+      "link": "http://arxiv.org/abs/2610.27240v1",
+      "pdf_link": "http://arxiv.org/pdf/2610.27240v1.pdf",
+      "source": "arXiv",
+      "methods": [
+        "Sputtering",
+        "SEM / TEM"
+      ],
+      "materials": [
+        "MXene"
+      ],
+      "applications": [
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Stabilization of Ferroelectric Domains via Interfacial Strain in HoFeO3- BaTiO3 Nanofiber Heterostructures for Enhanced Hybrid Energy Harvesting",
+      "summary": "Piezoelectric nanogenerators (PENGs) are an attractive platform for self-powered mechanical-energy harvesting, but their output is often limited by depolarization fields, charge Piezoelectric nanogenerators (PENGs) are often limited by depolarization fields, charge leakage and inefficient stress transfer to the active dipoles. Here we report HoFeO$_3$-BaTiO$_3$ (HFO-BTO) nanofiber heterostructures prepared by alternating sol-gel electrospinning, in which orthorhombic HoFeO$_3$ ($Pbnm$) and tetragonal BaTiO$_3$ ($P4mm$) coexist in intimate contact. X-ray diffraction confirms phase coexistence, while high-resolution transmission electron microscopy, Raman spectroscopy and electron-density maps indicate local interfacial lattice distortion and strengthened Ti-O covalency. Polarization-electric field loops show that the heterostructure retains a polarization comparable to that of BaTiO$_3$ (16.39 vs 15.80 $μ$C cm$^{-2}$ at zero field), while its switching-current maximum shifts to a higher field (~7 vs ~3.5 kV cm$^{-1}$), consistent with strain-stabilized ferroelectric domains. Encapsulated in polydimethylsiloxane and excited by cyclic impact, the unpoled HFO-BTO device delivers open-circuit voltage peaks of +6/-8 V and a power density of 24.31 $μ$W cm$^{-3}$ at a 4.7 M$Ω$ load, 2.4 times that of an identically prepared BaTiO$_3$ device and 8.7 times that of the HoFeO$_3$ device, with a triboelectric contribution estimated at ~11%. These results link interface-driven lattice distortion to improved electromechanical output in lead-free, all-oxide nanofiber heterostructures.",
+      "published": "2026-10-19",
+      "link": "http://arxiv.org/abs/2610.26611v2",
+      "pdf_link": "http://arxiv.org/pdf/2610.26611v2.pdf",
+      "source": "arXiv",
+      "methods": [
+        "Sol-Gel",
+        "Electrospinning",
+        "XRD",
+        "SEM / TEM",
+        "Raman"
+      ],
+      "materials": [],
+      "applications": [
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Atomic-level study of dose-dependent lattice thermal conductivity degradation in irradiated tungsten",
+      "summary": "Plasma-facing components (PFCs) in future fusion reactors must withstand extreme environments, making tungsten (W) a prime candidate material due to its high thermal conductivity, high melting temperature, low sputtering yield, low tritium absorption. However, neutron irradiation introduces complex nanostructural defects that severely degrade these critical properties. In this work, we use Non-Equilibrium Molecular Dynamics (NEMD) simulations coupled with the Creation Relaxation Algorithm (CRA) to investigate the lattice thermal conductivity (kappa) of W across a wide range of irradiation doses. Systems treated with different doses up to 1.8 canonical displacements per atom (cdpa) were simulated to generate and study diverse defect structures, including vacancies and self-interstitial atom (SIA) clusters. By correlating spatially-resolved temperature gradients with local defect concentrations, we show that even small changes in defect type and distribution significantly affect thermal transport. We employ Machine Learning (ML) models to develop a quantitative relationship between the defect features and the resulting thermal conductivity degradation. The ML analysis identifies vacancy density as the dominant structural factor controlling thermal transport. We found a significant, nonlinear suppression of kappa with increasing defect density. Predictive multi-defect mapping built upon our ML model resolved a step-like degradation transition at a critical vacancy threshold of 0.05 at.%, beyond which phonon scattering completely saturated and capped the maximum relative lattice thermal conductivity degradation at approximately 30 at.%. This integrated simulation and ML approach provides a powerful, predictive framework for quantifying the complex relationship between structure and thermal conductivity in irradiated fusion materials.",
+      "published": "2026-10-19",
+      "link": "http://arxiv.org/abs/2610.26502v1",
+      "pdf_link": "http://arxiv.org/pdf/2610.26502v1.pdf",
+      "source": "arXiv",
+      "methods": [
+        "Sputtering",
+        "SEM / TEM",
+        "BET"
+      ],
+      "materials": [],
+      "applications": [
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Localized Joule heating and carbonization process optimization of 3D printed polymer structures for lab-on-CMOS applications",
+      "summary": "Use of carbon electrodes integrated with CMOS technology has great promise for lab-on-chip, biomedical, environmental, and industrial applications. One method of developing carbon electrodes is to 3D print polymer nanostructures on a CMOS chip, and use a thermal annealing process to pyrolyze them into carbon at high temperature, approximately 950 °C. Such high temperature is detrimental to the CMOS sensor circuits, causing severe degradation. We present a novel solution of localized Joule heating of these polymer nanostructures to achieve complete carbonization of the electrodes. Both analytical and COMSOL simulations guided the experiments to characterize the carbonization process conditions. Partial carbonization was achieved at 500-600 °C of global temperature, and complete carbonization was achieved by localized Joule heating. Pyrolized nanostructures monolithic samples on a silica wafer were fabricated using standard material processing, such as 2-Photon Polymerization. Pyrolysis was achieved by Rapid Thermal Processing (RTP). Observations using optical microscopy, scanning electron microscopy, and Raman spectroscopy demonstrated the feasibility of polymer carbonization within a CMOS compatible temperature window.",
+      "published": "2026-10-11",
+      "link": "http://arxiv.org/abs/2610.15238v1",
+      "pdf_link": "http://arxiv.org/pdf/2610.15238v1.pdf",
+      "source": "arXiv",
+      "methods": [
+        "Pyrolysis",
+        "SEM / TEM",
+        "Raman"
+      ],
+      "materials": [],
+      "applications": [
+        "Drug Delivery",
         "Catalysis"
       ]
     },
@@ -288,6 +1304,25 @@
       "applications": [
         "Drug Delivery",
         "Gas Sensors",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Precursor stoichiometry controls dopant structure, defect chemistry, and valence in Mn-doped ZnGa$_2$O$_4$ nanocrystals",
+      "summary": "The luminescence of doped nanocrystals is usually optimised through the activator; here we show that the host cation ratio is an equally decisive, and largely overlooked, design variable. Mn-doped ZnGa$_2$O$_4$ nanocrystals (Mn:Zn = $4\\times10^{-4}$) were grown hydrothermally at nominal Zn/Ga ratios between 0.30 and 0.75 (stoichiometric: 0.50) and post-annealed at 400--1100$^\\circ$C, and the resulting composition--temperature matrix was mapped by X-ray- and UV-excited luminescence, EPR, Rietveld-refined X-ray diffraction, Raman spectroscopy and SEM. The as-grown crystals are phase-pure spinel at every composition and accommodate their off-stoichiometry internally as a point-defect inventory, reflected in a 0.4\\% variation of the lattice parameter; on annealing, the excess gallium is exsolved as $β$-Ga$_2$O$_3$ in amounts set by the solution composition. The Mn$^{2+}$ emission separates into two optima, near-stoichiometric crystals annealed at 400--600$^\\circ$C and Zn-excess crystals annealed at 1100$^\\circ$C, the latter being twice as bright under X-ray excitation. Under X-ray and 365~nm excitation the two optima are separated by a minimum at 800$^\\circ$C that coincides with a collapse of the Mn$^{2+}$ EPR population and has no counterpart in the Raman linewidths, identifying transient, defect-compensated oxidation of the dopant rather than lattice degradation as its origin. The most Zn-rich composition shows neither Mn$^{2+}$ nor Mn$^{4+}$ emission at any annealing stage, whereas its trace Cr$^{3+}$ emission is strong, indicating that Mn is rejected already during growth. Solution stoichiometry therefore acts on two levels, dopant capture and native-defect inventory, while annealing controls dopant valence and lattice order. The brightest high-temperature phosphor is thus not the nominally stoichiometric one, but the composition whose excess is consumed on its way to stoichiometry.",
+      "published": "2026-10-09",
+      "link": "http://arxiv.org/abs/2610.14195v1",
+      "pdf_link": "http://arxiv.org/pdf/2610.14195v1.pdf",
+      "source": "arXiv",
+      "methods": [
+        "Hydrothermal",
+        "XRD",
+        "SEM / TEM",
+        "Raman",
+        "BET"
+      ],
+      "materials": [],
+      "applications": [
         "Catalysis"
       ]
     },
@@ -327,6 +1362,107 @@
       ]
     },
     {
+      "title": "AI-guided high-throughput discovery of iridium- and ruthenium-free palladium-oxide catalysts for durable acidic oxygen evolution",
+      "summary": "Catalyzing acidic oxygen evolution at the proton-exchange-membrane water electrolysis (PEMWE) anode relies almost entirely on iridium or ruthenium, drawn from concentrated supply chains that constrain gigawatt-scale deployment. We report an artificial intelligence (AI)-guided, human-supervised closed-loop platform (>90% automation) integrating combinatorial sputter synthesis, high-throughput screening, machine-learning composition-property models, adaptive multi-objective optimization, and context-aware large-language-model reasoning, where lead catalysts advanced to long-term validation in 1 M H2SO4 at 10 mA cm-2. Navigating a combinatorial metal oxide space, the platform iteratively evaluated the activity-stability trade-off of 2,942 catalysts across 53 material systems and 26 elements, surfacing Ir- and Ru-free complex oxides such as InMnPdOx and NiTaPdOx that conventional design logic, and off-the-shelf language models, would not predict. In retrospective benchmarking, our sequential learning agent advanced the activity-stability frontier faster than fixed-policy Bayesian optimization or in-context language-model selection. During long-term testing, NiTaPdOx operated at lower overpotential than PdOx, but both eventually exceeded 0.5 V: PdOx at ~200 h and NiTaPdOx at ~470 h. InMnPdOx showed a similar overpotential improvement in addition to a dramatic increase in operational stability, retaining overpotential below 0.5 V over 1,000 h of operation. The additive elements promote the formation of a nanostructure that is associated with catalytic activity while stabilizing Pd against corrosion. The results highlight the power of AI-driven science in addressing long-standing challenges in materials chemistry, and the greater availability of Pd relative to incumbent Ir and Ru offers a near-term option to ease supply constraints on scaled electrochemical H2 generation.",
+      "published": "2026-09-24",
+      "link": "http://arxiv.org/abs/2609.30133v2",
+      "pdf_link": "http://arxiv.org/pdf/2609.30133v2.pdf",
+      "source": "arXiv",
+      "methods": [
+        "SEM / TEM"
+      ],
+      "materials": [],
+      "applications": [
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Multimodal and Multiscale Interrogation of a Mechanically Tough Glass Forming Copper-Based Metal-Organic Framework",
+      "summary": "A copper-based metal-organic framework, Cu(Im)2, was synthesized using a sol-gel process and subsequently melt-quenched into glass upon heating above 240 °C. In this paper, we present a multimodal, multiscale interrogation of the MOF nanocrystals and the resulting glasses. Structural characterization using X-ray diffraction, atomic force microscopy, and electron microscopy was performed to understand the morphology and size of the synthesized nanocrystals and glasses. Thermogravimetric analysis and differential scanning calorimetry were employed to understand the melting process of the crystals to form the glass. Synchrotron pair distribution function analysis was performed to verify that the framework structure is maintained upon melting, and nearfield infrared nanospectroscopy provided insight into the local chemical structure of the materials. The mechanical characterization via nanoindentation revealed that the resulting glasses exhibit an appreciably high elastic modulus (~10 GPa) and the highest fracture toughness (K_1c ~ 0.5 MPa m^1/2) yet reported for MOF glasses. This development is central to the emerging field of MOF-based materials processing and shaping, while upholding mechanical robustness and resistance to cracking.",
+      "published": "2026-09-03",
+      "link": "http://arxiv.org/abs/2609.03725v1",
+      "pdf_link": "http://arxiv.org/pdf/2609.03725v1.pdf",
+      "source": "arXiv",
+      "methods": [
+        "Sol-Gel",
+        "XRD",
+        "TGA",
+        "AFM"
+      ],
+      "materials": [
+        "MOF"
+      ],
+      "applications": [
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Direct observation of flat bands in near-magic-angle twisted bilayer CVD graphene",
+      "summary": "Advances in chemical vapor deposition (CVD) growth have driven graphene crystal quality to unprecedented levels, yet it is still unknown whether this route can realize the fragile flat-band and correlated states of the magic-angle (MA) twisted bilayer graphene (TBG). Here, we report on the experimental observation by room-temperature nano-angle-resolved photoemission spectroscopy (nano-ARPES) of flat bands in a TBG sample close to the MA, assembled via a grow-and-stack protocol based on low-pressure CVD of graphene on copper. Our study indicates electronic bands fully comparable to those measured in exfoliation-based samples and determines the size of the largest near-MA domain to be compatible with electronic transport experiments, motivating further experiments on flat band physics in CVD-graphene.",
+      "published": "2026-09-02",
+      "link": "http://arxiv.org/abs/2609.02403v1",
+      "pdf_link": "http://arxiv.org/pdf/2609.02403v1.pdf",
+      "source": "arXiv",
+      "methods": [
+        "CVD",
+        "SEM / TEM"
+      ],
+      "materials": [
+        "Graphene"
+      ],
+      "applications": [
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Electrospun Fields: 3D Nano-Fiber Material Computation as Design Method",
+      "summary": "We present a robotic electrospinning platform and design method for depositing nanofiber membranes onto non-planar, three-dimensional conductive geometries. Conventional electrospinning relies on fixed emitters and planar grounded collectors, which restricts deposition to flat substrates: on concave geometries, field shielding prevents fibers from reaching recessed regions, and material bridges across elevated features instead. We address this with a custom end-effector integrated with a six-axis UR20 arm. The tool carries a localized stepper-driven syringe pump that maintains consistent polymer flow independent of orientation, and routes high-voltage DC (up to 25 kV) directly to a robot-mounted needle, turning the arm into a mobile emitter with full kinematic control over position, orientation, working distance, and traversal velocity. Toolpaths that continuously reorient the emitter along surface normals give access to concave topologies unreachable by fixed-axis systems. We characterize the resulting deposition behavior in two parts. A catalog of four bio-compatible polymer systems (PEO, PVA, keratin-PEO, silk-PEO) establishes the operating envelope, reporting deposition speed, jet stability, fiber size, alignment, and durability for each. A taxonomy of 3D-printed conductive scaffolds spanning geometric primitives, hybrid compositions, and square, triangular, and hexagonal lattices links collector geometry to fiber alignment, density, and cross-void bridging. We also demonstrate programmable grounding, in which selectively energized pins in an array steer deposition without changing physical geometry. Assembly instructions and toolpath-generation code are released as an open-source repository.",
+      "published": "2026-08-24",
+      "link": "http://arxiv.org/abs/2609.05487v1",
+      "pdf_link": "http://arxiv.org/pdf/2609.05487v1.pdf",
+      "source": "arXiv",
+      "methods": [
+        "Electrospinning",
+        "SEM / TEM"
+      ],
+      "materials": [],
+      "applications": []
+    },
+    {
+      "title": "Lifshitz transitions and isospin polarization in twist-decoupled monolayer-bilayer graphene",
+      "summary": "Bernal-stacked bilayer graphene (BLG) hosts correlated electronic phases tied to low-energy Lifshitz transitions at saddle points in its valence band. To access this regime, ultralow charge disorder and control over a vertical electric field are simultaneously required. Here, we employ a twist-decoupled monolayer (MLG) to bias a proximal BLG in the absence of an external displacement field (D). We thereby reveal three-fold degenerate quantum Hall states at D = 0, with multiple transitions driven by doping, magnetic and electric field. Spontaneous broken symmetry in the vicinity of the valence band edge is signaled by the emergence of quantum oscillations with anomalous frequencies and large quasiparticle mass. These results indicate that electronic interactions in BLG are preserved in presence of an atomically close MLG, while showcasing the potential of CVD-grown graphene multilayers for the exploration of correlated phases of matter.",
+      "published": "2026-08-03",
+      "link": "http://arxiv.org/abs/2608.02899v1",
+      "pdf_link": "http://arxiv.org/pdf/2608.02899v1.pdf",
+      "source": "arXiv",
+      "methods": [
+        "CVD"
+      ],
+      "materials": [
+        "Graphene"
+      ],
+      "applications": [
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Large-area CVD Graphene for Photogating-Based Photodetection",
+      "summary": "Our work explores large-area CVD graphene as a scalable platform for photodetectors. We show that substrate-induced photogating in graphene/SiO$_2$/Si structures enables a photoconductivity signal in mono-, bi-, and trilayer CVD graphene. The devices respond to illumination with photon energies above the Si band gap and do not respond to telecom frequency, suggesting the photoconductivity mechanism through the photogating. Large sample area and gate voltage-dependent resistivity measurements allow us to prove the dominant role of the photogating directly, demonstrating similarity of the capacitive recharging current and the photoresponse. The sensitivity is the highest (995 A/W) for the monolayer graphene. Increasing the number of graphene layers reduces the sensitivity due to screening and parallel conduction, but can improve detectivity by lowering the noise level. The sensitivity of CVD graphene device depends on fabrication route of photolitography: device with metal contacts fabricated before graphene transfer show higher photoresponce. Thus, our work demonstrate the potential of industrially relevant CVD graphene for sensitive photogating-based photodetectors.",
+      "published": "2026-07-27",
+      "link": "http://arxiv.org/abs/2607.24344v1",
+      "pdf_link": "http://arxiv.org/pdf/2607.24344v1.pdf",
+      "source": "arXiv",
+      "methods": [
+        "CVD"
+      ],
+      "materials": [
+        "Graphene"
+      ],
+      "applications": [
+        "Catalysis"
+      ]
+    },
+    {
       "title": "Effect of independent parameters on nanoparticle sizes in magnetron-sputtering inert-gas condensation",
       "summary": "Magnetron-sputtering inert-gas condensation (MS-IGC) provides a scalable, environmentally friendly vapour-phase synthesis approach for preparing customised nanoparticles (NPs) with bespoke properties via fine-tuning several deposition parameters. However, this high-level control comes with a caveat: the synthesis mechanisms are affected by deposition parameters in complicated ways, often yielding unpredictable outputs. This report details the working mechanism of a typical MS-IGC system, achieving in situ synthesis, size screening, and directional deposition of nanoclusters through the synergistic operation of the three vacuum chambers (condensation, screening, and deposition). The study systematically explores the regulation laws of multiple key process parameters (e.g., inert-gas flows, aggregation length, etc.) on the formation, size distribution, and deposition behaviour of nanoclusters, to rationalise their chosen values toward optimised output. To this end, multiple linear regression analysis was performed to isolate the effect of each deposition parameter and thus quantify its effect on the NP size and size distribution. Our results indicate that parameters that may prolong the nascent NPs' residence inside the condensation chamber (most prominently, the exit nozzle diameter) can positively affect the final NP size. This study expands the understanding of NP formation, enabling improved experimental control and process optimisation.",
       "published": "2026-07-20",
@@ -339,6 +1475,22 @@
       ],
       "materials": [],
       "applications": []
+    },
+    {
+      "title": "Phase nucleation, coarsening and evolution pathways of a sputtered nanostructured Inconel 725 alloy during heat treatment",
+      "summary": "Physical vapor deposition enables the fabrication of nanostructured superalloys with unique defect architectures, yet their phase evolution pathways can differ significantly from those of conventionally processed alloys. In this study, the effects of solution and aging treatments on phase selection and precipitation behavior in sputtered Inconel 725 films with an initially uniform columnar nanotwinned structure were systematically investigated. Direct aging at relatively low temperatures promoted extensive δ-phase precipitation at twin boundaries and defect-rich regions, which depleted Nb from the γ matrix and suppressed γ'/γ\" precipitation. In contrast, high-temperature solution treatment induced recrystallization and eliminated the nanotwinned structure, significantly reducing δ-phase precipitation and increasing Nb availability to enable the formation of ultrafine spherical γ'/γ\" precipitates within a refined γ matrix (<1 μm). Subsequent aging treatments promoted elemental partitioning and drove the morphological evolution of γ'/γ\" precipitates from spherical to lenticular forms, while δ precipitation became increasingly concentrated along grain boundaries. This spatial separation of intragranular γ'/γ\" and grain-boundary δ phases enabled simultaneous precipitation strengthening and grain stabilization, resulting in hardness values approaching 9 GPa. As a whole, this study demonstrates that the initial templates provided by defect structures can govern phase selection and precipitation pathways, providing a strategy for tailoring microstructure and achieving synergistic strengthening in nanostructured superalloys.",
+      "published": "2026-07-17",
+      "link": "http://arxiv.org/abs/2607.16495v2",
+      "pdf_link": "http://arxiv.org/pdf/2607.16495v2.pdf",
+      "source": "arXiv",
+      "methods": [
+        "PVD",
+        "SEM / TEM"
+      ],
+      "materials": [],
+      "applications": [
+        "Catalysis"
+      ]
     },
     {
       "title": "Are we facing a reproducibility crises in materials synthesis? A systematic review of Turkevich AuNP synthesis and CVD MoS2 growth",
@@ -355,6 +1507,26 @@
         "Gold NPs (Au)"
       ],
       "applications": [
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Enhanced hydrogen response of copper-doped TiO$_2$ synthesised by helium-assisted magnetron sputtering",
+      "summary": "Cu-doped TiO$_2$ thin films for hydrogen sensing were synthesised by reactive DC magnetron sputtering in Ar/O$_2$/He mixtures, with the He fraction used as a control parameter for film growth. By combining normal-angle deposition (NAD) and glancing-angle deposition (GLAD) with post-deposition annealing, the effects of He on microstructure formation and sensor performance were examined. X-ray diffraction and electron microscopy revealed that He promotes nanostructuring, lattice expansion in as-deposited NAD films, increased porosity after annealing, and a stronger anatase character in the final oxide layers. These structural changes, which enhance the reactive surface area, lead to improved hydrogen sensing at 300\\,$^\\circ$C in 1~vol.\\,\\% H$_2$. The response of NAD films increased from 1.4 to 6.0 simply by replacing part of the argon with helium, whereas GLAD films showed only a modest increase. The observed nanostructuring is discussed in terms of a simulation-supported growth scenario involving energetic backscattered He, a reduced hammering effect, and cooling-related suppression of adatom mobility, which together favour the formation of a more open sensing layer. Helium-assisted sputtering represents a useful physical route for tailoring oxide thin films for gas-sensing applications.",
+      "published": "2026-07-03",
+      "link": "http://arxiv.org/abs/2607.03268v1",
+      "pdf_link": "http://arxiv.org/pdf/2607.03268v1.pdf",
+      "source": "arXiv",
+      "methods": [
+        "Sputtering",
+        "XRD",
+        "BET"
+      ],
+      "materials": [
+        "Graphene"
+      ],
+      "applications": [
+        "Gas Sensors",
         "Catalysis"
       ]
     },
@@ -431,6 +1603,39 @@
       ]
     },
     {
+      "title": "Impact of Disorder Dynamics and Multi-Domain Kinetics on the Sliding Ferroelectricity of CVD-Grown 3R-WSe2 Bilayers",
+      "summary": "Sliding ferroelectricity in van der Waals (vdW) layered systems has emerged as a promising route toward non-volatile nanoscale devices, where interlayer displacement in non-centrosymmetric bilayers generates an out-of-plane polarization. In particular, 3R-stacked bilayer transition metal dichalcogenides (TMDs) grown via chemical vapor deposition (CVD) have been shown to host such polarization due to broken inversion symmetry. However, a detailed investigation of the 2D ferroelectric (FE) properties of CVD-grown 2D films, particularly the role of intrinsic disorder, such as structural defects and domain structure, remains poorly understood. Here, we investigate the FE switching characteristics of CVD-grown 3R-stacked WSe2 using a graphene-based ferroelectric field-effect transistor (graphene-FE-FET) architecture, where graphene serves as a highly sensitive probe of induced charge modulation due to polarization switching of FEs. We show that the growth-induced structural disorder significantly impacts polarization switching, while multi-domain kinetics governs the evolution of the FE response. These findings provide important insights into the design and optimization of FE devices based on vdW materials.",
+      "published": "2026-05-30",
+      "link": "http://arxiv.org/abs/2606.00665v1",
+      "pdf_link": "http://arxiv.org/pdf/2606.00665v1.pdf",
+      "source": "arXiv",
+      "methods": [
+        "CVD",
+        "SEM / TEM"
+      ],
+      "materials": [
+        "Graphene"
+      ],
+      "applications": [
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Microstructure-Aware Deep Learning Bridges Atomistics to Macroscale for Shock-to-Detonation Prediction",
+      "summary": "The shock-to-detonation transition in energetic materials is governed by coupled processes spanning Angstroms to millimeters and femtoseconds to microseconds, where traditional multiscale models fail due to the lack of scale separation. We address this grand challenge by directly bridging large-scale molecular dynamics (MD) simulations with continuum finite-element (FE) models using MISTnetX, a convolutional deep neural network. Trained on MD simulations of shock propagation through complex microstructures, MISTnetX captures shock-microstructure interactions, hotspot formation, and the transition to deflagration, supplying critical sub-grid information to FE simulations of mechanics, shocks, thermal transport, and chemistry. Applied to a synthetic but realistic nanostructured plastic-bonded RDX composite, MISTnetX enables parameter-free prediction of the full run-to-detonation transition.",
+      "published": "2026-05-26",
+      "link": "http://arxiv.org/abs/2605.27325v1",
+      "pdf_link": "http://arxiv.org/pdf/2605.27325v1.pdf",
+      "source": "arXiv",
+      "methods": [
+        "Detonation Synthesis"
+      ],
+      "materials": [],
+      "applications": [
+        "Catalysis"
+      ]
+    },
+    {
       "title": "Near-Infrared-Triggered Photodynamic Antibacterial Therapy Using Rose Bengal-Coated Upconverting Nanoparticles",
       "summary": "Antimicrobial photodynamic therapy (aPDT) is a promising modality for inactivation of antibiotic resistant bacteria, relying on the activation of a photosensitizer (PS) by light of a specific wavelength. This process results in the formation of reactive oxygen species, which ultimately induce cell death. However, aPDT in its conventional form, is limited by the shallow penetration of visible light, restricting its effectiveness for treatment of soft tissue and orthopaedic tissues. To overcome this limitation, near-infrared (NIR) absorbing PS can be used. However, poor stability in vivo after injection, ineffective microbial targeting due to hydrophilic nature and off-site tissue damage are the issues with use of NIR absorbing bare PSs. This issue can be mitigated by combining NIR light with a upconverting nanoparticles (UCNPs), which mediate in conversion of NIR into visible light for effective PS activation. In this study, LaF$_3$:Er$^{3+}$,Yb$^{3+}$ nanoparticles were synthesized using a hydrothermal method and coated with Rose Bengal (RB), a promising hydrophilic PS for aPDT, to evaluate the potential for NIR-triggered aPDT. Characterization of the synthesized UCNPs confirmed the crystalline structure, size distribution and successful RB functionalization. Photophysical studies demonstrated efficient energy transfer between UCNPs and RB, leading to singlet oxygen ($^1$O$_2$) generation in vitro. Antibacterial studies against Methicilin resistant Staphylococcus aureus (MRSA), a superbug of implicated soft tissue and orthopaedic infections, revealed significant photo-bactericidal efficacy upon NIR irradiation, indicating the potential of RB-coated UCNPs for aPDT applications.",
       "published": "2026-05-26",
@@ -489,6 +1694,25 @@
       ]
     },
     {
+      "title": "Generalized Phase Diagrams for Graphene CVD growth on Copper",
+      "summary": "Understanding the competition between first-layer lateral expansion and second-layer nucleation is essential for layer-controlled graphene growth via chemical vapor deposition (CVD). Building on our previous phase diagram framework based on the dimensionless parameters $α$ and $Γ$, we develop an enhanced model incorporating two previously neglected effects: thermal-expansion-induced substrate strain and chemical desorption of carbon monomers via reverse dehydrogenation. First-principles calculations are employed to determine the strain-dependent diffusion and attachment barriers on both exposed and graphene-covered Cu(111) surfaces. By mapping the multi-step CVD process into an effective quasi-physical vapor deposition, we construct a generalized phase diagram characterized by the coupled effects of $α$, $Γ$, and a newly introduced desorption parameter $Z$. Our results show that tensile strain expands the bilayer graphene (BLG) growth window for critical nucleus sizes $i^*>1$. In contrast, chemical desorption suppresses BLG formation in the high-$Γ$ regime via $Z$-dependent monomer depletion. This unified framework provides a predictive guide for the rational synthesis of high-quality bilayer graphene by linking macroscopic growth parameters to microscopic layer-selection mechanisms.",
+      "published": "2026-05-20",
+      "link": "http://arxiv.org/abs/2605.20783v1",
+      "pdf_link": "http://arxiv.org/pdf/2605.20783v1.pdf",
+      "source": "arXiv",
+      "methods": [
+        "CVD",
+        "PVD",
+        "BET"
+      ],
+      "materials": [
+        "Graphene"
+      ],
+      "applications": [
+        "Catalysis"
+      ]
+    },
+    {
       "title": "Threefold Efficiency Enhancement and Narrowed Nanoparticle Size Distribution in Laser Ablation of Gold in Water by GHz-Burst Irradiation",
       "summary": "Laser ablation in liquids enables the synthesis of surfactant-free nanoparticles but remains limited in productivity due to intrinsic constraints imposed by the liquid environment. These constraints include nonlinear optical losses, material redeposition, and cavitation bubble-induced shielding. Temporal intensity shaping of the incident laser pulse offers a potential route to mitigate these limitations. Here, ultrashort GHz-burst ablation is applied to laser ablation of gold in water. By distributing the pulse energy into a sequence of picosecond sub-pulses arriving within the nanosecond time window preceding cavitation bubble formation, GHz-burst irradiation enables energy delivery before the onset of bubble-induced shielding. This increases the threshold fluence for nonlinear losses and yields an ablation efficiency enhancement of up to a factor of three compared to single-pulse ablation. Importantly, this efficiency gain is not accompanied by an increase in cavitation bubble size or lifetime. In addition to enhanced efficiency, burst irradiation yields a twofold narrower nanoparticle size distribution. These results demonstrate that GHz-burst ablation is a promising approach to increase productivity while simultaneously improving nanoparticle quality.",
       "published": "2026-05-13",
@@ -500,6 +1724,98 @@
         "SEM / TEM"
       ],
       "materials": [],
+      "applications": [
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Direct-write electrochemical nanofabrication of ultrasmall graphene devices",
+      "summary": "Electrode-free AFM oxidation, in which an AC bias applied between a conductive tip and the doped Si substrate patterns graphene without the need for resists, masks or contacts, has been attributed to capacitive coupling of the flake to the substrate. We show that this coupling has a consequence that has not previously been recognised: the flake being patterned is itself an element of the electrochemical circuit, so whether a given point can be written depends on the area of graphene electrically connected to it. On CVD graphene on 90 nm SiO2, etching inside a 1.7 micron island fails at nearly twice the threshold voltage for extended graphene and resumes as soon as the tip crosses onto the surrounding sheet; the order in which a pattern is written is therefore a process parameter. A circuit describing the tip meniscus junction and the flake to substrate capacitance accounts for this threshold, for frequency-independent etching from 100 Hz to 600 kHz on extended flakes and for the absence of etching under DC bias, and places the impedance of the junction during writing at a few gigaohms, that of the condensed water meniscus rather than of an ohmic tip graphene contact. The resulting design rule, that writing requires a connected area , a few square microns at 20 kHz, scales with oxide thickness and frequency and applies to any floating conductor patterned in this way. Finite difference simulations of capillary condensation and of the field within a meniscus only junction reproduce the island threshold. Within the process window mapped here (contact force, AC amplitude and frequency, tip speed and relative humidity) we write trenches 23 nm wide and a gate modulated ribbon less than 10 nm wide whose broadened conductance minimum is consistent with a transport gap.",
+      "published": "2026-05-12",
+      "link": "http://arxiv.org/abs/2605.12660v2",
+      "pdf_link": "http://arxiv.org/pdf/2605.12660v2.pdf",
+      "source": "arXiv",
+      "methods": [
+        "CVD",
+        "AFM",
+        "BET"
+      ],
+      "materials": [
+        "Graphene",
+        "SiO2"
+      ],
+      "applications": [
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Machine Learning and Molecular Simulations Reveal Mechanisms of ZIFs Polymorph Selection",
+      "summary": "Zn(imidazolate)$_2$ metal-organic frameworks (MOFs) exhibit a remarkable degree of polymorphism. Because of their promising industrial applications, many research groups have investigated phase transitions, phase diagram and relative stability of these polymorphs. There is now wide consensus in the research community that these MOFs are solvothermally formed via non-classical nucleation mechanisms, in which pre-nucleation clusters are first formed, followed by an intermediate amorphous structure that subsequently reorganizes to yield the final crystalline MOF. However, no study up to date has uncovered which part of the synthesis process determines the final polymorph obtained. In this work, path collective variable metadynamics simulations performed with a partially reactive force field give insights into mechanistic and thermodynamic aspects of the self-assembly of these MOFs. Databases of transient and intermediate synthesis structures are built from the simulations. By developing and applying neural network classifiers over these databases, it is found that both pre-nucleation clusters and the amorphous intermediate structures are polymorph-dependent. These results suggest that polymorph selection happens as early as the pre-nucleation cluster stage.",
+      "published": "2026-04-30",
+      "link": "http://arxiv.org/abs/2604.28106v1",
+      "pdf_link": "http://arxiv.org/pdf/2604.28106v1.pdf",
+      "source": "arXiv",
+      "methods": [
+        "Solvothermal",
+        "SEM / TEM"
+      ],
+      "materials": [
+        "MOF"
+      ],
+      "applications": [
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Visualizing Crystallization Dynamics and Transformation Pathways of Disordered Rocksalt Oxides During Thermally Activated Sol-Gel Synthesis",
+      "summary": "Sol-gel synthesis is a wet-chemical processing route for the fabrication of functional materials offering control over composition, morphology, and microstructure at relatively low processing temperatures compared to conventional solid-state synthesis methods. While the sol-gel process initiates with intermixed molecular precursors, the transformation pathways at the early nucleation stage are insufficiently understood. Here, the chemical and structural transformation of disordered rocksalt (DRX) Li1.2Mn0.4Ti0.4O2 (LMTO), a promising cathode material for lithium batteries, is studied by multiscale characterization tools. In situ heating transmission electron microscopy (TEM) using a liquid cell visualizes and identifies crystallization pathways at nanoscale. While some regions follow a classical multi-step transition through thermodynamically stable intermediates, others exhibit a kinetic shortcut in which intermediate nanocrystals dissolve into a localized amorphous matrix that directly precipitates the DRX structure. Macroscale FTIR corroborates the findings to be related to chemically distinct microenvironments in the gel precursor, with transition metal ions more strongly incorporated into the acetate-coordinated network than lithium. Although in situ heating TEM captures diverse local transformation pathways, in situ SXRD indicates that the macroscopic transformation proceeds predominantly through spinel LMTO and lithium titanite intermediates toward DRX-LMTO. The findings shed light on the spatiotemporal chemical and structural transformations in sol-gel derived DRX-LMTO materials, and call for fine tuning of such sol-gel chemistries to manipulate the crystallization pathways and achieve target material homogeneity more efficiently.",
+      "published": "2026-04-27",
+      "link": "http://arxiv.org/abs/2604.24941v1",
+      "pdf_link": "http://arxiv.org/pdf/2604.24941v1.pdf",
+      "source": "arXiv",
+      "methods": [
+        "Sol-Gel",
+        "FTIR",
+        "XRD",
+        "SEM / TEM"
+      ],
+      "materials": [],
+      "applications": [
+        "Batteries / Energy",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Identification and Structural Characterization of Twisted Atomically Thin Bilayer Materials by Deep Learning",
+      "summary": "Two-dimensional materials are expected to play an important role in next-generation electronics and optoelectronic devices. Recently, twisted bilayer graphene and transition metal dichalcogenides have attracted significant attention due to their unique physical properties and potential applications. In this study we describe the use of optical microscopy to collect the color space of chemical vapor deposition (CVD) molybdenum disulfide ($\\mbox{MoS}_2$), and the application of a semantic segmentation convolutional neural network (CNN) to accurately and rapidly identify thicknesses of $\\mbox{MoS}_2$ flakes. A second CNN model is trained to provide precise predictions on the twist angle of CVD-grown bilayer flakes. This model harnessed a dataset comprising over 10,000 synthetic images, encompassing geometries spanning from hexagonal to triangular shapes. Subsequent validation of the deep learning predictions on twist angles was executed through the second harmonic generation and Raman spectroscopy. Our results introduce a scalable methodology for automated inspection of twisted atomically thin CVD-grown bilayer.",
+      "published": "2026-04-17",
+      "link": "http://arxiv.org/abs/2604.15960v1",
+      "pdf_link": "http://arxiv.org/pdf/2604.15960v1.pdf",
+      "source": "arXiv",
+      "methods": [
+        "CVD",
+        "SEM / TEM",
+        "Raman"
+      ],
+      "materials": [
+        "Graphene"
+      ],
+      "applications": []
+    },
+    {
+      "title": "Facet-dependent Chemical Kinetics Governed Growth of Twisted Graphene Layers with Pre-designed Angles",
+      "summary": "Twisted graphene layers (TGLs) provide a powerful platform for investigating multiple quantum phenomena, yet their scalable deployment is hindered by the lack of reliable synthesis with precise angle. Here, benefited from a deeper understanding of the interplay between grain index and graphene growth kinetics, we report a scalable strategy to grow TGLs with pre-designed twist angles on platinum (Pt) via chemical vapor deposition (CVD), Through a combination of complementary in situ methods, we identified the activity sequence of different Pt grains and attributed it to the area ratio of exposed (110) facets during graphene-induced surface reconstruction. Moreover, we revealed that CVD-grown graphene orientation is determined by the grain-orientation-dependent surface morphology. By leveraging the so-established correlations between grain index with both graphene growth priority and its orientation, we achieve controlled folding and tearing of graphene overlayer using a pair of adjacent grains with dramatically different catalytical activity and kink-free atomic steps. We reveal that overlayer-induced step bunching and terrace reconfiguration critically govern the domain morphology and folding direction. Building on this mechanistic insight, we demonstrate a substrate-engineering framework where specific platinum grains are rationally selected to yield TGLs with pre-designed twist angles, including magic angle with flat band dispersion. This work not only highlights fundamental kinetics of Pt catalyzed graphene CVD growth, but also offers a generalizable methodology for manipulating foldable two-dimensional materials via dynamic substrate reconstruction, exampled by programmable growth of high-quality TGLs on open surfaces.",
+      "published": "2026-04-17",
+      "link": "http://arxiv.org/abs/2604.15639v1",
+      "pdf_link": "http://arxiv.org/pdf/2604.15639v1.pdf",
+      "source": "arXiv",
+      "methods": [
+        "CVD",
+        "BET"
+      ],
+      "materials": [
+        "Graphene"
+      ],
       "applications": [
         "Catalysis"
       ]
@@ -534,6 +1850,24 @@
         "SEM / TEM"
       ],
       "materials": [],
+      "applications": [
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Beyond Beryllium: AI-Accelerated Materials Discovery for Interstellar Spacecraft Shielding",
+      "summary": "Project Daedalus (1973--1978), the most detailed interstellar probe design study ever conducted, specified a 9 mm beryllium erosion shield to protect the spacecraft payload during its 5.9 light-year cruise to Barnard's Star at 12% of the speed of light. This design, however, predated both the isolation of two-dimensional materials and the development of graph neural network (GNN) property predictors. Here, we systematically screen 20 candidate materials--spanning conventional aerospace metals, transition metal dichalcogenides, and ultra-high-temperature ceramics--using density functional theory (DFT) data from the JARVIS database (76,000 materials) with independent validation by the Atomistic Line Graph Neural Network (ALIGNN). We evaluate candidates across four criteria: specific mechanical stiffness (KV/rho), sputtering resistance, thermal neutron absorption cross-section, and thermodynamic stability. Our screening identifies hexagonal boron nitride (h-BN) and boron carbide (B4C) as dual-function materials offering simultaneous mechanical protection and neutron radiation shielding, and we propose a graphene/h-BN/polymer layered heterostructure shield design that achieves an estimated 47% mass reduction relative to the original beryllium specification. These findings will become immediately actionable upon the successful development of fusion pulse propulsion, which we note remains an outstanding engineering challenge.",
+      "published": "2026-04-01",
+      "link": "http://arxiv.org/abs/2604.00571v1",
+      "pdf_link": "http://arxiv.org/pdf/2604.00571v1.pdf",
+      "source": "arXiv",
+      "methods": [
+        "Sputtering",
+        "SEM / TEM"
+      ],
+      "materials": [
+        "Graphene"
+      ],
       "applications": [
         "Catalysis"
       ]
