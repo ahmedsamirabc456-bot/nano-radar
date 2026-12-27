@@ -2,8 +2,8 @@ name: Daily Nano Radar Update
 
 on:
   schedule:
-    - cron: '0 * * * *' # يشتغل تلقائياً عند بداية كل ساعة (24 مرة يومياً)
-  workflow_dispatch:    # عشان تقدر تشغله يدوياً في أي وقت للتجربة
+    - cron: '0 */12 * * *' # يشتغل تلقائياً كل 12 ساعة (مرتين يومياً)
+  workflow_dispatch:       # عشان تقدر تشغله يدوياً في أي وقت للتجربة
 
 permissions:
   contents: write
