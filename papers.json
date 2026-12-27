@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-27 01:23 UTC",
-  "total_papers": 136,
+  "last_updated": "2026-12-27 12:28 UTC",
+  "total_papers": 142,
   "papers": [
     {
       "title": "Graphene-Derived Nanomaterials for Wastewater Treatment: Bridging Laboratory Performance and Practical Feasibility",
@@ -436,6 +436,26 @@
       ]
     },
     {
+      "title": "ADVANCED MATERIALS AND NANOCOMPOSITES FOR ENERGY STORAGE AND STRUCTURAL APPLICATIONS",
+      "summary": "Advanced materials and nanocomposites have increasingly been studied due to their ability to enhance the energy-storage efficiency, mechanical strength, and thermal stability. The current paper discusses the use of graphene, carbon nanotubes, metal oxides, polymer nanocomposites, MXenes, and reinforced fiber composites in batteries, supercapacitors, structural batteries, aerospace, and automotive engineering. The qualitative literature review method was used based on 20 selected journal articles. The literature was categorized according to the key topic of the study, type of material, and technological applications. The results of the literature categorization show that 9 (45%) articles are devoted to energy storage materials and technologies, 6 (30%) to the development of nanocomposites and structural reinforcement, and 5 (25%) to advanced material systems. The publications involving graphene and carbon nanotube based materials make up 40%, while the electrochemically active materials comprise 25%. The structural fiber reinforced materials account for 20%, and MXenes-based materials make up 15% of the sample. The comparative analysis has revealed that the key criteria for the selection of materials include electrical conductivity, mechanical reinforcement, electrochemical activity, and interface stability. Moreover, it was shown that there is the potential of integration of load-bearing and energy storage functionality into one element using structural energy-storage composites, but the manufacturing costs and material degradation still constitute the major problems.",
+      "published": "2026-12-26",
+      "link": "https://doi.org/10.84066/ijarv3i8i2026372",
+      "pdf_link": "https://ijournalar.com/site/index.php/ijar/article/download/2378/1846",
+      "source": "OpenAlex (International Journal of Advanced Research)",
+      "methods": [
+        "SEM / TEM"
+      ],
+      "materials": [
+        "Graphene",
+        "MXene",
+        "CNTs"
+      ],
+      "applications": [
+        "Batteries / Energy",
+        "Catalysis"
+      ]
+    },
+    {
       "title": "Novel approaches to enhance electrical conductivity of nanoscale PEDOT: PSS layers",
       "summary": "This investigation expands on our earlier work to increase PEDOT:PSS (P-S) electrical conductivity. We explore a variety of methods, such as the use of mono- and multi-atomic layer graphene, the deposition of multiple P-S layers, doping with metal nanoparticles (Ag and Cu), and acid treatment. According to our research, P-S multilayers can be optimally deposited and treated with nitric acid to get better outcomes than those obtained using graphene and metal nanoparticles. When compared to the employment of graphene layers and metal nanoparticles, this optimized method not only improves the electrical conductivity of P-S but also has benefits in terms of cost-effectiveness, greater stability, and decreased mistakes. To achieve these results, optimization parameters including etching time, etchant concentration, and spin speed are essential. In comparison to single-layer P-S of the same thickness, the optimized multilaminar P-S treated with nitric acid results in a significant drop in sheet resistance from over 1 MΩ/sq to 6.85 Ω/sq, which translates to electrical conductivity of 0.17 S/cm to 15,701 S/cm, respectively. In order to reduce dependability problems brought on by environmental factors, we also manage lamina aging.",
       "published": "2026-12-25",
@@ -472,6 +492,40 @@
       "source": "OpenAlex (Regenerative Therapy)",
       "methods": [
         "SEM / TEM"
+      ],
+      "materials": [],
+      "applications": [
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Schottky junction engineered ZnO@Ag nanocomposites for improved Visible-light photocatalytic Dye degradation",
+      "summary": "ZnO-based photocatalysts have been extensively investigated for the degradation of organic dyes; however, their practical application is often limited by rapid electron-hole recombination and a relatively poor response to visible light. In the present study, ZnO nanoparticles were synthesized through a controlled precipitation method using ZnSO₄ as the precursor and cetyltrimethylammonium bromide (CTAB) as a structure-directing agent under basic conditions (pH 9-10) at a temperature range of 70-80 °C. Subsequently, Ag-decorated ZnO nanocomposites (ZnO@Ag) were prepared by depositing Ag nanoparticles onto the ZnO surface through a wet-chemical reduction process using hydrazine hydrate as the reducing agent. To investigate the effect of silver loading, three different ZnO:Ag mass ratios (10:1, 10:2, and 10:5) were synthesized and systematically evaluated for their photocatalytic performance in dye degradation. Photocatalytic experiments were conducted using a dye solution with a concentration of 5×10-5 M under UV irradiation at 365 nm for 3 hours in the presence of 50 mg of catalyst. The ZnO@Ag nanocomposites demonstrated significantly enhanced photocatalytic activity compared with pristine ZnO. Among the prepared samples, the ZnO:Ag (10:5) nanocomposite exhibited the highest degradation efficiency, achieving 92.37% dye removal. The enhanced photocatalytic performance is mainly attributed to the presence of Ag nanoparticles, which act as electron sinks and plasmonic components. This facilitates improved charge separation and promotes the generation of reactive oxygen species responsible for dye degradation. Overall, the results indicate that Ag deposition is an effective strategy for enhancing the photocatalytic efficiency of ZnO-based materials.",
+      "published": "2026-12-25",
+      "link": "https://openalex.org/W7254760782",
+      "pdf_link": "https://pubs.thesciencein.org/journal/index.php/jmns/article/download/a1817/1162",
+      "source": "OpenAlex (Materials Nanoscience)",
+      "methods": [
+        "Wet Chemical",
+        "SEM / TEM"
+      ],
+      "materials": [
+        "ZnO"
+      ],
+      "applications": [
+        "Photocatalysis",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Bentonite Nanoclay as a Multifunctional Platform for Infection-Resistant Hernia Repair Meshes: A Short Review",
+      "summary": "Tension-free mesh repair is the standard treatment for groin and abdominal wall hernias, with more than 20 million groin repairs performed each year, yet mesh-related infection, visceral adhesion and poor tissue integration remain unsolved. Clay minerals, and montmorillonite-rich bentonite in particular, are abundant and inexpensive nanomaterials that combine high cation-exchange capacity, intercalation chemistry and polymer reinforcement. This short review summarizes the structural basis of these properties for bentonite and related nanoclays (halloysite, Laponite, sepiolite), their biocompatibility profile, and their use as carriers for antibiotics, antiseptics and metal ions. We then critically examine clay-functionalized surgical meshes and fibrous membranes, including bentonite–levofloxacin–silver–propolis coatings on polypropylene and polyvinylidene fluoride mesh, montmorillonite- and halloysite-loaded electrospun fibers, and Laponite hydrogels that prevent peritoneal adhesions. The evidence for bentonite-coated meshes is almost entirely in vitro: agar diffusion assays dominate, release is rarely followed beyond two weeks and, to our knowledge, no bentonite-coated mesh has yet been tested in an infected hernia model. We propose a dual-face design in which a bentonite drug reservoir faces the abdominal wall and a nanoclay hydrogel faces the viscera, and we define the standardization, safety and in vivo milestones needed for clinical translation.",
+      "published": "2026-12-25",
+      "link": "https://doi.org/10.65294/ioeg7571",
+      "pdf_link": "https://doi.org/10.65294/ioeg7571",
+      "source": "OpenAlex (Journal of SRI “Geotechnological Problems of Oil Gas and Chemistry” of ASOIU)",
+      "methods": [
+        "Electrospinning"
       ],
       "materials": [],
       "applications": [
@@ -528,6 +582,28 @@
       "materials": [],
       "applications": [
         "Drug Delivery",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Alendronate-loaded ZIF-90 metal-organic framework nanoparticles incorporated into chitosan–gelatin composite scaffolds: A multi-functional platform for bone regeneration",
+      "summary": "Osteoporosis is a metabolic bone disorder characterized by reduced bone mineral density (BMD) and poses a significant global burden on patients’ lives due to heightened fracture risk, creating demand for biomaterials that provide localized therapy and structural support. In this study, porous zeolitic imidazolate framework-90 (ZIF-90) nanoparticles (NPs) were synthesized as nanocarriers for alendronate (ALD) loading. Subsequently, ZIF-90@ALD NPs were incorporated into a chitosan–gelatin scaffold to develop a versatile platform designed for bone regeneration. The as-synthesized NPs were evaluated using FESEM, FTIR, DLS, and XRD. Structural and physicochemical analyses of the composite scaffolds, including FTIR, XRD, SEM, water uptake, antibacterial activity, and porosity, were conducted. The nanocomposite scaffold exhibited sustained alendronate release over 21 days. Mechanical compression analysis revealed significant reinforcement of the scaffolds' mechanical properties. Increasing the ZIF-90@ALD content from 0 to 10% (w/w) increased the compressive strength from 210.53 to 445.12 kPa, within the reported range of trabecular bone. Biological evaluation using MG-63 cells demonstrated excellent biocompatibility, enhanced cell adhesion, increased ALP activity, and greater calcium mineralization with increasing nanoparticle content. These findings demonstrate that incorporating ZIF-90@ALD NPs into a chitosan–gelatin scaffold yields a multifunctional material that highlights their potential for bone tissue engineering applications.",
+      "published": "2026-12-24",
+      "link": "https://doi.org/10.1016/j.mtcomm.2026.117023",
+      "pdf_link": "https://www.sciencedirect.com/science/article/pii/S2352492826024128/pdf",
+      "source": "OpenAlex (Materials Today Communications)",
+      "methods": [
+        "ALD",
+        "FTIR",
+        "XRD",
+        "SEM / TEM",
+        "DLS"
+      ],
+      "materials": [
+        "MOF"
+      ],
+      "applications": [
+        "Antibacterial",
         "Catalysis"
       ]
     },
@@ -785,6 +861,21 @@
       ]
     },
     {
+      "title": "Pd aerogel-polyethylenimine dispersion as functional platform for electrochemical quantification of hydrogen peroxide and uric acid",
+      "summary": "An amperometric hydrogen peroxide sensor was developed by immobilizing a dispersion of palladium aerogel-incorporated polyethylenimine (GCE/Pd-PEI) and uricase, in the case of the uric acid biosensor (GCE/Pd-PEI/uricase), on a glassy carbon electrode. Under optimal working conditions for hydrogen peroxide determination, GCE/Pd-PEI operated at -0.250 V in amperometric experiments, using a dispersion of 0.75 mg mL -1 Pd aerogel in 1.0 mg mL -1 PEI solution, and showed a linear response to H 2 O 2 from 1.0 to 5.0 mM with a limit of detection of 1 µM (S/N =3). The UA biosensor exhibited a linear response to uric acid from 0.050 to 0.250 mM with a limit of detection of 19 nM (S/N =3). An apparent Michaelis-Menten constant ( K m , app ) of 0.377 mM indicated a high affinity of the immobilized uricase toward UA. The modified electrode was unaffected by common interferents such as dopamine, lactic acid, urea and glucose, even in human urine samples. The analytical performance was also evaluated in urine samples, demonstrating its potential utility in medical diagnosis. When applied to measure UA in human urine, the results obtained from 10 determinations (5.0 ± 0.2) mg dL -1 , were in good agreement with the value obtained using spectrophotometric methods, (4.9 ± 0.1) mg dL -1 , and with enzymatic analysis. The construction of the proposed biosensor is simple, highly efficient, robust, and provides a promising platform.",
+      "published": "2026-12-22",
+      "link": "https://doi.org/10.1016/j.talo.2026.100715",
+      "pdf_link": "https://www.sciencedirect.com/science/article/pii/S2666831926001086/pdf",
+      "source": "OpenAlex (Talanta Open)",
+      "methods": [
+        "Nanomaterials Synthesis"
+      ],
+      "materials": [],
+      "applications": [
+        "Gas Sensors"
+      ]
+    },
+    {
       "title": "Nanotechnology in Water Treatment",
       "summary": "Due to rapid population growth projections of up to 9.1 billion people by 2050 and the negative impact of climate change on global freshwater resources, global water security faces overwhelming challenges. Traditional water treatment systems are frequently put under pressure by high levels of energy consumption, membrane fouling, and the production of carcinogenic disinfection by-products (DBPs) generated as waste when sanitizing drinking water. Nanotechnology offers advanced methods for treating water by employing nanoscale adsorbents, nanoscale metals, nanomembranes, and photocatalysts as innovative treatment options. Nano-sized materials achieve more efficient results than bulk materials because they possess unique size-dependent properties, such as a very high specific surface area, rapid reactivity rates, and the capacity to remove trace amounts of micropollutants and heavy metals. This review article summarizes recent advances in nanotechnology-based water purification solutions, including carbon nanotubes (CNTs), metal-oxide nanoparticles, and biomimetic aquaporin membranes, along with a discussion of key obstacles to their widespread adoption in both developed and developing countries. Ultimately, this review provides insight into emerging technologies that can meet growing public demand for water resources while emphasizing the need for robust legal frameworks to support their sustainable and safe implementation",
       "published": "2026-12-22",
@@ -835,6 +926,26 @@
       ],
       "materials": [],
       "applications": [
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Extremely anisotropic thermally conductive MXene/CNT hybrid film for battery thermal management",
+      "summary": "The higher power density of energy storage systems necessitates advanced thermal management strategies and materials, especially for the anisotropic thermally conductive films (TCFs). However, it remains greatly challenging to assemble high-performance anisotropic TCFs. Here, we demonstrate an extremely anisotropic TCF with carbon nanotubes (CNT) and MXene nanosheets through alternating layer-by-layer blade coating technique with interfacial covalent bridging. The resultant films exhibit a high in-plane thermal conductivity of 71.9 ± 1.3 W·m−1·K−1 and an extremely low inter-plane thermal conductivity of 0.06 ± 0.01 W·m−1·K−1, yielding a record-high anisotropy factor of 1220 ± 24. This is enabled by the substantial interfaces between MXene nanosheets and CNT that impede the inter-plane thermal transport while the highly aligned layered structure maintains high intra-plane thermal conductivity. And the resultant films show strong mechanical properties and efficient thermal management performance for battery. Our work offers a new pathway for assembling high-performance TCFs used in the battery thermal management.",
+      "published": "2026-12-21",
+      "link": "https://doi.org/10.26599/nr.2026.94909210",
+      "pdf_link": "https://www.sciopen.com/local/article_pdf/10.26599/NR.2026.94909210.pdf",
+      "source": "OpenAlex (Nano Research)",
+      "methods": [
+        "SEM / TEM",
+        "BET"
+      ],
+      "materials": [
+        "MXene",
+        "CNTs"
+      ],
+      "applications": [
+        "Batteries / Energy",
         "Catalysis"
       ]
     },
