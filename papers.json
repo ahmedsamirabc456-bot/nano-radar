@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-28 00:32 UTC",
-  "total_papers": 142,
+  "last_updated": "2026-12-28 12:40 UTC",
+  "total_papers": 143,
   "papers": [
     {
       "title": "Graphene-Derived Nanomaterials for Wastewater Treatment: Bridging Laboratory Performance and Practical Feasibility",
@@ -452,6 +452,24 @@
       ],
       "applications": [
         "Batteries / Energy",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Sci. Proc. SRI GPOGC. Volume 26, Number 2, 2026",
+      "summary": "A.V. Sultanova, R.M. Mammadov, S.D. Najafova, N.A. Mardanova, S.T. Safarova Investigating the EOR Potential of Cyclic Magnetically Treated Water Injection in the Lab 2 R.M. Mammadov, A.A. Latifli, F.A. Mammadova Analysis of Methods for Increasing Hydrocarbon Recovery from Gas Condensate Reservoirs with an Oil Rim 3 Z.O. Gakhramanova, I.F. Mammadli , N.A. Sadıgova, S.D. Nadjafova , N.A. Mardanova Bentonite Nanoclay as a Multifunctional Platform for Infection-Resistant Hernia Repair Meshes: A Short Review 4 M.M. Asadov, T.H. Murshudov, E.N. Aliyev, A.M. Salimli Application of graphene oxide nanomaterials for enhanced oil recovery and crude oil treatment 5 M.M. Asadov, M.M. Həsənova, E.N. Aliyev, Ş.M. İmanova Effect of nanostructured coordination polymers on the destruction of associative aggregates in heavy crude oils 6 M.M. Asadov, E.N. Aliyev, N.S. Bayramova, Z.S. Ali-zade, E.Z. Yusifova-Agakishiyeva Rheological performance and mobility control in polymer flooding using treated produced water for enhanced oil recovery 7 M.M. Asadov, E.N. Aliyev, F.S. Gahramanova , Z. Rahman Enhanced oil recovery in heterogeneous reservoirs via selective blocking of high-permeability streaks using thickened dense carbon dioxide compositions 8 M.M. Asadov, E.N. Aliyev, S.A. Mustafayeva, N.S. Bayramova Integrated Chemical Reagent Systems and Technological Solutions for Preventing Environmental Pollution in Oil Production 9 M.M. Asadov, E.N. Aliyev Resonant shock-wave stimulation for enhanced oil recovery in mature reservoirs 10 O.O. Aliyeva, Kh.M. Zulfuqarova Assessing the Potential for Integrating Biogas Technologies into the Smart Grid 11 Z.O. Gakhramanova, N.A. Sadygova, S.T. Safarova, M.M. Guseynov, G.V. Akperzade, S.A. Babashly N-Cyanoethylation of Aromatic Aza-Crown Ethers: Synthesis and Characterization of Mono- and Dicyanoethylated Derivatives 12 Shahin Ismayilov, Arif Suleymanov, Hajı Malikov, Imamaddin Karimov and Parvana Ismayilova Integrated sand management in oil and gas wells: a threshold-guided decision framework for mechanical, chemical, and data-driven control 5 17 23 37 43 50 55 60 64 73 85 90 103 13 Shahin Ismayilov, Arif Suleymanov, Teymur Malikov, Imamaddin Karimov and Parvana Ismayilova Screening near-wellbore sanding risk using compressive strength and porosity in the Gunashli field 14 M.M. Asadov, E.N. Aliyev, E.E. Karimov, A.M. Salimli Analysis of concurrent sand and water production in weakly consolidated reservoirs of the productive series of Azerbaijan 15 M.M. Asadov, E.N. Aliyev, N.C. Mirzayeva , S.A. Mustafayeva Mechanisms and mitigation of drilling mud lost circulation in depleted reservoirs 16 Orujov Yusif, Mammadov Fazil, Salimova Elnara Current state and prospects of development of the theory of stability and deformation of the borehole during drilling at great depths 17 O.O. Aliyeva Prospects for the development of biogas technologies in the context of the energy transition: a technological, economic and climate assessment 18 M.H. Aliyev, Y.Y. Shmoncheva, L.Z. Afandiyeva, M.M. Akhundova Lightweight expansive cements for zonal isolation of Caspian wells 19 A.M. Mamed-Zade, H.Kh. Malikov, M.J. Seyidov Mechanism of the influence of magnetized water on the oil recovery factor 20 Royal Rzazade, Hokume Bafadarova Interfacial interaction of lignocellulosic plant wastes with mineral binders and production of bio-composite construction materials 21 Umid Mahmudov, Hokume Bafadarova Catalyzing circular construction: Synthesis and structural-mechanical characterization of clinker-free geopolymer binders based on spent fluid catalytic cracking catalysts 112 117 122 127 139 148 152 159",
+      "published": "2026-12-26",
+      "link": "https://doi.org/10.65294/txhx7448",
+      "pdf_link": "https://doi.org/10.65294/txhx7448",
+      "source": "OpenAlex (Journal of SRI “Geotechnological Problems of Oil Gas and Chemistry” of ASOIU)",
+      "methods": [
+        "SEM / TEM",
+        "Raman"
+      ],
+      "materials": [
+        "Graphene"
+      ],
+      "applications": [
         "Catalysis"
       ]
     },
