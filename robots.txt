@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ahmedsamirabc456-bot.github.io/nano-radar/sitemap.xml
