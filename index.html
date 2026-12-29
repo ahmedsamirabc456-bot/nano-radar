@@ -947,7 +947,8 @@
               tags: detectTags(p),
               materials: p.materials && p.materials.length ? p.materials : detectFromRules(text, MATERIAL_RULES),
               applications: p.applications && p.applications.length ? p.applications : detectFromRules(text, APP_RULES),
-              displayDate: formatPaperDate(p),
+              displayDate: formatPaperDate(p) > new Date().toISOString().slice(0, 10) ? '' : formatPaperDate(p),
+
               pdfLink: p.pdf_link || getPdfLink(p.link)
             };
           });
