@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-29 00:58 UTC",
-  "total_papers": 143,
+  "last_updated": "2026-12-29 12:40 UTC",
+  "total_papers": 149,
   "papers": [
     {
       "title": "Graphene-Derived Nanomaterials for Wastewater Treatment: Bridging Laboratory Performance and Practical Feasibility",
@@ -436,6 +436,73 @@
       ]
     },
     {
+      "title": "Carbon-Based Electrode Materials for Supercapacitors and Capacitive Deionization: Progress and Perspectives",
+      "summary": "Supercapacitors and capacitive deionization (CDI) are both based on ion electrosorption in the electric double layer (EDL) of polarized porous electrodes. In a supercapacitor the electrosorbed charge is the product, stored energy; in CDI it is the means of removing salt from water, and part of the energy invested can be recovered on discharge. Carbon dominates both fields because it combines a large specific surface area, adjustable porosity, electrical conductivity and low cost, although carbon surfaces oxidize under anodic polarization in oxygenated water, which limits long-term CDI operation. Work on the two devices has largely proceeded in parallel, and design rules are often carried from one to the other although the operating conditions differ sharply. In this review we compare carbon electrodes for the two devices under a common set of metrics. We summarize the shared charge storage mechanisms, the CDI cell configurations and the reporting of salt adsorption capacity, and evaluate the gains and limitations of studies published between 2022 and 2026 on activated and biomass-derived carbons, graphene, carbon nanotubes and nanofibers, framework-derived carbons, heteroatom-doped carbons and composites. The comparison shows that capacitance does not scale with surface area alone and that ultramicropores, redox-active oxygen groups and wide voltage windows, which raise supercapacitor performance, can lower charge efficiency or stability in dilute saline water. We close with the main open problems, namely inconsistent reporting, electrochemical stability, scalable fabrication, cost and sustainability, and with design criteria for electrodes intended for both energy storage and water treatment.",
+      "published": "2026-12-28",
+      "link": "https://doi.org/10.63808/aepm.v2i4.552",
+      "pdf_link": "https://system.wisacad-pub.com/index.php/aepm/article/download/552/496",
+      "source": "OpenAlex (Advanced Engineering&PrecisionManufacturing)",
+      "methods": [
+        "BET"
+      ],
+      "materials": [
+        "Graphene",
+        "CNTs"
+      ],
+      "applications": [
+        "Water Treatment",
+        "Batteries / Energy",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Hydrothermal and microwave-assisted synthesis of graphene and carbon quantum dots: Advances in sensing, bioimaging, antibacterial activity, and drug delivery",
+      "summary": "Graphene quantum dots (GQDs) and carbon quantum dots (CQDs) are nanoscale carbon-based materials characterized by tunable photoluminescence, versatile surface chemistry, and potential biomedical applicability. This review summarizes recent advances in their synthesis via hydrothermal/solvothermal and microwave-assisted methods, encompassing both top-down and bottom-up strategies, with particular emphasis on their physicochemical and optical properties. A comparative analysis is provided in terms of precursors, reaction conditions, quantum yield, and emission characteristics. Key applications are discussed, including photoluminescence-based sensing of metal ions and biomolecules, bioimaging, antibacterial activity against multidrug-resistant strains, and drug delivery systems with controlled release. Representative studies since 2020 are analyzed to clarify structure–property–application relationships. Current challenges, including low quantum yield, size distribution control, and scalability, are outlined, along with future directions toward clinically relevant and large-scale GQD/CQD-based nanomaterials.",
+      "published": "2026-12-28",
+      "link": "https://doi.org/10.1016/j.nxmate.2026.104362",
+      "pdf_link": "https://www.sciencedirect.com/science/article/pii/S2949822826027796/pdf",
+      "source": "OpenAlex (Next Materials)",
+      "methods": [
+        "Hydrothermal",
+        "Solvothermal",
+        "Microwave-assisted",
+        "SEM / TEM",
+        "UV-Vis"
+      ],
+      "materials": [
+        "Graphene",
+        "Carbon Dots",
+        "Quantum Dots"
+      ],
+      "applications": [
+        "Drug Delivery",
+        "Gas Sensors",
+        "Antibacterial",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Coupled Pore Structure, Surface Chemistry, and Interfacial Engineering in Carbonaceous Anodes for Li‐, Na‐, and K‐Ion Batteries: Experimental Progress and DFT ‐Guided Insights",
+      "summary": "Carbonaceous anodes, whose performance is strongly influenced by carbon type, remain central to alkali‐ion battery development due to their structural tunability, chemical stability, electrical conductivity, low cost, and compatibility with scalable electrode manufacturing. However, their performance in Li‐, Na‐, and K‐ion batteries is controlled not only by the carbon type, but also by the coupling of pore structure, surface chemistry, defects, electrolyte compatibility, and solid‐electrolyte interphase formation. This review examines carbonaceous anodes through an integrated framework of pore‐structure regulation, surface‐chemistry modification, interfacial engineering, and DFT‐guided design. Major carbon families, including graphite, hard carbon, soft carbon, graphene derivatives, carbon nanotubes, carbon nanofibers, biomass‐derived carbons, and activated carbons, are discussed in relation to their synthesis, structural and pore characteristics, storage mechanisms, and Li + /Na + /K + compatibility. Particular attention is given to how micropores, mesopores, macropores, open and closed pores, interlayer spacing, surface area, tap density, and hierarchical porosity govern ion adsorption, intercalation, pore filling, diffusion kinetics, and practical capacity retention. The review further analyzes heteroatom doping, defect engineering, surface functionalization, electrolyte regulation, artificial interphase design, and carbon‐based hybrid architectures as strategies for improving reversible capacity, rate capability, initial Coulombic efficiency, and cycling stability. DFT insights are integrated to clarify adsorption behavior, charge transfer, diffusion barriers, voltage response, and dopant/defect/pore effects, while highlighting limitations of idealized models. Finally, practical benchmarking metrics, including areal capacity, volumetric capacity, electrode density, mass loading, full‐cell performance, and scalability, are emphasized to guide future carbonaceous anode design. Particular emphasis is also placed on pore‐characterization reliability, alkali‐inventory compensation, electrode processing, temperature‐dependent aging, and electrochemical test configurations that can bias mechanistic interpretation. image",
+      "published": "2026-12-27",
+      "link": "https://doi.org/10.1002/eom2.70122",
+      "pdf_link": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/eom2.70122",
+      "source": "OpenAlex (EcoMat)",
+      "methods": [
+        "SEM / TEM",
+        "BET"
+      ],
+      "materials": [
+        "Graphene",
+        "CNTs"
+      ],
+      "applications": [
+        "Water Treatment",
+        "Batteries / Energy",
+        "Catalysis"
+      ]
+    },
+    {
       "title": "ADVANCED MATERIALS AND NANOCOMPOSITES FOR ENERGY STORAGE AND STRUCTURAL APPLICATIONS",
       "summary": "Advanced materials and nanocomposites have increasingly been studied due to their ability to enhance the energy-storage efficiency, mechanical strength, and thermal stability. The current paper discusses the use of graphene, carbon nanotubes, metal oxides, polymer nanocomposites, MXenes, and reinforced fiber composites in batteries, supercapacitors, structural batteries, aerospace, and automotive engineering. The qualitative literature review method was used based on 20 selected journal articles. The literature was categorized according to the key topic of the study, type of material, and technological applications. The results of the literature categorization show that 9 (45%) articles are devoted to energy storage materials and technologies, 6 (30%) to the development of nanocomposites and structural reinforcement, and 5 (25%) to advanced material systems. The publications involving graphene and carbon nanotube based materials make up 40%, while the electrochemically active materials comprise 25%. The structural fiber reinforced materials account for 20%, and MXenes-based materials make up 15% of the sample. The comparative analysis has revealed that the key criteria for the selection of materials include electrical conductivity, mechanical reinforcement, electrochemical activity, and interface stability. Moreover, it was shown that there is the potential of integration of load-bearing and energy storage functionality into one element using structural energy-storage composites, but the manufacturing costs and material degradation still constitute the major problems.",
       "published": "2026-12-26",
@@ -471,6 +538,21 @@
       ],
       "applications": [
         "Catalysis"
+      ]
+    },
+    {
+      "title": "Humidity Sensor Based on Cracked Nanocarbon/Poly(Urethane Urea) Bilayer Thin Film Enabled by Direct Laser Writing Carbonization",
+      "summary": "In this work, we developed a nanoC/PUU bilayer thin-film resistive humidity sensor by taking advantage of the high piezoresistive sensitivity of the cracked carbon nanofilm fabricated via direct laser writing carbonization (DLWc) and the tailorable mechanical and hygroscopic properties of poly(urethane urea) (PUU). Systematic investigation of the RH-dependent mechanical and hygroscopic properties of PUU and comprehensive evaluation of the sensing characteristics of the nanoC/PUU bilayer thin-film-based humidity sensors reveal that both the hydrophilic-to-hydrophobic segment ratio and the thickness of PUU play important roles in determining sensor performance. Within the ~0–50% RH range, the best-performing sensor manifests good sensitivity (relative sensitivity of 0.69%/%RH), clear linearity (R2 = 0.96), fast response/recovery speed (12/13 s), low hysteresis (<2%), and reliable long-term stability. This study highlights that combining a crack-based sensing film with an appropriately selected hygroscopic polymeric thin film to form a bilayer structure is a promising approach for developing high-performance humidity sensors.",
+      "published": "2026-12-26",
+      "link": "https://doi.org/10.3390/s0004752018",
+      "pdf_link": "https://www.mdpi.com/1424-8220/27/1/133/pdf",
+      "source": "OpenAlex (Sensors)",
+      "methods": [
+        "SEM / TEM"
+      ],
+      "materials": [],
+      "applications": [
+        "Gas Sensors"
       ]
     },
     {
@@ -547,6 +629,47 @@
       ],
       "materials": [],
       "applications": [
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Antibacterial Activity of BaTiO3 at the Bacterial Interface: Reactive Oxygen Species, Membrane Damage, and Design of Single-Phase and Hybrid Systems",
+      "summary": "Antimicrobial resistance and biofilm-associated infections call for antibacterial strategies that do not depend on conventional antibiotics. Barium titanate (BaTiO3), a perovskite ferroelectric with dose-dependent but generally favourable biocompatibility and with piezoelectric and pyroelectric properties, can generate reactive oxygen species (ROS) and surface charges in response to light, ultrasound, mechanical load, or temperature change, making it an attractive stimulus-responsive antibacterial platform. This review summarizes the structural and functional properties of BaTiO3 relevant to antibacterial activity, its synthesis and fabrication routes, and its antibacterial mechanisms, including photo-, piezo-, and pyrocatalytic ROS generation, polarization-induced membrane damage, ion release, and contact effects. We then compare the performance of pristine BaTiO3, binary systems (metal ion-doped, noble metal, metal oxide and sulfide, non-metal, and polymer composites), and ternary systems, using tabulated data on targets, doses, inhibition zones, killing efficiencies, and test conditions. We also distinguish experimentally verified from inferred mechanisms, separate planktonic killing from biofilm inhibition, and discuss the limits of cross-study comparison. Pristine BaTiO3 shows weak intrinsic activity but can exceed 99% killing when poled or externally stimulated, whereas binary and ternary designs improve charge separation, extend the light response, and add functions such as osteogenesis, sensing, and corrosion protection. Finally, we discuss applications in implants, wound healing, dentistry, water disinfection, and textiles, together with challenges in biosafety, mechanistic understanding, standardized testing, and scale-up.",
+      "published": "2026-12-25",
+      "link": "https://doi.org/10.3390/ijms0004752884",
+      "pdf_link": "https://www.mdpi.com/1422-0067/28/1/157/pdf",
+      "source": "OpenAlex (International Journal of Molecular Sciences)",
+      "methods": [
+        "SEM / TEM"
+      ],
+      "materials": [
+        "Perovskite"
+      ],
+      "applications": [
+        "Gas Sensors",
+        "Antibacterial",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Zinc Oxide-Modified Titanium Oxide Nanobelts for Enhanced Sonodynamic Activity",
+      "summary": "Waterborne pathogenic bacteria remain a persistent threat to global health, and while semiconductor-based photocatalytic oxidation offers a route to disinfection, their reliance on a dedicated light source limits deployment in turbid and subsurface waters. Piezocatalysis has therefore emerged as a viable technology by exploiting ubiquitous mechanical energy to generate an internal electric field and drive the chemical reactions. In this study, TiO2 nanobelts are prepared hydrothermally and decorated with ZnO at four Zn:Ti atomic ratios (i.e., 0.10, 0.25, 0.50, and 1.00). The resultant ZnO/TiO2 nanocomposites exhibit markedly enhanced piezoelectric properties, in contrast to the piezoelectrically inactive TiO2. Structural and electronic characterizations reveal that ZnO/TiO2-0.25 uniquely combines coherent Zn-O-Ti interfacial anchoring with a strained ZnO lattice, giving the largest Urbach energy of the series (167 meV) alongside the highest piezoelectric coefficient (d33 = 28.7 ± 0.6 pC N−1), more than double that of commercial ZnO (12.4 pC N−1). Under 37 kHz ultrasonic stimulation, the ZnO/TiO2-0.25 sample completely suppresses regrowth of Escherichia coli within 20 min, with no growth detected in any replicate over 24 h, and scanning electron microscopy imaging shows apparent morphological changes consistent with disruption of the bacterial envelope. Electron paramagnetic resonance studies resolve the generation of hydroxyl radicals exclusively under sonication. This is ascribed to the two-electron reduction of dissolved O2 to H2O2, followed by cleavage to •OH, as evidenced by direct detection of H2O2 and by radical scavenging and inert-gas sparging experiments. Results from this work highlight the unique significance of heterostructure engineering as a design handle for enhancing piezocatalytic activity for antibacterial applications.",
+      "published": "2026-12-25",
+      "link": "https://doi.org/10.53941/mi.2026.100026",
+      "pdf_link": "https://media.sciltp.com/articles/2612006012/2612006012.pdf",
+      "source": "OpenAlex (Materials and Interfaces)",
+      "methods": [
+        "Hydrothermal",
+        "Sonochemical",
+        "SEM / TEM"
+      ],
+      "materials": [
+        "ZnO",
+        "TiO2"
+      ],
+      "applications": [
+        "Photocatalysis",
+        "Antibacterial",
         "Catalysis"
       ]
     },
