@@ -323,9 +323,31 @@ def main():
         json.dump(output, f, ensure_ascii=False, indent=2)
 
     print(f"Done! Added {max(0, added_count)} new papers. Total archive: {len(merged)} papers.")
-    # تحديث العدد وتاريخ آخر تحديث تلقائياً في index.html
+        # تحديث جميع الإحصائيات وتاريخ آخر تحديث تلقائياً في index.html
     total = len(merged)
     last_updated = output['last_updated']
+    
+    prep_methods_list = {
+        'Hydrothermal', 'Solvothermal', 'Sol-Gel', 'CVD', 'PVD', 'ALD',
+        'Green Synthesis', 'Co-precipitation', 'Electrospinning', 'Ball Milling',
+        'Laser Ablation', 'Sputtering', 'Electrodeposition', 'Microwave-assisted',
+        'Sonochemical', 'Microemulsion', 'Thermal Decomposition', 'Pyrolysis',
+        'Detonation Synthesis', 'Wet Chemical', 'Template-assisted', 'Photochemical'
+    }
+    prep_count = sum(1 for p in merged if any(m in prep_methods_list for m in p.get('methods', [])))
+    
+    method_freq = {}
+    for p in merged:
+        for m in p.get('methods', []):
+            if m != 'Nanomaterials Synthesis':
+                method_freq[m] = method_freq.get(m, 0) + 1
+    
+    if method_freq:
+        top_m, top_c = max(method_freq.items(), key=lambda x: x[1])
+        top_method_str = f"{top_m} ({top_c})"
+    else:
+        top_method_str = "-"
+
     if os.path.exists('index.html'):
         try:
             with open('index.html', 'r', encoding='utf-8') as f:
@@ -338,6 +360,18 @@ def main():
                 flags=re.DOTALL
             )
             html = re.sub(
+                r'(<!-- PREP_PAPERS_START -->).*?(<!-- PREP_PAPERS_END -->)',
+                rf'\g<1>{prep_count}\g<2>',
+                html,
+                flags=re.DOTALL
+            )
+            html = re.sub(
+                r'(<!-- TOP_METHOD_START -->).*?(<!-- TOP_METHOD_END -->)',
+                rf'\g<1>{top_method_str}\g<2>',
+                html,
+                flags=re.DOTALL
+            )
+            html = re.sub(
                 r'(<!-- LAST_UPDATED_START -->).*?(<!-- LAST_UPDATED_END -->)',
                 rf'\g<1>{last_updated}\g<2>',
                 html,
@@ -346,7 +380,7 @@ def main():
 
             with open('index.html', 'w', encoding='utf-8') as f:
                 f.write(html)
-            print(f"Updated index.html with total_papers = {total} and last_updated = {last_updated}")
+            print(f"Updated index.html: total={total}, prep={prep_count}, top={top_method_str}")
         except Exception as e:
             print(f"Warning: could not update index.html ({e})")
 
