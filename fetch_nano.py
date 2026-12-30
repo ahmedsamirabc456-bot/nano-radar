@@ -196,13 +196,10 @@ def fetch_arxiv():
 # 2. المصدر الثاني: Europe PMC (PubMed) (50 بحث)
 def fetch_europe_pmc():
     print("Fetching from Europe PMC (PubMed)...")
-    query = (
-        '("nanoparticles" OR "nanomaterials" OR "nanocomposites" OR "nanofibers" OR "nanocrystals" OR "nanotubes") '
-        'AND ("green synthesis" OR "hydrothermal" OR "sol-gel" OR "biosynthesis" OR "co-precipitation" OR "electrospinning")'
-    )
+        query = '("nanoparticles" OR "nanomaterials") AND ("green synthesis" OR "hydrothermal" OR "sol-gel")'
     url = (
         f'https://www.ebi.ac.uk/europepmc/webservices/rest/search?query={urllib.parse.quote(query)}'
-        '&format=json&pageSize=50&sort=P_PDATE_D%20desc'
+        '&format=json&resultType=core&pageSize=25&sort=DATE%20desc'
     )
     data = fetch_url(url)
     if not data:
