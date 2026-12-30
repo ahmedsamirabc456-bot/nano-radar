@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-30 00:30 UTC",
-  "total_papers": 149,
+  "last_updated": "2026-12-30 12:35 UTC",
+  "total_papers": 158,
   "papers": [
     {
       "title": "Graphene-Derived Nanomaterials for Wastewater Treatment: Bridging Laboratory Performance and Practical Feasibility",
@@ -436,6 +436,59 @@
       ]
     },
     {
+      "title": "Resistance-response reversal in p-n-p CuxO/SnO2/Cr2O3 ternary structures: Influence of ethanol concentration, relative humidity, and aging",
+      "summary": "The study explores ethanol gas-sensing characteristics, relative humidity, and sensor aging of ternary structures: Cu x O/Cr 2 O 3 /SnO 2 , Cr 2 O 3 /Cu x O/SnO 2 , Cu x O/SnO 2 /Cr 2 O 3 , and SnO 2 /Cu x O/Cr 2 O 3 , prepared via a hydrothermal strategy. The intrinsic structures, as characterized by X-ray powder diffraction and transmission electron microscopy, confirmed the formation of the ternary structure. The heterostructures exhibited distinct and environment-dependent reversals in the polarity of their electrical resistance responses to ethanol, highlighting the influence of oxide arrangement, gas concentration, relative humidity, and material aging on their sensing behaviour. Among the investigated structures, Cu x O/SnO 2 /Cr 2 O 3 demonstrated the most favourable ethanol-sensing performance and selectivity at 175 °C. Its resistance response exhibited a concentration-dependent polarity reversal, suggesting changes in the relative contributions of surface reactions and interfacial charge-transport processes as the ethanol concentration increased. The enhanced sensing performance of this structure is attributed to its surface defect characteristics and oxygen-vacancy-related contributions, which may facilitate gas adsorption and interfacial charge transfer. The observed response reversal may be associated with the concentration-dependent interaction of ethanol with surface-adsorbed oxygen species and hydroxyl groups, potentially modifying the relative contributions of the Cu x O/Cr 2 O 3 p-type phases and the n-type SnO 2 phase to the overall electrical response. Notably, under humid conditions, the sensor retained its original resistance-response polarity even at higher ethanol concentrations, suggesting that water-induced surface hydroxylation influences the competing surface and interfacial processes. Similarly, after two months of storage without testing, the sensor exhibited the same response polarity under dry conditions, indicating that aging-related changes in surface chemistry and interfacial properties may influence its electrical response. Although these observations are consistent with changes in the dominant charge-transport processes, they do not independently establish an inversion of the majority-carrier type. Therefore, this study demonstrates the complex interplay between oxide arrangement, ethanol concentration, humidity, and aging in governing the sensing-response polarity of ternary metal-oxide heterostructures, providing insights into the development of selective and environmentally adaptable sensors for volatile organic compounds (VOCs).",
+      "published": "2026-12-28",
+      "link": "https://doi.org/10.1016/j.nxmate.2026.104356",
+      "pdf_link": "https://www.sciencedirect.com/science/article/pii/S2949822826027735/pdf",
+      "source": "OpenAlex (Next Materials)",
+      "methods": [
+        "Hydrothermal",
+        "SEM / TEM",
+        "BET"
+      ],
+      "materials": [],
+      "applications": [
+        "Water Treatment",
+        "Gas Sensors",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Multiscale engineering of Pd-based metal oxide chemiresistive hydrogen sensors: from atomic-level design to MEMS integration",
+      "summary": "The inherent leak-prone nature and wide explosion limits of hydrogen impose higher requirements for highly sensitive, low-power, and highly reliable detection. Metal oxide semiconductor (MOS) gas sensors have been widely used for hydrogen detection owing to their low cost, simple structure, and ease of integration. In particular, Pd modification can improve the sensing performance through catalytic hydrogen dissociation, hydrogen spillover, and interfacial electron modulation. Nevertheless, Pd-based MOS sensors still face challenges such as relatively high operating temperatures, interference from humidity and other gases, agglomeration of Pd particles, and insufficient long-term stability. This paper reviews seven representative modification strategies for enhancing the performance of Pd-based MOS hydrogen sensors: heterojunction construction, Pd-based alloy engineering, Pd single-atom engineering, alkali metal doping, non-metal heteroatom doping, hydrophobic/molecular sieve surface engineering, and microelectromechanical systems (MEMS) device integration. It focuses on analyzing their mechanisms in carrier transport, defect engineering, electronic structure of Pd active sites, hydrogen spillover, and environmental robustness. It also compares the advantages and limitations of these strategies in terms of low-temperature response, selectivity, humidity tolerance, thermal stability, and fabrication feasibility. On this basis, the key challenges currently facing Pd-based MOS hydrogen sensors are summarized, including controllable interface construction, long-term operational stability, adaptability to complex atmospheres, and device integration. Finally, future directions are outlined, encompassing synergistic regulation of multiple strategies, in situ mechanistic characterization, and scalable device-oriented development.",
+      "published": "2026-12-28",
+      "link": "https://doi.org/10.20517/mns.2026.13",
+      "pdf_link": "https://f.oaes.cc/xmlpdf/published/article/1879a083fa3f776805a55c078a748b63/mns2013.pdf",
+      "source": "OpenAlex (Micro Nano Science)",
+      "methods": [
+        "SEM / TEM"
+      ],
+      "materials": [],
+      "applications": [
+        "Gas Sensors",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Application of Nanotechnology in Food Packaging for Improving Food Safety and Shelf Life",
+      "summary": "The increasing demand for safe, sustainable, and environmentally friendly food packaging materials has encouraged the application of nanotechnology in food preservation. The present study evaluated the potential of commercially purchased zinc oxide nanoparticles (ZnO-NPs) incorporated into chitosan-based biodegradable packaging films for improving food safety and extending the shelf life of fresh strawberries. Four packaging formulations containing 0, 1, 2 and 3% ZnO-NPs were evaluated for their mechanical, optical, barrier, and antimicrobial properties. The effectiveness of the developed packaging films was assessed during 12 days of refrigerated storage at 4 ± 1°C. The investigated parameters included tensile strength, elongation at break, water vapor permeability, oxygen transmission rate, antimicrobial activity, microbial population, weight loss, total soluble solids, titratable acidity, pH, and sensory acceptability. The simulated results indicated that the incorporation of ZnO-NPs improved the functional properties of chitosan-based packaging films. The formulation containing 2% ZnO-NPs exhibited a tensile strength of 32.6 MPa, compared with 21.4 MPa in the control. Water vapor permeability and oxygen transmission rate decreased by 32.8 and 34.4%, respectively. After 12 days of storage, the microbial population decreased from 7.2 log CFU g⁻¹ in the control to 5.1 log CFU g⁻¹ in the 2% ZnO-NP treatment. Furthermore, fruit weight loss decreased from 18.6 to 9.8%, while overall sensory acceptability increased from 3.2 to 6.8. Although the formulation containing 3% ZnO-NPs exhibited greater antimicrobial activity, its reduced flexibility and transparency limited its overall functional performance. These findings illustrate the potential of ZnO-NP-incorporated chitosan films as multifunctional food packaging materials. Further experimental validation, migration assessment and toxicological evaluation are required to establish their suitability for commercial food-contact applications.",
+      "published": "2026-12-28",
+      "link": "https://doi.org/10.71317/kjard.2.12.2026.1385",
+      "pdf_link": "https://rjsaonline.org/index.php/KJARD/article/download/1385/1916",
+      "source": "OpenAlex (Kashmir Journal of Academic Research and Development)",
+      "methods": [
+        "Nanomaterials Synthesis"
+      ],
+      "materials": [
+        "ZnO"
+      ],
+      "applications": [
+        "Antibacterial",
+        "Catalysis"
+      ]
+    },
+    {
       "title": "Carbon-Based Electrode Materials for Supercapacitors and Capacitive Deionization: Progress and Perspectives",
       "summary": "Supercapacitors and capacitive deionization (CDI) are both based on ion electrosorption in the electric double layer (EDL) of polarized porous electrodes. In a supercapacitor the electrosorbed charge is the product, stored energy; in CDI it is the means of removing salt from water, and part of the energy invested can be recovered on discharge. Carbon dominates both fields because it combines a large specific surface area, adjustable porosity, electrical conductivity and low cost, although carbon surfaces oxidize under anodic polarization in oxygenated water, which limits long-term CDI operation. Work on the two devices has largely proceeded in parallel, and design rules are often carried from one to the other although the operating conditions differ sharply. In this review we compare carbon electrodes for the two devices under a common set of metrics. We summarize the shared charge storage mechanisms, the CDI cell configurations and the reporting of salt adsorption capacity, and evaluate the gains and limitations of studies published between 2022 and 2026 on activated and biomass-derived carbons, graphene, carbon nanotubes and nanofibers, framework-derived carbons, heteroatom-doped carbons and composites. The comparison shows that capacitance does not scale with surface area alone and that ultramicropores, redox-active oxygen groups and wide voltage windows, which raise supercapacitor performance, can lower charge efficiency or stability in dilute saline water. We close with the main open problems, namely inconsistent reporting, electrochemical stability, scalable fabrication, cost and sustainability, and with design criteria for electrodes intended for both energy storage and water treatment.",
       "published": "2026-12-28",
@@ -478,6 +531,37 @@
         "Drug Delivery",
         "Gas Sensors",
         "Antibacterial",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Polymer-Based Microneedle Electrochemical Microsystems for Interstitial-Fluid Biosensing: Materials, Functional Interfaces and Device Architectures",
+      "summary": "Polymeric microneedles enable minimally invasive electrochemical biosensing of interstitial fluid; however, their performance depends less on the ability to pierce the stratum corneum than on the ways in which structural polymers, water-sensitive networks, electroactive and recognition layers, and composite phases are combined. This review analyzes such systems from a materials science perspective. Six device life-cycle stages are translated into nine material requirements, which are used to evaluate structural thermoplastics, biodegradable polyesters, photopolymerizable networks, soluble or hydrogel-forming polymers, natural polymers, conductive and redox polymers, ionogels, and nanocomposites. Recognition interfaces (enzyme and redox polymer matrices, ion-selective membranes, affinity layers, molecularly imprinted polymers, and antifouling coatings) are considered as coupled systems of transport, recognition, and transduction, while microneedle architectures are reinterpreted according to the role played by the materials employed. For each material-based solution, the needle body and the maximum level of validation achieved are indicated, and response time, drift, needle strength and lifetime are compared quantitatively: human data are limited to enzyme layers on metallized or conducting-polymer-coated polymer needles, hydrogel-forming needles, an aptamer sensor behind silicon needles and a resin-protected oxygen electrode on metal needles, while most other solutions have been tested only in vitro or in rodents, often using metal needles. Design principles linking polymer selection, interface architecture, and device configuration are also defined, together with the regulatory and intellectual-property constraints that material choices entail, while outlining the material data still needed for the development of robust and reproducible wearable diagnostic systems.",
+      "published": "2026-12-28",
+      "link": "https://doi.org/10.3390/mi0004775259",
+      "pdf_link": "https://www.mdpi.com/2072-666X/18/1/24/pdf",
+      "source": "OpenAlex (Micromachines)",
+      "methods": [
+        "SEM / TEM"
+      ],
+      "materials": [],
+      "applications": [
+        "Gas Sensors",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Application Progress of Bentonite in Coatings and Related Fields: From Layered Structure–Property Relationships to Smart Protection",
+      "summary": "Bentonite, whose principal crystalline phase is montmorillonite (MMT), is a naturally occurring 2:1 layered aluminosilicate. Its nanoscale lamellar architecture, tunable cation exchange capacity, hydration swelling, and platelet barrier effect underpin broad functional versatility in coating science. Drawing on the literature of the past decade, this review examines MMT in rheological control, passive barrier protection, stimuli-responsive anticorrosion, superhydrophobicity, flame retardation, and bio-based packaging barriers. Organic modification, and more recently green modifiers such as polyanionic cellulose, has extended thixotropic networks from solvent-borne to waterborne systems. In anticorrosion, the prevailing paradigm has shifted from purely physical barrier enhancement towards hybridisation with two-dimensional carbon materials, conducting polymers, and chromium-free inhibitor reservoirs, although the reported barrier gains remain confined to a reproducible interval rather than scaling with loading. Stimuli-responsive platforms built on MMT nanoreservoirs, halloysite, and mesoporous carriers add autonomous repair capability, yet dispersion and exfoliation are seldom quantified. We argue that the central open questions are quantitative exfoliation criteria, the performance–cost–environment trilemma, and the limits of multifunctional integration, and we outline a research roadmap that addresses them.",
+      "published": "2026-12-28",
+      "link": "https://doi.org/10.3390/coatings0004754773",
+      "pdf_link": "https://www.mdpi.com/2079-6412/17/1/30/pdf",
+      "source": "OpenAlex (Coatings)",
+      "methods": [
+        "SEM / TEM"
+      ],
+      "materials": [],
+      "applications": [
         "Catalysis"
       ]
     },
@@ -674,6 +758,23 @@
       ]
     },
     {
+      "title": "Silica–Ordered Mesoporous Carbon Nanocomposite for the Electrochemical Detection of Sodium Azide",
+      "summary": "Rapid detection of sodium azide (NaN3) in aqueous samples is important for occupational safety and environmental monitoring. Electrochemical detection offers a route to rapid analysis with relatively simple instrumentation, but the weak oxidation response of azide at unmodified electrodes can limit analytical sensitivity. Here, a silica-ordered mesoporous carbon (SiO2-OMC) nanocomposite was prepared by evaporation-induced self-assembly and used to modify a glassy carbon electrode (GCE). The composite retained an ordered mesoporous architecture, and the electrode modified with the composite carbonized at 800 °C (SiO2-OMC-800/GCE) gave the highest azide oxidation signal among the electrodes tested. Under optimized conditions, the peak current was linear over a NaN3 concentration range of 7–2000 μM (R2 = 0.998), with an estimated limit of detection of 15.2 nM based on the blank standard deviation and calibration slope. The response to 100 μM NaN3 changed little in the presence of the inorganic anions tested. Six independently fabricated electrodes yielded a relative standard deviation of 1.3%, and a single electrode retained 96.2% of its initial response after 25 days. These results demonstrate the potential of SiO2-OMC-modified electrodes for azide determination in aqueous media and provide a basis for validation in industrial effluents.",
+      "published": "2026-12-25",
+      "link": "https://doi.org/10.3390/nano0004786762",
+      "pdf_link": "https://www.mdpi.com/2079-4991/17/1/26/pdf",
+      "source": "OpenAlex (Nanomaterials)",
+      "methods": [
+        "SEM / TEM"
+      ],
+      "materials": [
+        "SiO2"
+      ],
+      "applications": [
+        "Catalysis"
+      ]
+    },
+    {
       "title": "Waste-derived supercapacitor electrode materials: carbonaceous materials and transition metal compounds",
       "summary": "As the world develops, energy demand is constantly increasing, and energy production from various sources, including renewable energy, is also rising to meet this demand. Additionally, another important issue is the ability to transfer the energy produced by these energy sources globally and to use it as an energy source in portable systems. At this point, energy storage systems play a significant role. Amongst energy storage systems, supercapacitors (SCs) hold significant potential, and continuous research facilitates in improving their performance. Additionally, the efficient and sustainable use of the world's resources is another important issue. Sustainable resource management is one of the fundamental issues that need to be addressed for the future in terms of the economy, the environment, and the ecosystem through the recycling of solid wastes. In this context, the use of products obtained from recycling of industrial, battery, and bio-wastes in innovative energy storage systems such as SCs is a very valuable approach. This study critically summarizes and discusses recent advances in the utilization of recycled waste-derived materials, including industrial, battery, and bio-wastes, as sustainable and high-performance electrode materials for supercapacitor applications.",
       "published": "2026-12-24",
@@ -686,6 +787,27 @@
       "materials": [],
       "applications": [
         "Batteries / Energy",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Carbon dot-integrated electrospun nanofibers for active and intelligent food packaging: functional properties, applications, and safety",
+      "summary": "Carbon dots (CDs) and electrospun nanofibers have emerged as complementary building blocks for multifunctional active and intelligent food-packaging systems. CDs offer a wide range of functional properties, including antimicrobial, antioxidant, UV-blocking, and fluorescence-based sensing capabilities, whereas electrospun polymer matrices offer high surface area, porosity, and loading capacity. This review evaluates recent advances in CD-integrated electrospun nanofibers for food-packaging applications, with particular attention to CD synthesis, precursor selection, surface modification, and functional performance. Particular emphasis is placed on the influence of CD incorporation on the physicochemical properties of electrospun nanofibers, including mechanical and thermal behavior, wettability, water vapor and gas barrier properties, and water solubility. The relationships between CD loading, surface chemistry, dispersion, and polymer-CD interactions are critically discussed to elucidate their effects on material performance and potential trade-offs between functional enhancement and packaging properties. In addition, food-contact safety and regulatory considerations are discussed, including CD migration, potential consumer exposure, and the limited toxicological evidence regarding long-term health effects, together with key challenges associated with industrial-scale implementation. Overall, the available evidence highlights the application-specific potential of CD-integrated electrospun nanofibers for active and intelligent food packaging, while emphasizing that their practical implementation requires optimized material design, comprehensive safety assessment, and validation under realistic food-packaging conditions.",
+      "published": "2026-12-24",
+      "link": "https://doi.org/10.1016/j.fufo.2026.101302",
+      "pdf_link": "https://www.sciencedirect.com/science/article/pii/S2666833526004028/pdf",
+      "source": "OpenAlex (Future Foods)",
+      "methods": [
+        "Electrospinning",
+        "SEM / TEM",
+        "BET"
+      ],
+      "materials": [
+        "Carbon Dots"
+      ],
+      "applications": [
+        "Gas Sensors",
+        "Antibacterial",
         "Catalysis"
       ]
     },
@@ -711,6 +833,25 @@
       ]
     },
     {
+      "title": "Next-generation intelligent nanobiosensor platforms for dairy product monitoring: Advances in nanomaterials, biosensing technologies, and AI-driven food safety systems",
+      "summary": "Ensuring the safety, quality, and authenticity of milk and dairy products presents a significant challenge due to their high perishability and vulnerability to microbial contamination, mycotoxins, antibiotic residues, pesticides, hormones, and various chemical hazards. Traditional analytical methods, such as enzyme-linked immunosorbent assays (ELISA), chromatography, and mass spectrometry, provide reliable results; however, they are often labor-intensive, time-consuming, and dependent on centralized laboratory facilities. This review provides a critical analysis of the latest developments in nanobiosensor technologies aimed at monitoring the quality and safety of dairy products. The essential principles, structural elements, and signal transduction processes of nanobiosensors are examined, focusing on optical, electrochemical, and mechanical sensing platforms. The functional roles of essential nanomaterials, such as graphene, carbon nanotubes, metallic nanoparticles, core–shell nanostructures, and quantum dots, are assessed concerning signal amplification, sensitivity enhancement, and analyte selectivity. Additionally, the review emphasizes the use of nanobiosensors for the rapid detection of spoilage indicators, pathogenic microorganisms, mycotoxins, antibiotic residues, pesticides, and hormonal contaminants within dairy matrices. Emerging trends related to the integration of nanobiosensors with artificial intelligence, Internet of Things (IoT) technologies, and smart packaging systems are examined. The platforms utilizing nanobiosensor technology represent a transformative approach for the real-time, highly sensitive, and on-site monitoring of dairy products. These systems hold considerable promise for improving food safety, ensuring quality assurance, and promoting sustainable practices in dairy production.",
+      "published": "2026-12-24",
+      "link": "https://doi.org/10.1016/j.adbios.2026.100006",
+      "pdf_link": "https://www.sciencedirect.com/science/article/pii/S3117933926000060/pdf",
+      "source": "OpenAlex (Advanced Biosensors)",
+      "methods": [
+        "SEM / TEM"
+      ],
+      "materials": [
+        "Graphene",
+        "Quantum Dots",
+        "CNTs"
+      ],
+      "applications": [
+        "Gas Sensors"
+      ]
+    },
+    {
       "title": "Femtosecond Laser-Induced Fluorescence Detection of Cancer Antigen 15-3 in Standard Solutions: A Proof-of-Concept Study Using Four-Parameter Logistic Calibration",
       "summary": "The carbohydrate antigen 15 − 3 (CA 15 − 3) serves as a serum biomarker extensively utilized in breast cancer, primarily for tracking disease advancement, evaluating therapeutic response, and identifying recurrence or metastasis. Fluorescence techniques, like laser-induced fluorescence (LIF), have high sensitivity and are appealing for point-of-care diagnostics, with specificity in intricate samples attainable through the integration of recognition components. LIF, a technique, is being explored for its potential in detecting tumor biomarkers, with potential for future application to clinical samples.. In the current study, LIF spectra of CA15-3 tumor biomarker were recorded using a femtosecond laser light over an excitation range of 360–420 nm. The highest fluorescence intensity was observed at 360 nm, yielding an emission peak centered at 489 nm. At this optimal excitation wavelength, a series of CA15-3 concentrations were analyzed, revealing a concentration-dependent variation in fluorescence peak intensity. A nonlinear four-parameter logistic (4PL) model, together with the limit of detection (LOD), was applied to fluorescence peak intensity data at various concentrations to determine the analytical sensitivity of fluorescence-based CA15-3 detection. The results showed that the lowest concentration was around 12.75 U/mL, this is beneath the often employed threshold of 30 U/mL for CA15-3. The technique demonstrated a quantifiable, concentration-dependent reaction within the therapeutically pertinent spectrum of 0–120 U/mL. These results establish a foundation for more research on selectivity and serum samples, which will elucidate the approach's potential for clinical use.",
       "published": "2026-12-24",
@@ -721,6 +862,24 @@
         "Nanomaterials Synthesis"
       ],
       "materials": [],
+      "applications": [
+        "Drug Delivery",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "BiMOFs for selective recognition and arrest of TNBC tumoroids: A theranostic potential linked to the microenvironmental tumor H2S release",
+      "summary": "Metal-Organic Frameworks (MOFs) with bismuth (Bi) were here functionalized with fructose-1,6-bisphosphate (F 1,6bp ) (BiMOF-F 1,6bp ) and characterized for potential biomedical applications. Their theranostic potential was investigated using 3D triple negative breast cancer (TNBC) models. BiMOF-F 1,6bp were able to selectively recognize the TNBC tumoroids for their ability to react with the endogenous H 2 S released in the tumor microenvironment, producing Bi 2 S 3 aggregates on the tumoroids surface. H 2 S-producing enzymes are up-regulated in many cancer cells and their expression in MDA MB-231 cancer cell line was here compared to both normal human dermal fibroblasts and human head neck tumor cell line. Our results show that the cystathionine-gamma lyase may be the main enzyme involved in the H 2 S overproduction in the tumor microenvironment of TNBC. An innovative approach to induce a selective inhibition of the tumor progression in 3D TNBC models by a localized and fast-H 2 S release using GSH administration was investigated. Therefore, BiMOF-F 1,6bp could favor the identification of the tumor area and a selective therapeutic action on the TNBC using GSH administration. The identification of tumor microenvironmental H 2 S as new biomarker in 3D TNBC models was here assessed and proposed as potential target for selective inhibition of the tumor progression by BiMOFs in a theranostic approach.",
+      "published": "2026-12-24",
+      "link": "https://doi.org/10.1016/j.mtbio.2026.103963",
+      "pdf_link": "https://www.sciencedirect.com/science/article/pii/S2590006426012081/pdf",
+      "source": "OpenAlex (Materials Today Bio)",
+      "methods": [
+        "Nanomaterials Synthesis"
+      ],
+      "materials": [
+        "MOF"
+      ],
       "applications": [
         "Drug Delivery",
         "Catalysis"
