@@ -101,7 +101,7 @@ def fetch_url(url, max_retries=3):
     for attempt in range(1, max_retries + 1):
         try:
             req = urllib.request.Request(url, headers=HEADERS)
-            with urllib.request.urlopen(req, timeout=30) as response:
+            with urllib.request.urlopen(req, timeout=60) as response:
                 return response.read()
         except urllib.error.HTTPError as e:
             print(f"HTTP {e.code} on attempt {attempt}/{max_retries} for {url[:60]}...")
