@@ -323,6 +323,32 @@ def main():
         json.dump(output, f, ensure_ascii=False, indent=2)
 
     print(f"Done! Added {max(0, added_count)} new papers. Total archive: {len(merged)} papers.")
+    # تحديث العدد وتاريخ آخر تحديث تلقائياً في index.html
+    total = len(merged)
+    last_updated = output['last_updated']
+    if os.path.exists('index.html'):
+        try:
+            with open('index.html', 'r', encoding='utf-8') as f:
+                html = f.read()
+
+            html = re.sub(
+                r'(<!-- TOTAL_PAPERS_START -->).*?(<!-- TOTAL_PAPERS_END -->)',
+                rf'\g<1>{total}\g<2>',
+                html,
+                flags=re.DOTALL
+            )
+            html = re.sub(
+                r'(<!-- LAST_UPDATED_START -->).*?(<!-- LAST_UPDATED_END -->)',
+                rf'\g<1>{last_updated}\g<2>',
+                html,
+                flags=re.DOTALL
+            )
+
+            with open('index.html', 'w', encoding='utf-8') as f:
+                f.write(html)
+            print(f"Updated index.html with total_papers = {total} and last_updated = {last_updated}")
+        except Exception as e:
+            print(f"Warning: could not update index.html ({e})")
 
 if __name__ == '__main__':
     main()
