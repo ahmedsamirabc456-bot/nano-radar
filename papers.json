@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-31 00:31 UTC",
-  "total_papers": 158,
+  "last_updated": "2026-12-31 12:39 UTC",
+  "total_papers": 175,
   "papers": [
     {
       "title": "Graphene-Derived Nanomaterials for Wastewater Treatment: Bridging Laboratory Performance and Practical Feasibility",
@@ -240,6 +240,22 @@
       ]
     },
     {
+      "title": "A REVIEW ON NANOPARTICLES: FORMULATION TECHNIQUES, CHARACTERIZATION AND APPLICATIONS",
+      "summary": "Nanoparticles have emerged as a promising platform in modern pharmaceutical and biomedical research due to their unique physicochemical properties such as small size, high surface area and enhanced reactivity. This review provides a comprehensive overview of nanoparticle formulation techniques including solvent evaporation, nanoprecipitation, emulsification and ionic gelation, which significantly influence their stability, drug loading and release characteristics. It also discusses various types of nanoparticles such as polymeric, lipid-based, metallic and inorganic nanoparticles. Key characterization methods including particle size analysis, zeta potential measurement, electron microscopy and spectroscopic techniques are highlighted for evaluating nanoparticle quality and performance. Furthermore, the advantages of nanoparticles, such as improved bioavailability, targeted drug delivery and reduced toxicity, along with their limitations including potential toxicity, stability issues and scalability challenges are discussed. The wide range of applications in drug delivery, diagnostics and imaging is also emphasized. Finally, future perspectives focusing on advanced nanocarriers, personalized medicine and regulatory considerations are presented. Overall, nanoparticles hold great potential in advancing healthcare and nanotechnology-based innovations.",
+      "published": "2027-01-01",
+      "link": "https://doi.org/10.5281/zenodo.25747021",
+      "pdf_link": "https://zenodo.org/records/25747022/files/34%20WJPR%2044225.pdf",
+      "source": "OpenAlex (World Journal of Pharmaceutical Research)",
+      "methods": [
+        "BET"
+      ],
+      "materials": [],
+      "applications": [
+        "Drug Delivery",
+        "Catalysis"
+      ]
+    },
+    {
       "title": "Vanadium-based cathode materials for Zn-, Al-, Mg-, and NH 4 + -based aqueous rechargeable batteries: modification strategies and energy-storage mechanisms",
       "summary": "Aqueous rechargeable batteries employing vanadium-based cathodes, including aqueous zinc-ion batteries (AZIBs), aqueous aluminum-ion batteries (AAlIBs), aqueous magnesium-ion batteries (AMgIBs), and aqueous ammonium-ion batteries (NH4 +-IBs), have gained increasing attention as promising alternatives to conventional lithium-ion batteries (LIBs) because of their improved safety, cost effectiveness, and environmental compatibility. In this background, vanadium-based cathode materials, owing to their multivalent redox capabilities (V2+ to V5+), diverse architectures (e.g., layered, tunnel-like, or three-dimensional frameworks), and elevated theoretical capacities, perform even more outstandingly. These characteristics can help overcome challenges, such as narrow electrochemical stability windows (∼1.23 V), sluggish ion diffusion, and cathode dissolution. A comprehensive analysis of vanadium oxides, vanadates, phosphates, sulfides, nitrides, and their composites across these aqueous battery platforms is given in this review. Various performance-enhancing strategies like ion/water intercalation, surface engineering, defect engineering, and heterostructure design were emphasized. Additionally, this review outlines future research directions for advancing these aqueous ion battery technologies toward practical applications in grid-scale storage and portable electronics. Focusing on the materials design and mechanism study, this review discusses the key challenges and opportunities for vanadium-based materials as a promising cathode in aqueous rechargeable batteries, both for fundamental research and practical applications. This study serves to promote future efforts toward the development of vanadium-based materials and related materials for applications in aqueous rechargeable batteries.",
       "published": "2027-01-01",
@@ -421,6 +437,26 @@
       ]
     },
     {
+      "title": "Edge-Enriched SnS2 Nanosheets with Plasma-Engineered Sulfur Vacancies for Highly Sensitive NO2 Detection",
+      "summary": "Two-dimensional (2D) transition metal dichalcogenides (TMDs) offer strong gas sensing performance due to their tunable electronic properties and low-temperature operation. In this work, we report the controlled synthesis of edge-enriched hexagonal SnS2 nanosheets in tens-of-milligrams quantities through the sulfurization of SnO2 powder in an atmospheric-pressure chemical vapor deposition (APCVD) reactor. Producing SnS2 in powder form enables the preparation of printable inks that can be deposited onto different substrates using additive manufacturing techniques. The obtained yield was sufficient to fabricate around 15 chemoresistive devices, highlighting the scalability of the approach. Structural, morphological, and chemical analyses confirmed the formation of edge-enriched hexagonal SnS2 nanosheets, whose architecture provides a high density of accessible adsorption sites and open diffusion pathways for NO2 molecules. To further increase the number of reactive surface sites, the fabricated SnS2-based sensors were treated with argon plasma for different exposure times, enabling the generation of surface vacancies and additional adsorption centers. Among the tested conditions, sensors treated for 15 min showed the best NO2-sensing performance, combining enhanced sensitivity, excellent selectivity, and faster response kinetics. At 150 °C, these sensors exhibited a response of approximately 60% toward 800 ppb NO2. Selectivity tests confirmed their preferential response to NO2, with negligible responses toward common interfering gases, including CO, benzene, toluene, ethanol, H2S, and NH3. Remarkably, the sensors also maintained strong performance under high humidity conditions, reaching a response of up to 120% at 70% relative humidity. In addition, the sensors exhibited good long-term stability, retaining about 93% of the initial response after 12 weeks and about 72% after 20 weeks. These results demonstrate that combining edge-enriched SnS2 nanosheets with plasma-induced vacancy engineering is an effective strategy to increase the density of active adsorption sites, thereby enabling scalable, selective, and humidity-tolerant NO2 gas sensors.",
+      "published": "2026-12-30",
+      "link": "https://doi.org/10.1021/acsomega.6c08374",
+      "pdf_link": "https://pubs.acs.org/acsodf/article-pdf/doi/10.1021/acsomega.6c08374/69664135/acsomega.6c08374.pdf",
+      "source": "OpenAlex (ACS Omega)",
+      "methods": [
+        "CVD",
+        "SEM / TEM"
+      ],
+      "materials": [
+        "Graphene"
+      ],
+      "applications": [
+        "Water Treatment",
+        "Gas Sensors",
+        "Catalysis"
+      ]
+    },
+    {
       "title": "Predictive Modeling of Material Properties Using Nanotechnology and Artificial Intelligence Techniques",
       "summary": "Accurate prediction of material properties is essential for accelerating the development of advancedengineering materials, particularly those incorporating nanoscale features. Traditional experimentaland physics-based modeling approaches, while reliable, are often limited by high computational costand the complexity of capturing nonlinear nanoscale interactions. This study presents an integratedpredictive modeling framework that combines nanotechnology-derived material descriptors withartificial intelligence techniques to estimate key material properties. Nanoscale parameters such asparticle size, volume fraction, and structural characteristics are used as inputs to train machine learningmodels capable of learning complex structure–property relationships. The performance of AI-basedmodels is evaluated and compared with conventional empirical and physics-based approaches. Resultsdemonstrate that the artificial intelligence–driven framework achieves higher prediction accuracy andsignificantly reduced computational effort while maintaining consistency with experimental observations. The proposed approach highlights the potential of combining nanotechnology and artificial intelligenceto support efficient material design and optimization in advanced engineering applications.",
       "published": "2026-12-30",
@@ -429,6 +465,237 @@
       "source": "OpenAlex (Global Journal of Engineering Innovations and Interdisciplinary Research)",
       "methods": [
         "Nanomaterials Synthesis"
+      ],
+      "materials": [],
+      "applications": [
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Polytetrafluoroethylene-inspired intrinsically moisture-resistant semiconductor for gas sensing",
+      "summary": "Water molecules in ambient air readily adsorb on semiconductor dangling bonds and polar sites, perturbing charge transport and degrading electrical performance and stability. Achieving moisture resistance without compromising electronic function and surface activity remains a fundamental challenge. Inspired by polytetrafluoroethylene, we introduce a symmetry-driven dipole-cancellation strategy to design an intrinsically moisture-resistant semiconductor, Cd-NTP (NTP = p -nitrothiophenol). In Cd-NTP structure, centrosymmetric alignment of nitrobenzene (sensing functional group) along the Cd-S backbone suppresses the net dipole to 0.07 Debye, affording a water contact angle of 136°. As a proof of concept, Cd-NTP chemiresistive sensor exhibits an 852% response to 100 ppm NH 3 at room temperature with only 4% variation across the relative humidity range of 10 to 90%. This moisture-resistant performance surpasses that of current state-of-the-art single-component materials and commercial devices. This work establishes a molecular design strategy that decouples hydrophobicity from electronic performance, providing a viable pathway toward moisture-resistant semiconductor applications.",
+      "published": "2026-12-30",
+      "link": "https://doi.org/10.1038/s41467-026-80656-9",
+      "pdf_link": "https://www.nature.com/articles/s41467-026-80656-9_reference.pdf",
+      "source": "OpenAlex (Nature Communications)",
+      "methods": [
+        "SEM / TEM"
+      ],
+      "materials": [],
+      "applications": [
+        "Gas Sensors"
+      ]
+    },
+    {
+      "title": "Enhanced electrocatalytic oxygen reduction to H₂O with high selectivity via 2D 1T-MoS₂ integrated with functionalized carbon nanohorns",
+      "summary": "Developing cost-effective and high-performance electrocatalysts for the oxygen reduction reaction (ORR) is essential for advancing anion-exchange membrane fuel cell technologies. In this study, we report a robust heterostructure formed by covalently functionalized carbon nanohorns (CNH-N) integrated with metallic 1T-MoS 2 2D nanosheets. Through tailored diazonium chemistry, positively charged ammonium groups were introduced onto CNHs, enabling strong electrostatic and van der Waals interactions with negatively charged exfoliated MoS 2. Structural and spectroscopic analyses confirm successful functionalization, enhanced defect modulation, and intimate CNH–MoS 2 coupling. The resulting CNH-N-MoS 2 catalyst exhibits remarkable ORR performance, including an optimized onset potential of 0.80 V, reduced charge-transfer resistance, and a dominant four-electron reduction pathway with ~94% selectivity toward H 2 O, which is comparable to commercial Pt/C. These results highlight how controlled chemical functionalization and heterointerface engineering can synergistically enhance catalytic activity and stabilize the 1T-MoS 2 phase. The CNH-N-MoS 2 heterostructures thus represent a promising class of platinum-group-metal-free/low-metal-content electrocatalysts for efficient fuel cell applications.",
+      "published": "2026-12-30",
+      "link": "https://doi.org/10.1038/s41699-026-00752-8",
+      "pdf_link": "https://www.nature.com/articles/s41699-026-00752-8_reference.pdf",
+      "source": "OpenAlex (npj 2D Materials and Applications)",
+      "methods": [
+        "Nanomaterials Synthesis"
+      ],
+      "materials": [],
+      "applications": [
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Design of Structurally Stable ZnO Thin-Film Anodes: The Synergistic Effect of Thickness Engineering and Plasma-Polymerized Fluorocarbon Matrix",
+      "summary": "ZnO is a promising high-capacity lithium-ion battery anode, but severe volume expansion and structural instability limit its practical use. Here, ZnO–plasma-polymerized fluorocarbon (ZnO-PPFC) nanocomposite thin-film anodes were fabricated via magnetron sputtering to systematically investigate their thickness-dependent properties. Structural analyses confirmed that ZnO nanoparticles were uniformly embedded in the PPFC matrix, forming a mechanically robust nanocomposite structure. Electrochemical measurements revealed strong thickness-dependent behavior, and the optimized 50 nm-thick electrode delivered a high specific capacity of 324 mAh g–1 at 1 A g–1 and maintained a capacity of 344 mAh g–1 after 500 cycles with a capacity retention of 106%. The improved electrochemical performance of this anode originates from the reduced Li-ion diffusion length, enhanced active material utilization, and mechanical buffering effect of the PPFC matrix, which suppresses structural degradation. Postcycling analyses confirmed the formation of a stable solid-electrolyte interphase and the preservation of the nanocomposite structure. Crucially, time-of-flight medium-energy ion scattering (ToF-MEIS) enabled direct quantification of the active material content, establishing a reliable composition-performance correlation. This study demonstrates that nanoscale thickness engineering combined with nanocomposite design is an effective strategy for developing structurally stable, high-performance ZnO thin-film anodes.",
+      "published": "2026-12-30",
+      "link": "https://doi.org/10.1021/acsomega.6c10314",
+      "pdf_link": "https://pubs.acs.org/acsodf/article-pdf/doi/10.1021/acsomega.6c10314/69664132/acsomega.6c10314.pdf",
+      "source": "OpenAlex (ACS Omega)",
+      "methods": [
+        "Sputtering",
+        "SEM / TEM"
+      ],
+      "materials": [
+        "ZnO"
+      ],
+      "applications": [
+        "Batteries / Energy",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Development of Bioactive Electrospun Poly(vinyl alcohol)/Carboxymethyl Cellulose (PVA/CMC) Membranes Incorporating 4-Hydroxycinnamic Acid: Physicochemical Characterization and Release Behavior",
+      "summary": "Electrospun poly(vinyl alcohol) (PVA)/carboxymethyl cellulose (CMC) (8:2) nanofibrous membranes incorporating 4-hydroxycinnamic acid (4-HCA) at 1, 2, and 3% (w/w) were developed as bioactive packaging materials. The influence of 4-HCA incorporation on membrane morphology, intermolecular interactions, thermal behavior, mechanical performance, barrier properties, release behavior, and functional activity was systematically investigated. Incorporation of 4-HCA modified the fibrous architecture, resulting in reduced porosity, lower moisture sensitivity, and decreased water vapor permeability. Fourier transform infrared (FTIR) analysis indicated hydrogen-bonding interactions between 4-HCA and the hydroxyl/carboxylate groups of the PVA/CMC matrix, while differential scanning calorimetry (DSC) and thermogravimetric analysis (TGA) analyses demonstrated altered crystallization behavior and improved thermal stability. The 4-HCA-loaded membranes exhibited enhanced tensile strength, elongation at break, opacity, and UV-shielding properties compared with the control PVA/CMC membrane. Release studies revealed a rapid initial release followed by an equilibrium plateau, with the extent of release increasing with the ethanol content of the simulant (14–24% after 24 h), and quasi-Fickian diffusion in 95% ethanol, in which the membrane retained its fibrous structure. Antioxidant activity increased progressively with increasing 4-HCA concentration, while moderate antibacterial activity against food-related pathogenic bacteria was observed. Among the formulations, the PVA/CMC_3HCA membrane exhibited the most favorable combination of structural, functional, and release characteristics and was therefore selected for the packaging application. Mushrooms packaged with the electrospun membrane showed reduced browning, better retention of firmness, and lower microbial growth during refrigerated storage compared with cling-film-packaged samples. Thus, incorporation of 4-HCA effectively tailors the structure–property-function relationships of electrospun PVA/CMC membranes, highlighting their potential as active packaging materials capable of delivering bioactive compounds and extending the shelf life of fresh produce.",
+      "published": "2026-12-30",
+      "link": "https://doi.org/10.1021/acsapm.6c02654",
+      "pdf_link": "https://pubs.acs.org/aapmcd/article-pdf/doi/10.1021/acsapm.6c02654/69660953/acsapm.6c02654.pdf",
+      "source": "OpenAlex (ACS Applied Polymer Materials)",
+      "methods": [
+        "Electrospinning",
+        "FTIR",
+        "SEM / TEM",
+        "TGA",
+        "BET"
+      ],
+      "materials": [],
+      "applications": [
+        "Antibacterial",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Enhanced visible-light photocatalytic degradation for minimizing dye pollution using an optimized reusable cobalt phthalocyanine–sensitized titania–geopolymer integrated system",
+      "summary": "Visible-light-driven photocatalysis offers a promising approach for treating dye-contaminated wastewater; however, the limited visible-light response and poor recoverability of TiO 2 restrict its practical application. In this study, a reusable cobalt phthalocyanine–sensitized titania-geopolymer (CoPc–TiO 2 –GP) composite was prepared by depositing TiO 2 onto rice hull ash-activated, fly ash-based geopolymer (GP) spheres via a modified sol–gel method, followed by CoPc incorporation at varying (i) weight loadings of 0.5, 1.0, and 2.0 wt% and (ii) calcination temperatures of 300 and 400 °C. Although previous studies have separately explored on TiO 2 –GP systems as reusable photocatalyst, and CoPc–TiO 2 systems for visible-light photoactivity, this study reports the integration of CoPc sensitization with a TiO 2 –GP support to produce a recoverable and visible-light-active photocatalyst system. Comprehensive physicochemical characterization using SEM–EDX, synchrotron µXRF/µXTM, ATR–FTIR, XRD, XANES, and UV–Vis diffuse reflectance spectroscopy indicated formation of the composite, with preservation of the geopolymer framework and dispersion of TiO 2 and CoPc. FTIR analysis revealed the coexistence of Si–O–Si, Si–O–Al, Ti–O, and CoPc-related vibrational bands, indicating retention of the phthalocyanine structure after deposition. XRD showed anatase formation at 300 °C, and XANES indicated that Ti remained predominantly in an anatase-like coordination environment at 400 °C, while UV–Vis diffuse reflectance spectroscopy showed only small changes in optical response after CoPc incorporation, mainly in the UV region, and no resolved CoPc Q-band. Photocatalytic behavior was evaluated via methylene blue as a model compound under visible-light irradiation and reported as apparent MB removal. Two-way ANOVA indicated overall effects of CoPc loading and calcination temperature on apparent MB removal, with no significant interaction. The 2.0% CoPc–TiO 2 –GP calcined at 400 °C showed the highest mean removal of 92.90 ± 6.64% after 8 h, which differed significantly from the TiO 2 –GP control but not from the CoPc-containing samples calcined at 400 °C. Separate kinetic measurements yielded an apparent pseudo-first-order rate constant, k app = 0.0080 min −1 for this composite. Recyclability tests showed maintained MB removal over three 4 h reuse cycles at a maintained composite dosage. Overall, the enhanced behavior may be related to interfacial interaction between CoPc and TiO 2 , and adsorption on the geopolymer support, although the separate contributions of CoPc sensitization and MB photosensitization were not determined. This study presents a possible strategy for developing immobilized, visible-light-responsive and reusable photocatalysts for sustainable wastewater treatment.",
+      "published": "2026-12-30",
+      "link": "https://doi.org/10.1016/j.nxmate.2026.104382",
+      "pdf_link": "https://www.sciencedirect.com/science/article/pii/S2949822826027991/pdf",
+      "source": "OpenAlex (Next Materials)",
+      "methods": [
+        "FTIR",
+        "XRD",
+        "SEM / TEM",
+        "BET"
+      ],
+      "materials": [],
+      "applications": [
+        "Photocatalysis",
+        "Water Treatment",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Nanoscale Electrical Heterogeneity and Humidity Response in Al-Doped ZnO/MWCNT Nanocomposites",
+      "summary": "Metal oxide/carbon nanocomposites are widely used in impedance-based sensors, yet their performance is often rationalized from spatially averaged measurements that cannot resolve local interfacial transport. Here, scanning microwave impedance microscopy (sMIM) is employed to investigate nanoscale electrical heterogeneity in Al-doped ZnO/multiwalled carbon nanotube nanocomposites, while electrical impedance spectroscopy (EIS) characterizes the humidity-dependent response of the corresponding sensing devices. X-ray diffraction identifies hexagonal wurtzite ZnO as the main crystalline phase, with a volume-weighted coherent-domain size of approximately 28 nm, while electron microscopy reveals Al–ZnO nanostructures partially decorating an interconnected MWCNT network. sMIM mapping resolves spatially heterogeneous conductive and capacitive microwave contrasts in the hybrid architecture, differentiating nanotube-rich regions from oxide-containing domains. EIS measurements show that the best-performing composite overcomes the high-relative-humidity activation threshold of pristine Al–ZnO while retaining stronger humidity modulation than pristine MWCNTs. At 10 Hz, the best-performing composite exhibits a sensitivity of 6.01 × 10–3 (% RH)−1, a maximum electrical hysteresis of approximately 1.7% of the full-scale response, and a calculated electrical detection threshold of 1.88% RH. Mean response and recovery times of 24.6 ± 1.4 s and 53.5 ± 3.4 s are obtained for repeated humidity exposure and recovery cycles at approximately 56% RH demonstrating the operational repeatability and reversibility of the sensing response. Together, these results provide complementary insights into the electrical architecture and humidity-sensing behavior of a simply fabricated oxide/carbon nanocomposite, supporting a possible role of oxide/CNT interfaces in modulating resistive transport.",
+      "published": "2026-12-29",
+      "link": "https://doi.org/10.1021/acsomega.6c12256",
+      "pdf_link": "https://pubs.acs.org/acsodf/article-pdf/doi/10.1021/acsomega.6c12256/69655491/acsomega.6c12256.pdf",
+      "source": "OpenAlex (ACS Omega)",
+      "methods": [
+        "XRD"
+      ],
+      "materials": [
+        "ZnO",
+        "CNTs"
+      ],
+      "applications": [
+        "Gas Sensors",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Biopolymer-Inorganic Aerogels and Cryogels for Solar-Driven Interfacial Desalination and Brine Zero-Liquid-Discharge: A PRISMA-2020 Systematic Review of Pore-Tortuosity Thermodynamics, Salt-Rejection Diagnostics, and Commodity Standardization",
+      "summary": "Hypersaline brine treatment and off-grid freshwater production remain constrained by the high fossil-fuel demand of thermal distillation (250-330 MJ/m^3) and osmotic limits of reverse osmosis (>6.5 wt.% TDS). Synthesizing 114 verified 2020-2026 studies, this critical review unifies interfacial photothermal thermodynamics, intermediate-water enthalpy reduction, pore-tortuosity mass transfer, Raman/BJH diagnostics, and commodity quality standardization for biopolymer-inorganic aerogels and cryogels. Hydrophilic pectin, cellulose, and alginate networks elevate the Raman intermediate-to-free water ratio (0.65-0.95), lowering effective vaporization enthalpy to 1,300-1,650 kJ/kg and achieving 2.15-3.42 kg/m^2h evaporation at 85-94% thermal efficiency under 1 Sun. Coupling directional tortuosity (tau = 2.0-3.6) with Donnan salt exclusion sustains zero-crust operation in 15-20 wt.% NaCl brines (TDS 70% relative to freeze-drying (3.40-4.60 GJ/t), yielding levelized water costs of $0.40-0.75/m^3 alongside >= 120 kPa wet strength and HS 3913.90/8421.21 COA readiness.",
+      "published": "2026-12-29",
+      "link": "https://doi.org/10.21203/rs.3.rs-12243290/v1",
+      "pdf_link": "https://www.researchsquare.com/article/rs-12243290/v1.pdf?c=1798589981000",
+      "source": "OpenAlex (Research Square)",
+      "methods": [
+        "SEM / TEM",
+        "Raman"
+      ],
+      "materials": [],
+      "applications": [
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Development and Application of a Low-Cost Electrochemical Sensor Modified with Babassu Coconut Residue Biochar for the Detection of Paraquat",
+      "summary": "Paraquat (PQ) is a widely used herbicide; its persistent agricultural use and high toxicity to humans and the environment necessitate sensitive, low-cost analytical tools for monitoring. In this study, a carbon paste electrode modified with biochar derived from babassu coconut (Attalea speciosa) waste (CPE/CB) was developed as a sustainable, low-cost electrochemical sensor for PQ determination. The biochar, obtained by pyrolyzing babassu epicarp and endocarp at temperatures ranging from 300 to 600 °C, was characterized using scanning electron microscopy (SEM), Fourier-transform infrared spectroscopy (FTIR), X-ray diffraction (XRD), Brunauer–Emmett–Teller (BET), Barrett–Joyner–Halenda method (BJH) and X-ray photoelectron spectroscopy (XPS), and Raman spectroscopy; the results confirmed a porous, partially graphitic structure rich in oxygenated functional groups. Biochar pyrolyzed at 500 °C (CB 500 °C) achieved optimal electroanalytical performance and exhibited an electroactive area of 0.115 cm2, significantly larger than its geometric area. Employing an in situ preconcentration strategy (5 min, pH 5.0) combined with differential pulse voltammetry (DPV), the sensor demonstrated a linear response to PQ in the 1.0 to 23.0 μmol L–1 range (R2 = 0.995), with limits of detection and quantification of 0.22 and 0.72 μmol L–1, respectively, values comparable or superior to those reported for more complex and costly nanomaterial-based sensors. The proposed sensor demonstrated satisfactory selectivity for PQ in the presence of a 2-fold molar excess of glyphosate and carbendazim. It successfully determined PQ in spiked tap water samples, with recoveries ranging from 97.5% to 101.7%. These results show that using babassu coconut residue as a biochar precursor provides an effective, sustainable, low-cost platform for electrochemical monitoring of paraquat in environmental water samples.",
+      "published": "2026-12-29",
+      "link": "https://doi.org/10.1021/acsomega.6c12345",
+      "pdf_link": "https://pubs.acs.org/acsodf/article-pdf/doi/10.1021/acsomega.6c12345/69653662/acsomega.6c12345.pdf",
+      "source": "OpenAlex (ACS Omega)",
+      "methods": [
+        "FTIR",
+        "XRD",
+        "SEM / TEM",
+        "XPS",
+        "Raman",
+        "BET"
+      ],
+      "materials": [],
+      "applications": [
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Synthesis and Characterizations of Silver Doped Copper Oxide Nanocomposites by Electrospinning Technique",
+      "summary": "In recent years, copper oxide (CuO) nanomaterials have attracted significant interest. However, the limited optical properties and stability of pure CuO pose challenges to its broader application in advanced technological devices. To overcome these limitations and expand the functional capabilities of CuO-based materials, we synthesized pure and silver-doped copper oxide nanofiber composites with varying silver doping ratios using the electrospinning technique, aiming to enhance their structural and optical characteristics. The synthesis followed a three-stage procedure: (1) preparation of a polymer solution for electrospinning, (2) electrospinning process to form nanofibers, and (3) peeling, drying, and calcination of the collected nanofiber composites. Drying was performed at 80 °C for two hours, followed by calcination at 450 °C for four hours. X-ray diffraction (XRD) analysis confirmed the crystalline phase and purity of the synthesized samples, with the average particle size decreasing from 73.83 to 45.45 nm upon silver doping, calculated using Scherrer's formula. Scanning electron microscopy (SEM) revealed a significant increase in nanofiber diameter from 86 to 295 nm with increased doping. Energy dispersive spectroscopy (EDS) showed no impurity-related peaks, confirming material purity. Diffuse reflectance spectroscopy (DRS) indicated an increase in optical band gap from 1.1 to 2.0 eV as the silver doping ratio increased. These findings demonstrate that silver doping provides an effective strategy to systematically tune the structural and optical properties of CuO nanofibers, successfully addressing the performance limitations of pure CuO. The enhanced optical band gap and controlled morphology make these nanofiber composites promising candidates for next-generation optoelectronic and energy-related devices.",
+      "published": "2026-12-29",
+      "link": "https://doi.org/10.54606/rs.v34i1.271",
+      "pdf_link": "https://sextante-ensb.com/index.php/inicio/article/download/271/201",
+      "source": "OpenAlex (Revista SEXTANTE)",
+      "methods": [
+        "Electrospinning",
+        "XRD",
+        "SEM / TEM"
+      ],
+      "materials": [
+        "CuO"
+      ],
+      "applications": [
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Cellulose Acetate-Based Electrospun Nanofilaments Incorporating Lignin and Curcumin: Structural Characterization, Cytocompatibility, Antibacterial Activity, and Immunomodulatory Potential",
+      "summary": "Electrospun nanofilaments are a versatile platform for multifunctional biomaterials, owing to their capacity to incorporate and locally deliver bioactive molecules with antimicrobial, antioxidant, anti-inflammatory, and wound-healing properties. Curcumin, derived from Curcuma longa, is a promising candidate for such systems given its well-documented antimicrobial, anti-inflammatory, antioxidant, and tissue-regenerative activities, yet studies combining it with cellulose acetate (CA)-based electrospun matrices, particularly alongside lignin as a coincorporated bioactive component, remain scarce. Therefore, this study describes the preparation and characterization of composite nanofilaments based on a CA matrix incorporating lignin and/or curcumin at varying concentrations (CA–L, CA–CUR, CA–L–CUR). SEM analysis revealed progressive morphological alterations with increasing component concentrations. Mean filament diameters were lower for CA–L (714 ± 241 nm), CA–CUR1 (669 ± 253 nm), and CA–CUR2 (647 ± 265 nm) than for CA (830 ± 343 nm), whereas CA–L–CUR5 (817 ± 378 nm) had a mean diameter similar to that of CA and the broadest diameter distribution (193–2573 nm). All samples showed broad diameter distributions. ATR-FTIR spectra were dominated by the cellulose acetate bands, and the subtle differences observed after lignin and/or curcumin incorporation do not allow specific intermolecular interactions to be established. No cytotoxicity was detected in Vero cells for any formulation after 24 h of exposure under the tested conditions, and CA–L–CUR5 showed the most pronounced biological responses: it was the only formulation that significantly increased IL-10 secretion by RAW 264.7 macrophages, with no significant changes in TNF-α or IL-6. CA–L–CUR5 was also the only formulation that significantly reduced bacterial growth in a specimen-contact optical-density assay, to approximately 40% of the untreated control for S. aureus and approximately 83% for E. coli. In the viable colony counts, CA–CUR1 and CA–CUR2 reduced S. aureus counts, and CA–CUR1, CA–CUR2, and CA–L–CUR5 reduced E. coli counts relative to the untreated control. Together, these findings indicate that CA–L–CUR5, which combines lignin with the highest curcumin loading tested, was the only formulation showing reduced optical bacterial growth signals and increased IL-10 secretion without detectable cytotoxicity. These in vitro results support further investigation of CA–L–CUR5 as a candidate material for wound-contact applications.",
+      "published": "2026-12-29",
+      "link": "https://doi.org/10.1021/acsomega.6c10543",
+      "pdf_link": "https://pubs.acs.org/acsodf/article-pdf/doi/10.1021/acsomega.6c10543/69653468/acsomega.6c10543.pdf",
+      "source": "OpenAlex (ACS Omega)",
+      "methods": [
+        "Electrospinning",
+        "FTIR",
+        "SEM / TEM"
+      ],
+      "materials": [],
+      "applications": [
+        "Antibacterial",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Surface-Chemical Evolution of MWCNT–Nanocrystalline Cellulose Thin Films during Potassium Ion Detection by Surface Plasmon Resonance",
+      "summary": "Understanding the surface-chemical changes associated with ion exposure in nanostructured sensing films is important for interpreting their optical sensing response. This study presents the preparation and surface analysis of a multiwalled carbon nanotube–nanocrystalline cellulose (MWCNT–NCC) thin film following exposure to potassium ions (K+). X-ray photoelectron spectroscopy (XPS) was employed to examine the surface-chemical composition and binding states of an unexposed film and a separately prepared film exposed to K+. The unexposed composite exhibited contributions from sp2 carbon, C–O, and C═O functional groups, confirming the integration of conductive and oxygen-rich components. Following K+ exposure, the relative contributions of the carbonyl/carboxyl-related components increased in both the C 1s and O 1s spectra, together with a redistribution of the other carbon- and oxygen-containing components. Although potassium was not directly detected by XPS, these spectral changes indicate modification of the local chemical environments following K+ exposure and are interpreted qualitatively rather than as confirmation of a specific interaction mechanism. Because only one film was analyzed for each XPS condition, the reproducibility of these differences could not be established. Surface plasmon resonance (SPR) measurements showed mean resonance-angle shifts of 0.141 and 0.373° at 0.2 and 0.8 ppm K+, respectively, with a larger optical response observed at the higher concentration. Extending previous work focused on analytical sensing performance, the present study provides complementary surface-chemical information relevant to the observed SPR response. Because XPS was performed only at 0.8 ppm K+, the SPR and XPS results are related qualitatively and do not establish a concentration-dependent correlation. These findings support further investigation of the relationship between surface functionality and optical response in nanocarbon–biopolymer sensing layers.",
+      "published": "2026-12-29",
+      "link": "https://doi.org/10.1021/acsomega.6c07720",
+      "pdf_link": "https://pubs.acs.org/acsodf/article-pdf/doi/10.1021/acsomega.6c07720/69656508/acsomega.6c07720.pdf",
+      "source": "OpenAlex (ACS Omega)",
+      "methods": [
+        "XPS",
+        "BET"
+      ],
+      "materials": [
+        "CNTs"
+      ],
+      "applications": [
+        "Gas Sensors",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Advanced Manufacturing of Solid Polymer Electrolytes: From Chemical Synthesis to Extreme Structural Processing",
+      "summary": "Solid polymer electrolytes (SPEs) combine low volatility, reduced leakage risk, mechanical compliance, and compatibility with continuous film processing, while selected formulations may additionally provide improved flame resistance. Their practical performance, however, is governed jointly by molecular chemistry and manufacturing history. Polymer-backbone polarity, molecular weight, ion-coordinating groups, cross-link density, and single-ion motifs define the thermodynamic and rheological windows within which an electrolyte can be mixed, shaped, cured, densified, or aligned. Structural processing, in turn, determines whether this chemical potential is retained or compromised by crystallization, residual solvent, porosity, filler agglomeration, incomplete conversion, interfacial gaps, or thickness nonuniformity. This Review therefore treats chemical synthesis and manufacturing as a coupled design problem. After defining the boundaries among all-solid, quasi-solid, and gel polymer electrolytes, we compare solvent-free extrusion, roll mixing, melt impregnation, powder hot pressing, in-situ polymerization, field-assisted alignment, electrospinning, additive manufacturing, porous frameworks, and gradient architectures within a common process–structure–performance–manufacturability framework. Particular attention is given to how temperature, pressure, shear history, residence time, field exposure, and curing conversion regulate crystallinity, porosity, tortuosity, interfacial contact, and directional Li⁺ transport. We also evaluate trade-offs under subzero conditions, high-voltage cathodes, and mechanical or thermal abuse, while distinguishing evidence obtained from dry SPEs from that obtained in quasi-solid-state and gel systems. A dedicated characterization section links X-ray tomography, focused-ion-beam scanning electron microscopy, nanoscale infrared spectroscopy, Kelvin probe force microscopy, cryogenic microscopy, operando spectroscopy, and uncertainty-aware machine learning to manufacturing defects and interphase evolution. Finally, industrial translation is organized as an evidence-gated roadmap defined by good-area throughput, thickness variation, defect density, conversion, energy consumption per unit good area, unit-area cost, batch-to-batch reproducibility, and application-specific qualification. This integrated perspective clarifies which reported advances are enabled primarily by chemistry, which by manufacturing, and which have credible pathways from laboratory cells to continuous production.",
+      "published": "2026-12-29",
+      "link": "https://doi.org/10.1088/2631-7990/aed3b3",
+      "pdf_link": "https://iopscience.iop.org/article/10.1088/2631-7990/aed3b3/pdf",
+      "source": "OpenAlex (International Journal of Extreme Manufacturing)",
+      "methods": [
+        "Electrospinning",
+        "SEM / TEM"
+      ],
+      "materials": [],
+      "applications": [
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Public Law and Materials Science: Legal Governance of Emerging Materials and Technological Innovation",
+      "summary": "Contemporary chemical and product statutes regulate synthetic matter primarily through static chemical identity and production tonnage. That regulatory architecture is increasingly mismatched with modern materials science. Advances in two-dimensional (2D) nanosheets, doped metal-oxide catalysts, stimulus-responsive polymers and engineered living composites have decoupled a material’s empirical formula from its biological, ecological, and physicochemical behaviour. Across jurisdictions, this creates a structural characterization-to-statute lag: laboratory synthesis and commercial deployment outpace the evidentiary categories that administrative agencies use to trigger hazard testing, disclosure, and market restriction. Drawing on administrative law, environmental regulation, and materials engineering, this Perspective argues that public law must shift from regulating static chemical substances to governing material behaviour, surface state, and lifecycle transformation. Integrating adaptive staged authorization, enforceable Safe and Sustainable by Design (SSbD) procurement rules, narrower confidentiality exemptions, and evidentiary guardrails for computational toxicology can transform public law from a reactive bottleneck into an enabling architecture for responsible materials innovation.",
+      "published": "2026-12-29",
+      "link": "https://doi.org/10.64060/ijllav2i26",
+      "pdf_link": "https://journals.scopua.com/index.php/IJLLA/article/download/IJLLAv2i26/282",
+      "source": "OpenAlex (International Journal of Law and Legal Advancement)",
+      "methods": [
+        "SEM / TEM"
       ],
       "materials": [],
       "applications": [
@@ -535,6 +802,23 @@
       ]
     },
     {
+      "title": "From Molecular Design to Adaptive Function: Supramolecular and Nanocomposite Hydrogels for Precision Drug Delivery",
+      "summary": "Polymer-based hydrogels have emerged as versatile platforms for drug delivery and precision medicine owing to their tunable physicochemical properties, high water content, and structural similarity to the native extracellular matrix. Over the past two decades, the field has moved from conventional, passively swelling networks toward systems in which molecular design, supramolecular organization, and stimuli responsiveness are deliberately integrated to achieve adaptive therapeutic function. This review examines this evolution along a single axis: how molecular design translates into supramolecular organization and, ultimately, into adaptive function. The first layer—the molecular building block—is addressed through a comparative analysis of natural and synthetic polymers, including polysaccharides, proteins, polyesters, vinyl polymers, and segmented polyurethanes, with attention to their biocompatibility, degradability, and mechanical limitations. The second layer—supramolecular organization—covers self-assembling amphiphilic peptides, amphiphilic block copolymers, and low-molecular-weight gelators (LMWGs), emphasizing how non-covalent interactions govern network formation, injectability, and stimuli responsiveness. The third layer—adaptive function—examines smart nanocomposite hydrogels in which the integration of functional nanostructures enables multi-stimuli responsiveness, in situ monitoring of drug release through optical, photoacoustic, magnetic resonance, and electrochemical techniques, and closed-loop operation in which sensing is coupled to therapeutic actuation. Throughout, the review highlights the design principles that link molecular structure to macroscopic behavior, and discusses the challenges—reproducibility, mechanical robustness, sensing selectivity, and regulatory complexity—that must be addressed for these platforms to reach clinical translation. By organizing the field around a single design logic, this review provides a coherent framework for understanding how molecular-level decisions propagate into the behavior of precision hydrogel platforms.",
+      "published": "2026-12-28",
+      "link": "https://doi.org/10.3390/pharmaceutics0004757161",
+      "pdf_link": "https://www.mdpi.com/1999-4923/19/1/36/pdf",
+      "source": "OpenAlex (Pharmaceutics)",
+      "methods": [
+        "SEM / TEM"
+      ],
+      "materials": [],
+      "applications": [
+        "Drug Delivery",
+        "Gas Sensors",
+        "Catalysis"
+      ]
+    },
+    {
       "title": "Polymer-Based Microneedle Electrochemical Microsystems for Interstitial-Fluid Biosensing: Materials, Functional Interfaces and Device Architectures",
       "summary": "Polymeric microneedles enable minimally invasive electrochemical biosensing of interstitial fluid; however, their performance depends less on the ability to pierce the stratum corneum than on the ways in which structural polymers, water-sensitive networks, electroactive and recognition layers, and composite phases are combined. This review analyzes such systems from a materials science perspective. Six device life-cycle stages are translated into nine material requirements, which are used to evaluate structural thermoplastics, biodegradable polyesters, photopolymerizable networks, soluble or hydrogel-forming polymers, natural polymers, conductive and redox polymers, ionogels, and nanocomposites. Recognition interfaces (enzyme and redox polymer matrices, ion-selective membranes, affinity layers, molecularly imprinted polymers, and antifouling coatings) are considered as coupled systems of transport, recognition, and transduction, while microneedle architectures are reinterpreted according to the role played by the materials employed. For each material-based solution, the needle body and the maximum level of validation achieved are indicated, and response time, drift, needle strength and lifetime are compared quantitatively: human data are limited to enzyme layers on metallized or conducting-polymer-coated polymer needles, hydrogel-forming needles, an aptamer sensor behind silicon needles and a resin-protected oxygen electrode on metal needles, while most other solutions have been tested only in vitro or in rodents, often using metal needles. Design principles linking polymer selection, interface architecture, and device configuration are also defined, together with the regulatory and intellectual-property constraints that material choices entail, while outlining the material data still needed for the development of robust and reproducible wearable diagnostic systems.",
       "published": "2026-12-28",
@@ -583,6 +867,21 @@
       "applications": [
         "Water Treatment",
         "Batteries / Energy",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Pd Nanoparticles Supported on Nitrogen-Annealed TiO₂ Nanoparticles for Efficient Alkaline Glycerol Electrooxidation",
+      "summary": "Efficient and cost-effective Pd-based electrocatalysts are essential for glycerol electrooxidation, a key reaction for sustainable energy conversion and value-added chemical production. In this work, TiO₂ nanoparticles were synthesized by anodization and subsequently annealed in N₂ at 450 °C to modify the surface properties and improve electrical conductivity. Pd nanoparticles were photodeposited onto this support, forming a highly dispersed Pd NPs/TiO₂ NPs-N₂ catalyst with strong metal–support interactions. The N₂-annealed TiO₂ support plays an important role in enhancing Pd nanoparticle dispersion and interfacial contact, thereby improving catalytic performance. Electrochemical tests showed outstanding activity, with a current density of 31.9 mA cm⁻² and a mass activity of 4962.2 mA mg⁻¹ Pd at an ultra-low Pd loading of 4.5 x 10-4 mg (0.3 wt.%). The catalyst exhibited high CO tolerance based on If/Ib analysis, favorable kinetics, and stable operation. Kinetic analysis indicated a sublinear reaction order and enhanced turnover frequency at lower glycerol concentrations. Chronoamperometry measurements over extended operation (up to 1020 min) showed an initial decrease in current density followed by stabilization toward a quasi-steady-state, indicating reasonable long-term stability under alkaline conditions. These results highlight the synergistic effect of N₂ annealing and Pd–TiO₂ interaction, offering a scalable and cost-effective platform for efficient alcohol electrooxidation.",
+      "published": "2026-12-27",
+      "link": "https://doi.org/10.33263/lianbs154.128",
+      "pdf_link": "https://nanobioletters.com/wp-content/lianbs/2026/12/LIANBS154.128.pdf",
+      "source": "OpenAlex (Letters in Applied NanoBioScience)",
+      "methods": [
+        "Nanomaterials Synthesis"
+      ],
+      "materials": [],
+      "applications": [
         "Catalysis"
       ]
     },
