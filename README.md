@@ -1,5 +1,5 @@
 # AhmedSamir Nano Radar | رادار أحمد سمير النانوي
-
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25867107.svg)](https://doi.org/10.5281/zenodo.25867107)
 **Live Platform:** [https://ahmedsamirabc456-bot.github.io/nano-radar/](https://ahmedsamirabc456-bot.github.io/nano-radar/)
 
 ---
