@@ -1,0 +1,17 @@
+# AhmedSamir Nano Radar
+
+> Autonomous Nanotechnology Research Tracking & Analysis Platform created by Ahmed Samir Ghazy Elmowafy Abdelrhim (Kafrelsheikh University, Egypt).
+
+## Overview
+AhmedSamir Nano Radar automatically aggregates, classifies, and translates the latest nanotechnology research papers from arXiv, PubMed (Europe PMC), and OpenAlex by synthesis method, characterization technique, nanomaterial, and application.
+
+## Key Features
+- Automated tracking of nanotechnology literature from arXiv, PubMed, and OpenAlex.
+- Classification by Synthesis Method (e.g., green synthesis, hydrothermal, sol-gel) and Characterization Technique (e.g., SEM/TEM, XRD, FTIR).
+- Bilingual interface (English & Arabic) with automated paper summaries and Arabic translation.
+- Research tools: Interactive analytics charts, quick paper comparison, and export to CSV & BibTeX.
+
+## Links
+- Live Platform: https://ahmedsamirabc456-bot.github.io/nano-radar/
+- Source Code: https://github.com/ahmedsamirabc456-bot/nano-radar
+- Creator: Ahmed Samir Ghazy Elmowafy Abdelrhim (Faculty of Science, Dept. of Nanoscience and Nanotechnology, Kafrelsheikh University, Egypt)
