@@ -15,3 +15,6 @@ AhmedSamir Nano Radar automatically aggregates, classifies, and translates the l
 - Live Platform: https://ahmedsamirabc456-bot.github.io/nano-radar/
 - Source Code: https://github.com/ahmedsamirabc456-bot/nano-radar
 - Creator: Ahmed Samir Ghazy Elmowafy Abdelrhim (Faculty of Science, Dept. of Nanoscience and Nanotechnology, Kafrelsheikh University, Egypt)
+## Citation & Permanent Identifier
+- DOI (v1.0.0): https://doi.org/10.5281/zenodo.25867107
+- Zenodo Archive: https://zenodo.org/records/25867107
