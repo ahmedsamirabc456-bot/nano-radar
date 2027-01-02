@@ -1,6 +1,6 @@
 {
-  "last_updated": "2027-01-02 00:30 UTC",
-  "total_papers": 188,
+  "last_updated": "2027-01-02 12:28 UTC",
+  "total_papers": 197,
   "papers": [
     {
       "title": "Graphene-Derived Nanomaterials for Wastewater Treatment: Bridging Laboratory Performance and Practical Feasibility",
@@ -472,6 +472,81 @@
       ]
     },
     {
+      "title": "Effect of TiO₂/WO₃ composition on photocatalytic tetracycline degradation under fixed hydrothermal synthesis conditions",
+      "summary": "This study investigates the influence of TiO₂/WO₃ precursor composition on the photocatalytic degradation of tetracycline under fixed hydrothermal synthesis conditions. TiO₂/WO₃ composites with different precursor molar ratios (1:1, 1:3, and 3:1) were synthesized at pH 1, 180 °C for 6 h, with continuous mechanical agitation at 500 rpm. Among the investigated compositions, TiO₂/WO₃ (3:1) exhibited the highest tetracycline degradation efficiency, reaching 74.6% after 360 min under UV–visible irradiation. XRD analysis indicated the coexistence of anatase/rutile TiO₂ and a hexagonal WO₃-type phase, while FESEM revealed intimate interparticle contact. XPS confirmed the predominant presence of Ti⁴⁺ and W⁶⁺ species together with lattice oxygen. DRS analysis showed a reduction in the optical band gap from 3.17 eV for pristine TiO₂ to 2.83 eV for the 3:1 composite, while PL spectroscopy revealed substantially reduced emission intensity, indicating modified radiative recombination behavior. These results suggest that the composition-dependent photocatalytic performance is associated with changes in optical absorption, interparticle interactions, and charge-carrier recombination behavior.",
+      "published": "2026-12-31",
+      "link": "https://doi.org/10.21924/cst.11.2.2026.2037",
+      "pdf_link": "https://cst.kipmi.or.id/journal/article/download/2037/300",
+      "source": "OpenAlex (Communications in Science and Technology)",
+      "methods": [
+        "Hydrothermal",
+        "XRD",
+        "SEM / TEM",
+        "XPS"
+      ],
+      "materials": [],
+      "applications": [
+        "Photocatalysis",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Thermal analysis of PCCCe polymer nanocomposites: Stability, degradation, and thermodynamic insights",
+      "summary": "Thermal analysis has evolved over the past century into an essential technique for understanding the thermal properties and behaviour of polymer nanocomposites. Thermal analysis has been applied in numerous disciplines during this lengthy history, and numerous approaches have been developed. The newly developed PCCCe (PVA-Chitosan-Carbon black-Cerium oxide) polymer nanocomposites were synthesized using counter-rotating twin-screw extruder and simple solution casting approach. Their thermal behaviour analysis through thermogravimetric analysis (TGA) exhibits two major weight-loss stages: ~54.43% (150-400°C) and ~25.84% (400-800°C), resulting in a total weight loss of ~80.28%, and differential scanning calorimetry (DSC) reveals three notable endothermic dips are observed: one around 100°C (moisture loss and glass-transition region), another at 220 °C (melting of PVA crystalline domains), and a third at 370 °C (main-chain degradation). Thermal analysis showed enhanced stability, with the temperature revealed that pure PVA/CS blend exhibits the lowest thermal stability, with a distinct endothermic peak corresponding to PCCCe polymer nanocomposite. The nanocomposites displayed enhanced thermal behavior due to reduced polymer chain mobility and stronger filler-matrix interactions. The activation energy values vary among the evaporation, decomposition, and thermal degradation phases, with values of PVA/CS blend 30.069×103, 51.295×103, and 11.164×103 J-mol-1, respectively. For the 3 wt.% and 5 wt.% varies from 8.469 ×103, 46.002 ×103, 10.559×103 J-mol-1 and 6.099×103, 63.614×103 and 43.634×103 J-mol-1, respectively. The corresponding entropy values PVS/CS blend are (-250.922, -228.778, and -286.278 J mol-1 K-1), 3 wt.% (-294.99, -276.66, -310.68 J mol-1 K-1) and for 5 wt.% (-296.724, -192.903 and -229.885 J mol-1 K-1), respectively. On the other hand, the enthalpy values for the respective phases for the blend (25.496×104, 46.099×104, and 47.126×104 J mol-1), for the 3 wt.% from 3.889, 4.043, 3.799 J mol-1 and for 5 wt.% varies 1.500, 5.819, and 3.681 J mol-1, respectively.",
+      "published": "2026-12-31",
+      "link": "https://doi.org/10.17571/appslett.2026.0016",
+      "pdf_link": "https://appsletts.com/FullText/112/112.pdf",
+      "source": "OpenAlex (Applied Science Letters)",
+      "methods": [
+        "SEM / TEM",
+        "TGA"
+      ],
+      "materials": [],
+      "applications": [
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "MXene-based composites for aqueous metal and radionuclide removal: a critical review of capacity claims, interfacial mechanisms, stability, and end-of-life management",
+      "summary": "MXenes are two-dimensional carbides and nitrides made by selectively etching MAX phases, and they are being promoted as next-generation sorbents for toxic metals and radionuclides. Their surfaces are hydrophilic and negatively charged, their interlayers hold exchangeable cations, and the transition-metal lattice is reducing. Yet most of the literature on MXene composites is organized around maximum adsorption capacities (q max) measured in single-solute synthetic solutions. In this review we look at that evidence from a colloid and interface perspective. We relate termination chemistry, surface charge, interlayer accessibility and oxidative hydrolysis to the uptake of cations and oxyanions, and we judge polymer, oxide, magnetic, framework, membrane, gel and electrode composites by what the second phase actually adds. Results for more than thirty systems aimed at Pb, Cu, Cd, Hg, Cr(VI), Ba, Sr, Cs, I, Th, U and Re (the usual stand-in for Tc) are compiled with their test conditions and converted to molar units, and measured maxima are kept apart from model-derived ones. Reported Cr(VI) capacities run from a few tens of mg g −1 to more than 1000 mg g −1. Several headline values, among them 4.8 g g −1 for Hg(II) and 3.5–11.7 g g −1 for electrochemical uranium uptake, are larger than any plausible site density and point to reduction, precipitation or electrodeposition rather than adsorption. Tests in realistic water show a wide gap. At equal uranium concentration, 1 mM Ca 2+ or 20 mg L −1 humic acid removes 30%–40% of uranium uptake. Uptake from natural seawater is two orders of magnitude below laboratory capacities, although much of that difference comes from the far lower uranium concentration and not from the matrix alone. We separate mechanisms that spectroscopy has demonstrated from those that are only proposed, and we identify oxidation, component leaching, regeneration losses and the fate of loaded sorbents as the least reported and most decisive variables. Cost, life-cycle and ecotoxicity data are also examined. We put forward a minimum reporting standard, a lifecycle-oriented design framework and research priorities for continuous-flow operation, regeneration, material recovery and the management of spent sorbents.",
+      "published": "2026-12-31",
+      "link": "https://doi.org/10.3389/fchem.2026.2059383",
+      "pdf_link": "https://www.frontiersin.org/journals/chemistry/articles/10.3389/fchem.2026.2059383/pdf",
+      "source": "OpenAlex (Frontiers in Chemistry)",
+      "methods": [
+        "Electrodeposition",
+        "SEM / TEM"
+      ],
+      "materials": [
+        "MXene"
+      ],
+      "applications": [
+        "Water Treatment",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Dimensional nanomaterials for sustainable energy: synthesis, engineering, and electrochemical applications",
+      "summary": "The global transition toward sustainable energy systems demands advanced materials capable of overcoming the kinetic, thermodynamic, and interfacial limitations inherent in conventional energy storage and conversion devices. Nanomaterials, engineered across distinct dimensionalities, offer a powerful design paradigm for addressing these challenges. This comprehensive review systematically examines the role of zero-dimensional (0D), one-dimensional (1D), two-dimensional (2D), and three-dimensional (3D) nanomaterials in energy applications, establishing dimensionality as a critical design variable rather than a mere geometric classifier. We begin by surveying the principal synthesis and fabrication strategies for each dimensional class, including hydrothermal synthesis, chemical vapor deposition, electrospinning, liquid-phase exfoliation, and self-assembly, and evaluate how each approach controls size, morphology, crystallinity, and scalability. We then critically analyze property engineering techniques, encompassing heteroatom doping, defect engineering, heterostructure construction, and surface functionalization, that tailor the electronic structure, active site density, and interfacial energetics of dimensional nanomaterials. Building on this foundation, we provide an in-depth assessment of their performance in energy storage systems (super capacitors, lithium-ion batteries, sodium-ion batteries, and zinc-ion batteries) and energy conversion technologies (electrocatalytic water splitting, CO2 reduction, and photocatalysis). We further discuss machine learning-guided materials discovery, whereby algorithms trained on experimental and computational datasets establish relationships between synthesis variables, structural descriptors, and device-relevant properties. These models are used to screen candidate compositions and architectures, predict electrochemical and optoelectronic performance, optimize synthesis parameters, and guide subsequent experiments through active-learning workflows. We also examine green and scalable synthesis routes, operando characterization techniques, and the convergence of nanoarchitectonics with autonomous experimentation platforms.",
+      "published": "2026-12-31",
+      "link": "https://doi.org/10.20517/energyz.2026.37",
+      "pdf_link": "https://f.oaes.cc/xmlpdf/published/article/665abcd5f62c79a1ee1ed39b5db50ce8/ez2037.pdf",
+      "source": "OpenAlex (Energy Z)",
+      "methods": [
+        "Hydrothermal",
+        "CVD",
+        "Electrospinning",
+        "SEM / TEM",
+        "BET"
+      ],
+      "materials": [],
+      "applications": [
+        "Photocatalysis",
+        "Batteries / Energy",
+        "Catalysis"
+      ]
+    },
+    {
       "title": "Green Nanotechnology for Sustainable Dairy Safety and Quality: Advances in Preservation, Active Packaging, Biosensing, and Aflatoxin M1 Mitigation",
       "summary": "Dairy products are an important part of the global food supply. However, there are a number of challenges in the dairy industry, including microbial spoilage, presence of aflatoxin M1 in milk, degradation of nutrients during thermal processing and storage, and reducing the environmental impact of the industry. Although earlier studies have examined the potential applications of various nanotechnologies in different food systems, such systems have not integrated green nanotechnology. The main scope of this review is to provide a dairy-centric integrated approach for green synthesis of nanomaterials with various plants and microbes for active and intelligent packaging and biosensing to mitigate aflatoxin M1 in milk. It evaluates in detail various casein-mediated protein coronas of nanoparticles and their effects on nanoparticle stability, functionality, and biosafety. Based on current evidence, we conclude that green synthesized iron oxide, silver, and zinc oxide nanoparticles and biopolymer-based nanosystems can be used in dairy products to extend shelf life and inhibit growth of spoilage pathogens as well as detect and remove aflatoxin M1. This review incorporates green chemistry with dairy matrix toxicology to provide a roadmap to commercialize safe and sustainable \"clean label\" nano-enabled dairy products.",
       "published": "2026-12-31",
@@ -487,6 +562,64 @@
         "Fe3O4"
       ],
       "applications": [
+        "Gas Sensors",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Preparation and Characterization of Electrospun Nanocomposite Filter for Oil/Water Separation",
+      "summary": "This research aims to characterize electrospun nanofiber films for use in oil-water separation. The electrospun solution was prepared, and its physical properties, including electrical conductivity and surface tension, were studied due to their direct impact on the morphology of the resulting fibers and jet stability. The fiber surface structure and morphology were characterized using atomic force microscopy (AFM), scanning electron microscopy (SEM), and Fourier transform infrared spectroscopy (FTIR) to confirm material integration within the film and to identify functional groups. The prepared film was then applied to separate a pollutant consisting of water and unrefined crude oil. Samples were analyzed using atomic absorption spectroscopy to measure the concentration of heavy metals (copper, iron, and nickel), and photoemission spectroscopy to measure the concentration of nitrogen (N₂) and sulfate (SO₄). The solution properties showed an increase in surface tension due to interactions between carbon nanotubes and polymer chains, and an increase in electrical conductivity upon the addition of MWCNTs. The results indicated... AFM and SEM confirmed fiber homogeneity and reduced fiber diameter upon the addition of carbon nanotubes. FTIR results showed no chemical reaction between MWCNTs and the PA/PVA mixture. Application results demonstrated a reduction in element concentrations to permissible limits within standard parameters, making the membrane a promising application for treating oily pollutants..",
+      "published": "2026-12-31",
+      "link": "https://doi.org/10.2026/vjgf9s50",
+      "pdf_link": "https://ijap-iq.com/index.php/ijap/article/download/621/358",
+      "source": "OpenAlex (Iraqi Journal of Applied Physics)",
+      "methods": [
+        "Electrospinning",
+        "FTIR",
+        "SEM / TEM",
+        "AFM",
+        "BET"
+      ],
+      "materials": [
+        "CNTs"
+      ],
+      "applications": [
+        "Water Treatment"
+      ]
+    },
+    {
+      "title": "A Mineral Functional Material Ce-Doped Black TiO2 Immobilized on Sepiolite Nanofibers for Visible-Light-Driven Degradation of Tetracycline Hydrochloride",
+      "summary": "The overuse and improper discharge of antibiotics in the medical and breeding industries have led to their widespread detection and continuous accumulation in the water environment and soil environments, posing a severe threat to ecosystem stability and human health. The development of simple and efficient pollutant removal technologies has become a key research focus in the fields of environmental science and materials science. In this work, a mineral functional material Ce-doped black TiO2 immobilized on sepiolite nanofibers (Ce-B-TiO2/Sep) was successfully synthesized via a one-step solvothermal method, and then the photodegradation performance of the Ce-B-TiO2/Sep for tetracycline hydrochloride (TC) was studied. Compared with pure TiO2, the mineral functional material exhibits significantly enhanced adsorption–photocatalytic performance, achieving a degradation rate of 93.5% for TC after 30 min of dark adsorption and 120 min of photocatalysis. The mineral functional material exhibits a narrower band gap and lower recombination efficiency of photogenerated charge carriers than pure TiO2. During the photocatalytic process, ·OH and ·O2− are the main active species involved in the oxidation reaction, and the photocatalytic degradation mechanism of TC was also analyzed.",
+      "published": "2026-12-31",
+      "link": "https://doi.org/10.3390/catal0004809609",
+      "pdf_link": "https://www.mdpi.com/2073-4344/17/1/36/pdf",
+      "source": "OpenAlex (Catalysts)",
+      "methods": [
+        "Solvothermal",
+        "SEM / TEM"
+      ],
+      "materials": [
+        "TiO2"
+      ],
+      "applications": [
+        "Photocatalysis",
+        "Water Treatment",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Semiconductor-Based Electrocatalysis for Electrochemical Water-Splitting: Electronic Mechanisms, Interfacial Effects, Band Alignment, and Evidence-Based Design Principles",
+      "summary": "Growing energy demand and environmental pollution are major concerns of modern society. In this context, advanced nanomaterials, such as electrocatalysts, have emerged as an interesting framework for developing technologies capable of improving energy conversion, environmental remediation, and sensing. Semiconductive materials have been used to modify electrocatalytic compounds as they have tunable electronic structures that influence interfacial charge-transfer processes. However, the complex mechanisms occurring on these materials make it difficult to elucidate the intrinsic properties when they are used in electrochemical water-splitting. This review examines the semiconductor-related mechanisms that govern the electrochemical behavior of semiconductor-based electrocatalysts for electrochemical water electrolysis, with emphasis on band structure, band gap energy, work function, flat-band potential, and built-in electric fields. These electronic and interfacial properties strongly influence charge carrier transport, interfacial charge transfer, and the adsorption and reaction energetics of key intermediates involved in the hydrogen evolution reaction (HER) and oxygen evolution reaction (OER). Although some research works have discussed semiconductor-based electrocatalysts for water splitting, a comprehensive analysis linking fundamental semiconductor physics to experimentally observed electrocatalytic performance remains limited. Attention is given to the interpretation and limitations of experimental approaches, including Mott–Schottky analysis, work function measurements, and band edge characterization. Considering the explicit relationships among semiconductor properties, interfacial charge-transfer processes, and HER/OER activity, this research provides some fundamentals for developing efficient semiconductor-assisted electrocatalysts and advancing scalable water electrolysis for hydrogen production. Therefore, this work bridges the gap in understanding the role of semiconductor electronic properties in governing electrocatalytic behavior, thereby opening new avenues for the development and design of advanced electrocatalysts.",
+      "published": "2026-12-31",
+      "link": "https://doi.org/10.1021/cbe.6c00266",
+      "pdf_link": "https://pubs.acs.org/cbehb5/article-pdf/doi/10.1021/cbe.6c00266/69674579/cbe.6c00266.pdf",
+      "source": "OpenAlex (Chem & Bio Engineering)",
+      "methods": [
+        "SEM / TEM"
+      ],
+      "materials": [],
+      "applications": [
+        "Water Treatment",
         "Gas Sensors",
         "Catalysis"
       ]
@@ -795,6 +928,40 @@
       "materials": [],
       "applications": [
         "Gas Sensors",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Stimuli-Responsive Boron Nitride Nanocarriers: Emerging Strategies for Tumor-Targeted Drug Delivery",
+      "summary": "Conventional chemotherapy is limited by nonspecific drug distribution and systemic toxicity. Boron nitride (BN) nanomaterials offer promising platforms for tumor-targeted drug delivery owing to their structural diversity, large specific surface area, and tunable surface chemistry. This review critically examines how carrier architecture, drug–carrier interactions, and surface functionalization govern drug loading and controlled release. Endogenous and exogenous stimuli-responsive mechanisms and their integration into multimodal cancer therapy are systematically discussed. Effective drug delivery requires balancing drug-loading stability with stimuli-triggered release, while enhanced cellular uptake or multifunctional integration does not necessarily translate into improved therapeutic efficacy. Despite encouraging evidence of short-term biocompatibility, long-term biosafety, biodegradation, and clearance remain insufficiently understood. Future efforts should prioritize reproducible material preparation, precise control of drug release, rigorous validation of therapeutic benefits, and systematic evaluation of in vivo safety.",
+      "published": "2026-12-30",
+      "link": "https://doi.org/10.3390/molecules0004709003",
+      "pdf_link": "https://www.mdpi.com/1420-3049/32/1/122/pdf",
+      "source": "OpenAlex (Molecules)",
+      "methods": [
+        "SEM / TEM",
+        "BET"
+      ],
+      "materials": [],
+      "applications": [
+        "Drug Delivery",
+        "Catalysis"
+      ]
+    },
+    {
+      "title": "Chitosan Nanocarriers: Functional Modification, Drug Delivery, and Recent Advances",
+      "summary": "Chitosan, a biodegradable cationic polysaccharide with inherent mucoadhesive properties, holds broad potential for drug delivery; however, poor water solubility, lack of hydrophobic domains, and limited stimulus responsiveness constrain direct application. Recent reviews share three limitations: coverage confined to pharmaceuticals with minimal attention to agricultural pesticide delivery; method cataloguing without critical analysis of modification, structure, and performance relationships; and default assumption of chitosan “safety” overlooking formulation-specific toxicity. This review follows a “preparation, modification, structure, activity, application” framework, systematically comparing four preparation methods across encapsulation efficiency, particle size controllability, and scalability. Using three criteria—covalent bond formation, multicomponent system, and interface modification—strategies are classified into chemical modification, composite modification, and functional decoration, with critical evaluation across charge density, solubility, mucoadhesion, and drug-loading capacity. Mechanisms of low drug loading and burst release are analyzed from drug–polymer interaction, diffusion control, polymer degradation, and pH-dependent swelling perspectives. Applications in antitumor therapy, oral/intestinal targeting, antimicrobial treatment, and pesticide delivery are reviewed with mechanism elucidation, alongside a dedicated safety chapter establishing the “conditional safety” concept. This review provides a classification framework and mechanistic reference for rational chitosan nanocarrier design, advocating quality by design, microfluidic continuous manufacturing, and in vivo-oriented evaluation to bridge the translational gap.",
+      "published": "2026-12-30",
+      "link": "https://doi.org/10.3390/molecules0004752608",
+      "pdf_link": "https://www.mdpi.com/1420-3049/32/1/123/pdf",
+      "source": "OpenAlex (Molecules)",
+      "methods": [
+        "SEM / TEM"
+      ],
+      "materials": [],
+      "applications": [
+        "Drug Delivery",
+        "Antibacterial",
         "Catalysis"
       ]
     },
